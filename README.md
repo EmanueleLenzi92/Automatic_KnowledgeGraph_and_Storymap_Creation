@@ -6,7 +6,7 @@ This project automatically generates:
 - intermediate JSON files
 - OWL graph files
 
-starting from narrative CSV files and entity annotations linked to Wikidata.
+starting from narrative CSV files and entity annotations linked to Wikidata. The narratives are created within the MOuntain Valorisation through INterconnectedness and Green growth (MOVING) H2020 European project. 
 
 ## Main Contents
 
