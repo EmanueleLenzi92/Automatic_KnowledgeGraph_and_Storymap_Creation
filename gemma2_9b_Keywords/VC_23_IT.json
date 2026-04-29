@@ -1,0 +1,291 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "ITALY VINIDEA",
+                "original_value": "Vinitaly",
+                "Wikidata_ID": "Q1895561"
+            },
+            {
+                "originalKey": "Ferrari company",
+                "original_value": "Ferrari S.p.A.",
+                "Wikidata_ID": "Q27586"
+            },
+            {
+                "originalKey": "Trento",
+                "original_value": "Trento",
+                "Wikidata_ID": "Q3376"
+            },
+            {
+                "originalKey": "climate change",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            },
+            {
+                "originalKey": "vineyards",
+                "original_value": "Vineyard",
+                "Wikidata_ID": "Q22715"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Eastern Alps",
+                "original_value": "Eastern Alps",
+                "Wikidata_ID": "Q63817"
+            },
+            {
+                "originalKey": "Trento",
+                "original_value": "Trento",
+                "Wikidata_ID": "Q3376"
+            },
+            {
+                "originalKey": "Trentino Autonomous province",
+                "original_value": "Trentino",
+                "Wikidata_ID": "Q16289"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "climate change forecast",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            },
+            {
+                "originalKey": "alternatives",
+                "original_value": "Renewable energy",
+                "Wikidata_ID": "Q12705"
+            },
+            {
+                "originalKey": "wine company",
+                "original_value": "Wine industry",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "local ecosystem",
+                "original_value": "Ecosystem services",
+                "Wikidata_ID": "Q295865"
+            },
+            {
+                "originalKey": "mountain areas",
+                "original_value": "Mountains",
+                "Wikidata_ID": "Q8502"
+            },
+            {
+                "originalKey": "private companies",
+                "original_value": "Corporation",
+                "Wikidata_ID": "Q167037"
+            },
+            {
+                "originalKey": "local development",
+                "original_value": "Economic development",
+                "Wikidata_ID": "Q4530482"
+            },
+            {
+                "originalKey": "marketing strategies",
+                "original_value": "Marketing",
+                "Wikidata_ID": "Q39809"
+            },
+            {
+                "originalKey": "diversification",
+                "original_value": "Business diversification",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "valorization of areas considered as marginal and progressively abandoned",
+                "original_value": "Urban renewal",
+                "Wikidata_ID": "Q920600"
+            },
+            {
+                "originalKey": "touristic activity",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "highly utilized locations",
+                "original_value": "Urban area",
+                "Wikidata_ID": "Q702492"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "VC",
+                "original_value": "Venture_capital",
+                "Wikidata_ID": "Q219409"
+            },
+            {
+                "originalKey": "Traditional",
+                "original_value": "Tradition",
+                "Wikidata_ID": "Q82821"
+            },
+            {
+                "originalKey": "Innovative",
+                "original_value": "Innovation",
+                "Wikidata_ID": "Q174165"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "climate change forecast",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            },
+            {
+                "originalKey": "organic",
+                "original_value": "Organic farming",
+                "Wikidata_ID": "Q165647"
+            },
+            {
+                "originalKey": "Cropland",
+                "original_value": "Cropland",
+                "Wikidata_ID": "Q3395383"
+            },
+            {
+                "originalKey": "vineyards",
+                "original_value": "Vineyard",
+                "Wikidata_ID": "Q22715"
+            },
+            {
+                "originalKey": "Natural",
+                "original_value": "Nature",
+                "Wikidata_ID": "Q7860"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "climate change",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            },
+            {
+                "originalKey": "vineyards sustainability",
+                "original_value": "Sustainable agriculture",
+                "Wikidata_ID": "Q2751054"
+            },
+            {
+                "originalKey": "wine quality",
+                "original_value": "Wine",
+                "Wikidata_ID": "Q282"
+            },
+            {
+                "originalKey": "vineyard cultivation",
+                "original_value": "Viticulture",
+                "Wikidata_ID": "Q253140"
+            },
+            {
+                "originalKey": "marginal areas",
+                "original_value": "Marginal land",
+                "Wikidata_ID": "Q25051759"
+            }
+        ]
+    }
+]

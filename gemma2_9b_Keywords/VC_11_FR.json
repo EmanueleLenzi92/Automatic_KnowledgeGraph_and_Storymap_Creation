@@ -1,0 +1,317 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "FRANCE INRAE",
+                "original_value": "INRAE",
+                "Wikidata_ID": "Q1665106"
+            },
+            {
+                "originalKey": "Milk lamb",
+                "original_value": "Lamb",
+                "Wikidata_ID": "Q366735"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Corsican mountains",
+                "original_value": "Corsican Mountains",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Corsica",
+                "original_value": "Corsica",
+                "Wikidata_ID": "Q14112"
+            },
+            {
+                "originalKey": "PDO Brocciu",
+                "original_value": "Brocciu",
+                "Wikidata_ID": "Q761524"
+            },
+            {
+                "originalKey": "PGI on milk lamb",
+                "original_value": "Protected Geographical Indication",
+                "Wikidata_ID": "Q363268"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            },
+            {
+                "originalKey": "Province",
+                "original_value": "Province",
+                "Wikidata_ID": "Q34876"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            },
+            {
+                "originalKey": "employment",
+                "original_value": "Employment",
+                "Wikidata_ID": "Q656365"
+            },
+            {
+                "originalKey": "Province",
+                "original_value": "Province",
+                "Wikidata_ID": "Q34876"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "high reputation products",
+                "original_value": "Brand recognition",
+                "Wikidata_ID": "Q1900597"
+            },
+            {
+                "originalKey": "coexistence between mountainous area and plains",
+                "original_value": "Mountainous region",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "competing access to milk (for processing or feeding the lamb)",
+                "original_value": "Milk production",
+                "Wikidata_ID": "Q125876387"
+            },
+            {
+                "originalKey": "strategy of localisation",
+                "original_value": "Localization strategy",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "contribution to villages vividness",
+                "original_value": "Rural development",
+                "Wikidata_ID": "Q3045473"
+            },
+            {
+                "originalKey": "resources linked to pastoral breeding (breeds, feeding species)",
+                "original_value": "Pastoralism",
+                "Wikidata_ID": "Q9056738"
+            },
+            {
+                "originalKey": "know-how",
+                "original_value": "Traditional knowledge",
+                "Wikidata_ID": "Q1428168"
+            },
+            {
+                "originalKey": "traditionnal dishes and local culinary heritage",
+                "original_value": "Cuisine",
+                "Wikidata_ID": "Q1778821"
+            },
+            {
+                "originalKey": "milk lambs",
+                "original_value": "Lamb",
+                "Wikidata_ID": "Q366735"
+            },
+            {
+                "originalKey": "dairy producers",
+                "original_value": "Dairy farming",
+                "Wikidata_ID": "Q14096331"
+            },
+            {
+                "originalKey": "local markets",
+                "original_value": "Local economy",
+                "Wikidata_ID": "Q159810"
+            },
+            {
+                "originalKey": "butcher shops",
+                "original_value": "Butchery",
+                "Wikidata_ID": "Q329737"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "breeds",
+                "original_value": "Domesticated animal breeds",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "feeding species",
+                "original_value": "Food chain",
+                "Wikidata_ID": "Q159462"
+            },
+            {
+                "originalKey": "milk lamb and dairy production",
+                "original_value": "Sheep farming",
+                "Wikidata_ID": "Q1790941"
+            },
+            {
+                "originalKey": "agriculture modernization and specialization",
+                "original_value": "Agricultural intensification",
+                "Wikidata_ID": "Q1148482"
+            },
+            {
+                "originalKey": "food production with food uses",
+                "original_value": "Food system",
+                "Wikidata_ID": "Q5465532"
+            },
+            {
+                "originalKey": "cooking, eating habits",
+                "original_value": "Culinary arts",
+                "Wikidata_ID": "Q2111686"
+            },
+            {
+                "originalKey": "Current",
+                "original_value": "Present day",
+                "Wikidata_ID": "Q193168"
+            },
+            {
+                "originalKey": "Traditional",
+                "original_value": "Tradition",
+                "Wikidata_ID": "Q82821"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "PGI",
+                "original_value": "Protected geographical indication",
+                "Wikidata_ID": "Q363268"
+            },
+            {
+                "originalKey": "Grassland",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            },
+            {
+                "originalKey": "Natural land",
+                "original_value": "Natural land",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "agrosylvopastoral systems",
+                "original_value": "Agrosilvopastoralism",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Austria",
+                "original_value": "Austria",
+                "Wikidata_ID": "Q40"
+            },
+            {
+                "originalKey": "Switzerland",
+                "original_value": "Switzerland",
+                "Wikidata_ID": "Q39"
+            },
+            {
+                "originalKey": "Serbia",
+                "original_value": "Serbia",
+                "Wikidata_ID": "Q403"
+            },
+            {
+                "originalKey": "Spain",
+                "original_value": "Spain",
+                "Wikidata_ID": "Q29"
+            }
+        ]
+    }
+]

@@ -1,0 +1,306 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "ROMANIA",
+                "original_value": "Romania",
+                "Wikidata_ID": "Q218"
+            },
+            {
+                "originalKey": "Piatra Craiului National Park",
+                "original_value": "Piatra Craiului National Park",
+                "Wikidata_ID": "Q3364425"
+            },
+            {
+                "originalKey": "Association of Ecotourism in Romania (AER)",
+                "original_value": "Association of Ecotourism in Romania",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "ecotourism",
+                "original_value": "Ecotourism",
+                "Wikidata_ID": "Q187449"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Southern Romanian Carpathian Mountains",
+                "original_value": "Southern Carpathians",
+                "Wikidata_ID": "Q217202"
+            },
+            {
+                "originalKey": "Moeciu commune",
+                "original_value": "Moieciu de Sus",
+                "Wikidata_ID": "Q1617846"
+            },
+            {
+                "originalKey": "Braşov County",
+                "original_value": "Brașov County",
+                "Wikidata_ID": "Q182614"
+            },
+            {
+                "originalKey": "Transylvania",
+                "original_value": "Transylvania",
+                "Wikidata_ID": "Q39473"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Piatra Craiului National Park",
+                "original_value": "Piatra Craiului National Park",
+                "Wikidata_ID": "Q3364425"
+            },
+            {
+                "originalKey": "ecotourism",
+                "original_value": "Ecotourism",
+                "Wikidata_ID": "Q187449"
+            },
+            {
+                "originalKey": "Association of Ecotourism in Romania (AER)",
+                "original_value": "Association of Ecotourism in Romania",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Piatra Craiului",
+                "original_value": "Piatra Craiului Mountains",
+                "Wikidata_ID": "Q1072058"
+            },
+            {
+                "originalKey": "Romanian Carpathians",
+                "original_value": "Carpathian Mountains",
+                "Wikidata_ID": "Q1288"
+            },
+            {
+                "originalKey": "'Prăpăstiile Zărneștilor'",
+                "original_value": "Prapaestiile Zarnestilor",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Cold Mountain",
+                "original_value": "Cold Mountain (film)",
+                "Wikidata_ID": "Q390097"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Rural tourism",
+                "original_value": "Rural tourism",
+                "Wikidata_ID": "Q367125"
+            },
+            {
+                "originalKey": "Piatra Craiului National Park",
+                "original_value": "Piatra Craiului National Park",
+                "Wikidata_ID": "Q3364425"
+            },
+            {
+                "originalKey": "climate change",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "ecotourism",
+                "original_value": "Ecotourism",
+                "Wikidata_ID": "Q187449"
+            },
+            {
+                "originalKey": "National Park",
+                "original_value": "National park",
+                "Wikidata_ID": "Q46169"
+            },
+            {
+                "originalKey": "wolf",
+                "original_value": "Wolf",
+                "Wikidata_ID": "Q18498"
+            },
+            {
+                "originalKey": "lynx",
+                "original_value": "Lynx",
+                "Wikidata_ID": "Q677014"
+            },
+            {
+                "originalKey": "bear",
+                "original_value": "Bear",
+                "Wikidata_ID": "Q11788"
+            },
+            {
+                "originalKey": "hiking",
+                "original_value": "Hiking",
+                "Wikidata_ID": "Q12014035"
+            },
+            {
+                "originalKey": "mountain biking",
+                "original_value": "Mountain biking",
+                "Wikidata_ID": "Q520611"
+            },
+            {
+                "originalKey": "eco-lodges",
+                "original_value": "Eco-lodge",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "guesthouses",
+                "original_value": "Guesthouse",
+                "Wikidata_ID": "Q2460422"
+            },
+            {
+                "originalKey": "Grassland",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            },
+            {
+                "originalKey": "Forestry",
+                "original_value": "Forestry",
+                "Wikidata_ID": "Q38112"
+            },
+            {
+                "originalKey": "Natural land",
+                "original_value": "Land use",
+                "Wikidata_ID": "Q1165944"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Piatra Craiului National Park",
+                "original_value": "Piatra Craiului National Park",
+                "Wikidata_ID": "Q3364425"
+            },
+            {
+                "originalKey": "Oraş Zărneşti",
+                "original_value": "Zărnești",
+                "Wikidata_ID": "Q248959"
+            },
+            {
+                "originalKey": "Moeciu",
+                "original_value": "Moieciu de Sus",
+                "Wikidata_ID": "Q1617846"
+            },
+            {
+                "originalKey": "Bran",
+                "original_value": "Bran, Brașov County",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Rucăr",
+                "original_value": "Rucăr",
+                "Wikidata_ID": "Q16425532"
+            },
+            {
+                "originalKey": "Dragoslavele",
+                "original_value": "Dragoslavele",
+                "Wikidata_ID": "Q12724737"
+            },
+            {
+                "originalKey": "Dâmbovicioara",
+                "original_value": "Dâmbovicioara",
+                "Wikidata_ID": "Q16425485"
+            }
+        ]
+    }
+]

@@ -1,0 +1,262 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "Hungary",
+                "original_value": "Hungary",
+                "Wikidata_ID": "Q28"
+            },
+            {
+                "originalKey": "ethnography",
+                "original_value": "Ethnography",
+                "Wikidata_ID": "Q132151"
+            },
+            {
+                "originalKey": "community-based exhibition",
+                "original_value": "Community art",
+                "Wikidata_ID": "Q2801695"
+            },
+            {
+                "originalKey": "sustainable knowledge",
+                "original_value": "Sustainable development",
+                "Wikidata_ID": "Q131201"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Börzsöny Mountain",
+                "original_value": "Börzsöny Mountains",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Kóspallag",
+                "original_value": "Kóspallag",
+                "Wikidata_ID": "Q1185508"
+            },
+            {
+                "originalKey": "Pest county",
+                "original_value": "Pest County",
+                "Wikidata_ID": "Q188612"
+            },
+            {
+                "originalKey": "Vác",
+                "original_value": "Vác",
+                "Wikidata_ID": "Q207408"
+            },
+            {
+                "originalKey": "Danube-Ipoly National Park",
+                "original_value": "Danube–Ipoly National Park",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "traditional agricultural",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "rural lifestyle knowledge",
+                "original_value": "Rural life",
+                "Wikidata_ID": "Q175185"
+            },
+            {
+                "originalKey": "modern technology",
+                "original_value": "Technology",
+                "Wikidata_ID": "Q11016"
+            },
+            {
+                "originalKey": "local associations",
+                "original_value": "Community organization",
+                "Wikidata_ID": "Q3269648"
+            },
+            {
+                "originalKey": "universities",
+                "original_value": "University",
+                "Wikidata_ID": "Q3918"
+            },
+            {
+                "originalKey": "local agro-knowledge",
+                "original_value": "Traditional ecological knowledge",
+                "Wikidata_ID": "Q7832334"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "local knowledge",
+                "original_value": "Local knowledge",
+                "Wikidata_ID": "Q1428168"
+            },
+            {
+                "originalKey": "mushroom hiking",
+                "original_value": "Mushroom foraging",
+                "Wikidata_ID": "Q2391676"
+            },
+            {
+                "originalKey": "local fruit trees",
+                "original_value": "Fruit tree",
+                "Wikidata_ID": "Q904653"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "house ownership",
+                "original_value": "Homeownership",
+                "Wikidata_ID": "Q98108964"
+            },
+            {
+                "originalKey": "private property",
+                "original_value": "Private property",
+                "Wikidata_ID": "Q555911"
+            },
+            {
+                "originalKey": "community planning",
+                "original_value": "Community planning",
+                "Wikidata_ID": "Q69883"
+            },
+            {
+                "originalKey": "ecological point of view",
+                "original_value": "Environmentalism",
+                "Wikidata_ID": "Q2855609"
+            },
+            {
+                "originalKey": "conservation and development",
+                "original_value": "Conservation",
+                "Wikidata_ID": "Q342041"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "community planning",
+                "original_value": "Community planning",
+                "Wikidata_ID": "Q69883"
+            },
+            {
+                "originalKey": "traditional agricultural technology",
+                "original_value": "Traditional agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "New governance systems",
+                "original_value": "Governance",
+                "Wikidata_ID": "Q1553864"
+            },
+            {
+                "originalKey": "Forestry",
+                "original_value": "Forestry",
+                "Wikidata_ID": "Q38112"
+            },
+            {
+                "originalKey": "Natural land",
+                "original_value": "Land use",
+                "Wikidata_ID": "Q1165944"
+            }
+        ]
+    }
+]

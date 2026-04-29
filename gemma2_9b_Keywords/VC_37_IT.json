@@ -1,0 +1,242 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "ITALY",
+                "original_value": "Italy",
+                "Wikidata_ID": "Q38"
+            },
+            {
+                "originalKey": "VINIDEA",
+                "original_value": "Vinidea",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "OFENA",
+                "original_value": "Ofena",
+                "Wikidata_ID": "Q50113"
+            },
+            {
+                "originalKey": "Masciarelli",
+                "original_value": "Masciarelli",
+                "Wikidata_ID": "Q722215"
+            },
+            {
+                "originalKey": "Pasetti",
+                "original_value": "Azienda Agricola Pasetti",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Marramiero",
+                "original_value": "Cantina Marramiero",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Chiusagrande",
+                "original_value": "Chiusagrande",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Cataldi Madonna",
+                "original_value": "Cantina Cataldi Madonna",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Gentili",
+                "original_value": "InAlto (azienda agricola)",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "De Cecco",
+                "original_value": "De Cecco",
+                "Wikidata_ID": "Q931123"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Viticulture",
+                "original_value": "Viticulture",
+                "Wikidata_ID": "Q253140"
+            },
+            {
+                "originalKey": "Climate change",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            },
+            {
+                "originalKey": "Tourism",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Gran Sasso National Park",
+                "original_value": "Gran Sasso and Monti della Laga National Park",
+                "Wikidata_ID": "Q1027914"
+            },
+            {
+                "originalKey": "Transumanza (tratturi)",
+                "original_value": "Tratturo",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "safron (di Navelli)",
+                "original_value": "Saffron",
+                "Wikidata_ID": "Q25434"
+            },
+            {
+                "originalKey": "Canestrato di Castel del Monte",
+                "original_value": "Canestrato di Castelvetrano",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "water shortage",
+                "original_value": "Water scarcity",
+                "Wikidata_ID": "Q5376358"
+            },
+            {
+                "originalKey": "worker cooperatives",
+                "original_value": "Worker cooperative",
+                "Wikidata_ID": "Q1939471"
+            },
+            {
+                "originalKey": "value chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "cover crop",
+                "original_value": "Cover crop",
+                "Wikidata_ID": "Q3001783"
+            },
+            {
+                "originalKey": "reductive winemaking",
+                "original_value": "Reductive winemaking",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Grassland Natural land",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            },
+            {
+                "originalKey": "Natural",
+                "original_value": "Nature",
+                "Wikidata_ID": "Q7860"
+            }
+        ]
+    }
+]

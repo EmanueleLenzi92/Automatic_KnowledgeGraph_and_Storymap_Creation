@@ -1,0 +1,311 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "ROMANIA",
+                "original_value": "Romania",
+                "Wikidata_ID": "Q218"
+            },
+            {
+                "originalKey": "Dulceață",
+                "original_value": "Dulce de fructe",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Mountain Product",
+                "original_value": "Protected designation of origin",
+                "Wikidata_ID": "Q13439060"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Southern Romanian Carpathian Mountains",
+                "original_value": "Southern Carpathians",
+                "Wikidata_ID": "Q217202"
+            },
+            {
+                "originalKey": "Valea Doftanei commune",
+                "original_value": "Valea Doftanei",
+                "Wikidata_ID": "Q2465515"
+            },
+            {
+                "originalKey": "Prahova County",
+                "original_value": "Prahova County",
+                "Wikidata_ID": "Q188665"
+            },
+            {
+                "originalKey": "Eastern Carpathians",
+                "original_value": "Eastern Carpathians",
+                "Wikidata_ID": "Q458368"
+            },
+            {
+                "originalKey": "Southern Carpathians",
+                "original_value": "Southern Carpathians",
+                "Wikidata_ID": "Q217202"
+            },
+            {
+                "originalKey": "Bucegi mountains",
+                "original_value": "Bucegi Mountains",
+                "Wikidata_ID": "Q841691"
+            },
+            {
+                "originalKey": "Sinaiai",
+                "original_value": "Sinaia",
+                "Wikidata_ID": "Q213296"
+            },
+            {
+                "originalKey": "Busteni",
+                "original_value": "Bușteni",
+                "Wikidata_ID": "Q265012"
+            },
+            {
+                "originalKey": "Peles Castle",
+                "original_value": "Peles Castle",
+                "Wikidata_ID": "Q917702"
+            },
+            {
+                "originalKey": "Cantacuzino Castles",
+                "original_value": "Cantacuzino Palace",
+                "Wikidata_ID": "Q4540126"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "jam",
+                "original_value": "Jam",
+                "Wikidata_ID": "Q74048276"
+            },
+            {
+                "originalKey": "Dulceață",
+                "original_value": "Dulceață",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Romania",
+                "original_value": "Romania",
+                "Wikidata_ID": "Q218"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Cultivated fruits",
+                "original_value": "Fruit",
+                "Wikidata_ID": "Q3314483"
+            },
+            {
+                "originalKey": "vegetables",
+                "original_value": "Vegetable",
+                "Wikidata_ID": "Q11004"
+            },
+            {
+                "originalKey": "flowers",
+                "original_value": "Flower",
+                "Wikidata_ID": "Q506"
+            },
+            {
+                "originalKey": "berries",
+                "original_value": "Berry",
+                "Wikidata_ID": "Q16128920"
+            },
+            {
+                "originalKey": "Dulceață",
+                "original_value": "Dulceață",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Dulceață",
+                "original_value": "Dulceață",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Valea Doftanei commune",
+                "original_value": "Valea Doftanei",
+                "Wikidata_ID": "Q2465515"
+            },
+            {
+                "originalKey": "Mountain Product",
+                "original_value": "Protected designation of origin",
+                "Wikidata_ID": "Q13439060"
+            },
+            {
+                "originalKey": "covid",
+                "original_value": "COVID-19 pandemic",
+                "Wikidata_ID": "Q81068910"
+            },
+            {
+                "originalKey": "value chains",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "supermarkets in Romania",
+                "original_value": "Supermarket",
+                "Wikidata_ID": "Q180846"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "VC (Value Chain)",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Forestry",
+                "original_value": "Forestry",
+                "Wikidata_ID": "Q38112"
+            },
+            {
+                "originalKey": "Natural land",
+                "original_value": "Land use",
+                "Wikidata_ID": "Q1165944"
+            },
+            {
+                "originalKey": "Natural",
+                "original_value": "Nature",
+                "Wikidata_ID": "Q7860"
+            },
+            {
+                "originalKey": "cultural",
+                "original_value": "Culture",
+                "Wikidata_ID": "Q11042"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Optional Quality Term (OQT)",
+                "original_value": "Protected designation of origin",
+                "Wikidata_ID": "Q13439060"
+            },
+            {
+                "originalKey": "Mountain Products",
+                "original_value": "Geographical indication",
+                "Wikidata_ID": "Q325668"
+            },
+            {
+                "originalKey": "National Mountain Area Agency",
+                "original_value": "Ministry of Agriculture and Rural Development (Romania)",
+                "Wikidata_ID": "Q2528718"
+            },
+            {
+                "originalKey": "National Registry of Mountain Products",
+                "original_value": "None found",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Mountain Development Offices",
+                "original_value": "None found",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "National Consumers Protection Authority",
+                "original_value": "National Consumer Protection Authority (Romania)",
+                "Wikidata_ID": null
+            }
+        ]
+    }
+]

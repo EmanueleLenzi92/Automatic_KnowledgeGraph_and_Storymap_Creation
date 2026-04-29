@@ -1,0 +1,296 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "SPAIN",
+                "original_value": "Spain",
+                "Wikidata_ID": "Q29"
+            },
+            {
+                "originalKey": "Asociación de Propietarios para la Regulación Micológica Conjunta Montes de Soria",
+                "original_value": "Asociacion de Propietarios para la Regulacion Micologica Conjunta Montes de Soria",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Soria",
+                "original_value": "Soria",
+                "Wikidata_ID": "Q12155"
+            },
+            {
+                "originalKey": "Navaleno",
+                "original_value": "Navaleno",
+                "Wikidata_ID": "Q516654"
+            },
+            {
+                "originalKey": "Michelin star",
+                "original_value": "Michelin Star",
+                "Wikidata_ID": "Q214844"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Iberian System",
+                "original_value": "Iberian System",
+                "Wikidata_ID": "Q201496"
+            },
+            {
+                "originalKey": "Navaleno",
+                "original_value": "Navaleno",
+                "Wikidata_ID": "Q516654"
+            },
+            {
+                "originalKey": "Sierra de Cabreja",
+                "original_value": "Sierra de Cabreja",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Picos de Urbión",
+                "original_value": "Picos de Urbión",
+                "Wikidata_ID": "Q3752138"
+            },
+            {
+                "originalKey": "Cañón del Río Lobos Natural Park",
+                "original_value": "Cañón del Río Lobos Natural Park",
+                "Wikidata_ID": "Q3385422"
+            },
+            {
+                "originalKey": "Bosque del Pinar Grande",
+                "original_value": "Bosque del Pinar Grande",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Montes de Soria",
+                "original_value": "Montes de Soria",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agricultural holding",
+                "Wikidata_ID": "Q131596"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Non-wood forest products (NWFPs)",
+                "original_value": "Non-timber forest products",
+                "Wikidata_ID": "Q1810296"
+            },
+            {
+                "originalKey": "UN Sustainable Development Goals (SDGs)",
+                "original_value": "Sustainable Development Goals",
+                "Wikidata_ID": "Q7649586"
+            },
+            {
+                "originalKey": "European Green Deal",
+                "original_value": "European Green Deal",
+                "Wikidata_ID": "Q79198143"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Lactarius deliciosus",
+                "original_value": "Lactarius_deliciosus",
+                "Wikidata_ID": "Q62138"
+            },
+            {
+                "originalKey": "Hygrophorus",
+                "original_value": "Hygrophorus",
+                "Wikidata_ID": "Q622043"
+            },
+            {
+                "originalKey": "Tricholoma equestre",
+                "original_value": "Tricholoma_equestre",
+                "Wikidata_ID": "Q312756"
+            },
+            {
+                "originalKey": "Tricholoma terreum",
+                "original_value": "Tricholoma_terreum",
+                "Wikidata_ID": "Q27266"
+            },
+            {
+                "originalKey": "Boletus edulis",
+                "original_value": "Boletus_edulis",
+                "Wikidata_ID": "Q19740"
+            },
+            {
+                "originalKey": "Boletus pinophilus",
+                "original_value": "Boletus_pinophilus",
+                "Wikidata_ID": "Q1415435"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Climate Change",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            },
+            {
+                "originalKey": "Municipal Ordinances",
+                "original_value": "Municipal ordinance",
+                "Wikidata_ID": "Q843713"
+            },
+            {
+                "originalKey": "traceability",
+                "original_value": "Traceability",
+                "Wikidata_ID": "Q899704"
+            },
+            {
+                "originalKey": "food safety",
+                "original_value": "Food safety",
+                "Wikidata_ID": "Q909821"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "traceability control system",
+                "original_value": "Traceability",
+                "Wikidata_ID": "Q899704"
+            },
+            {
+                "originalKey": "species identification centers",
+                "original_value": "Species identification",
+                "Wikidata_ID": "Q2039217"
+            },
+            {
+                "originalKey": "mycotourism",
+                "original_value": "Mycotourism",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "rural tourism",
+                "original_value": "Rural tourism",
+                "Wikidata_ID": "Q367125"
+            },
+            {
+                "originalKey": "Forestry",
+                "original_value": "Forestry",
+                "Wikidata_ID": "Q38112"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "mycological exploitation",
+                "original_value": "Mushroom cultivation",
+                "Wikidata_ID": "Q2067736"
+            },
+            {
+                "originalKey": "mountains of León",
+                "original_value": "León (province)",
+                "Wikidata_ID": "Q71140"
+            },
+            {
+                "originalKey": "sierras of Salamanca",
+                "original_value": "Salamanca (province)",
+                "Wikidata_ID": "Q71080"
+            },
+            {
+                "originalKey": "Zamora",
+                "original_value": "Zamora (province)",
+                "Wikidata_ID": "Q71113"
+            },
+            {
+                "originalKey": "Sierra de Cameros",
+                "original_value": "Sierra de Cameros",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "La Rioja",
+                "original_value": "La Rioja",
+                "Wikidata_ID": "Q5727"
+            }
+        ]
+    }
+]

@@ -1,0 +1,277 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "Maleshevija",
+                "original_value": "North Macedonia",
+                "Wikidata_ID": "Q221"
+            },
+            {
+                "originalKey": "Pcelarstvo Bobolibbksi",
+                "original_value": null,
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Shumi Med",
+                "original_value": null,
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Maleshevski Med",
+                "original_value": null,
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Pcelarstvo Radinski",
+                "original_value": null,
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Federation of Farmers of Republic of Macedonia",
+                "original_value": "Agriculture in North Macedonia",
+                "Wikidata_ID": "Q2827191"
+            },
+            {
+                "originalKey": "Macedonian Organic Producers Federation",
+                "original_value": null,
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Mountain Meleshevija",
+                "original_value": "Maleshevska Mountains",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Republic of North Macedonia",
+                "original_value": "North Macedonia",
+                "Wikidata_ID": "Q221"
+            },
+            {
+                "originalKey": "Bregalnica",
+                "original_value": "Bregalnica River",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Strumica",
+                "original_value": "Strumica River",
+                "Wikidata_ID": "Q149214"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            },
+            {
+                "originalKey": "employment",
+                "original_value": "Employment",
+                "Wikidata_ID": "Q656365"
+            },
+            {
+                "originalKey": "Province",
+                "original_value": "Province",
+                "Wikidata_ID": "Q34876"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Macedonia",
+                "original_value": "North Macedonia",
+                "Wikidata_ID": "Q221"
+            },
+            {
+                "originalKey": "Mediterranean climate",
+                "original_value": "Mediterranean climate",
+                "Wikidata_ID": "Q13996"
+            },
+            {
+                "originalKey": "Continental climate",
+                "original_value": "Continental climate",
+                "Wikidata_ID": "Q185005"
+            },
+            {
+                "originalKey": "Mountainous climate",
+                "original_value": "Highland climate",
+                "Wikidata_ID": "Q859654"
+            },
+            {
+                "originalKey": "Royal jelly",
+                "original_value": "Royal jelly",
+                "Wikidata_ID": "Q202501"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Global climate change",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            },
+            {
+                "originalKey": "environmental pollution",
+                "original_value": "Environmental pollution",
+                "Wikidata_ID": "Q58734"
+            },
+            {
+                "originalKey": "diseases",
+                "original_value": "Disease",
+                "Wikidata_ID": "Q12136"
+            },
+            {
+                "originalKey": "Chemicals",
+                "original_value": "Chemical",
+                "Wikidata_ID": "Q79529"
+            },
+            {
+                "originalKey": "honey",
+                "original_value": "Honey",
+                "Wikidata_ID": "Q10987"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Royal Jelly",
+                "original_value": "Royal jelly",
+                "Wikidata_ID": "Q202501"
+            },
+            {
+                "originalKey": "bee products",
+                "original_value": "Beekeeping",
+                "Wikidata_ID": "Q176353"
+            },
+            {
+                "originalKey": "Royalactin",
+                "original_value": "Royalactin",
+                "Wikidata_ID": "Q24769961"
+            },
+            {
+                "originalKey": "Grassland",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            },
+            {
+                "originalKey": "Forestry",
+                "original_value": "Forestry",
+                "Wikidata_ID": "Q38112"
+            },
+            {
+                "originalKey": "Natural land",
+                "original_value": "Land use",
+                "Wikidata_ID": "Q1165944"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "honey",
+                "original_value": "Honey",
+                "Wikidata_ID": "Q10987"
+            },
+            {
+                "originalKey": "dried fruits",
+                "original_value": "Dried fruit",
+                "Wikidata_ID": "Q234901"
+            }
+        ]
+    }
+]

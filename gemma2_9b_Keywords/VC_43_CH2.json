@@ -1,0 +1,256 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "Vacherin Mont-d'Or",
+                "original_value": "Vacherin Mont d'Or",
+                "Wikidata_ID": "Q662125"
+            },
+            {
+                "originalKey": "protected designation of origin (PDO)",
+                "original_value": "Protected designation of origin",
+                "Wikidata_ID": "Q13439060"
+            },
+            {
+                "originalKey": "Switzerland",
+                "original_value": "Switzerland",
+                "Wikidata_ID": "Q39"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Jura",
+                "original_value": "Jura Mountains",
+                "Wikidata_ID": "Q178611"
+            },
+            {
+                "originalKey": "Apples; Aubonne; Ballens; Berolle; Bière; Bougy-Villars; Féchy; Gimel; Longirod; Marchissy; Mollens (VD); Montherod; Saint-George; Saint-Livres; Saint-Oyens; Saubraz; Bettens; Bournens; Boussens; La Chaux (Cossonay); Chavannes-le-Veyron; Chevilly; Cossonay; Cottens (VD); Cuarnens; Daillens; Dizy; Eclépens; Ferreyres; Gollion; Grancy; L'Isle; Lussery-Villars; Mauraz; Mex (VD); Moiry; Mont-la-Ville; Montricher; Orny; Pampigny; Penthalaz; Penthaz; Pompaples; La Sarraz; Senarclens; Sévery; Sullens; Vufflens-la-Ville; Bonvillars; Bullet; Champagne; Concise; Corcelles-près-Concise; Fiez; Fontaines-sur-Grandson; Giez; Grandevent; Grandson; Mauborget; Mutrux; Novalles; Onnens (VD); Provence; Sainte-Croix; Tévenon; Aclens; Bremblens; Buchillon; Bussy-Chardonney; Chigny; Clarmont; Denens; Echichens; Etoy; Lavigny; Lonay; Lully (VD); Lussy-sur-Morges; Morges; Reverolle; Romanel-sur-Morges; Saint-Prex; Tolochenaz; Vaux-sur-Morges; Villars-sous-Yens; Vufflens-le-Château; Vullierens; Yens; Arzier-Le Muids; Bassins; Saint-Cergue; Le Vaud; L'Abergement; Agiez; Arnex-sur-Orbe; Ballaigues; Baulmes; Bavois; Bofflens; Bretonnières; Les Clées; Croy; Juriens; Lignerolle; Montcherand; Orbe; La Praz; Premier; Rances; Romainmôtier-Envy; Sergey; Valeyres-sous-Rances; Vallorbe; Vaulion; Vuiteboeuf; Allaman; Essertines-sur-Rolle; L'Abbaye; Le Chenit; Le Lieu; Orges; Vugelles-La Mothe",
+                "original_value": "Jura Mountains",
+                "Wikidata_ID": "Q178611"
+            },
+            {
+                "originalKey": "limestone rocks",
+                "original_value": "Limestone",
+                "Wikidata_ID": "Q23757"
+            },
+            {
+                "originalKey": "peasant clockmakers",
+                "original_value": "Horologist",
+                "Wikidata_ID": "Q186398"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "quality scheme",
+                "original_value": "Quality management system",
+                "Wikidata_ID": "Q608513"
+            },
+            {
+                "originalKey": "territorial identitiy",
+                "original_value": "Geographical indication",
+                "Wikidata_ID": "Q325668"
+            },
+            {
+                "originalKey": "PDO",
+                "original_value": "Protected designation of origin",
+                "Wikidata_ID": "Q13439060"
+            },
+            {
+                "originalKey": "dairy producers",
+                "original_value": "Dairy farming",
+                "Wikidata_ID": "Q14096331"
+            },
+            {
+                "originalKey": "extensive grazing",
+                "original_value": "Extensive livestock farming",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "wooden pastures",
+                "original_value": "Pasture",
+                "Wikidata_ID": "Q30121"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "pastures",
+                "original_value": "Pasture",
+                "Wikidata_ID": "Q30121"
+            },
+            {
+                "originalKey": "Swiss cultural landscape",
+                "original_value": "Cultural landscape",
+                "Wikidata_ID": "Q1129474"
+            },
+            {
+                "originalKey": "forest",
+                "original_value": "Forest",
+                "Wikidata_ID": "Q4421"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "climate change",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            },
+            {
+                "originalKey": "droughts",
+                "original_value": "Drought",
+                "Wikidata_ID": "Q43059"
+            },
+            {
+                "originalKey": "spruce trees",
+                "original_value": "Norway spruce",
+                "Wikidata_ID": "Q145992"
+            },
+            {
+                "originalKey": "grassland production",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "VC (Value Chain)",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Grassland",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            },
+            {
+                "originalKey": "Forestry",
+                "original_value": "Forestry",
+                "Wikidata_ID": "Q38112"
+            },
+            {
+                "originalKey": "Natural",
+                "original_value": "Nature",
+                "Wikidata_ID": "Q7860"
+            },
+            {
+                "originalKey": "social",
+                "original_value": "Society",
+                "Wikidata_ID": "Q8425"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Vacherin cheese",
+                "original_value": "Vacherin cheese",
+                "Wikidata_ID": "Q1222703"
+            },
+            {
+                "originalKey": "PDO",
+                "original_value": "Protected designation of origin",
+                "Wikidata_ID": "Q13439060"
+            }
+        ]
+    }
+]

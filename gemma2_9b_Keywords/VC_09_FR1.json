@@ -1,0 +1,332 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "FRANCE",
+                "original_value": "France",
+                "Wikidata_ID": "Q142"
+            },
+            {
+                "originalKey": "Agritourism",
+                "original_value": "Agritourism",
+                "Wikidata_ID": "Q1956672"
+            },
+            {
+                "originalKey": "Drôme",
+                "original_value": "Drôme",
+                "Wikidata_ID": "Q3364"
+            },
+            {
+                "originalKey": "Turism service of Drome departement",
+                "original_value": "Tourism in the Drôme",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "CIVAM",
+                "original_value": "Confédération paysanne",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Drome Valley",
+                "original_value": "Drôme",
+                "Wikidata_ID": "Q3364"
+            },
+            {
+                "originalKey": "Drome departement",
+                "original_value": "Drôme",
+                "Wikidata_ID": "Q3364"
+            },
+            {
+                "originalKey": "Pre Alps",
+                "original_value": "Préalpes",
+                "Wikidata_ID": "Q2064507"
+            },
+            {
+                "originalKey": "Vercors Natural Park",
+                "original_value": "Vercors Regional Nature Park",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Provence",
+                "original_value": "Provence",
+                "Wikidata_ID": "Q101081"
+            },
+            {
+                "originalKey": "Rhône",
+                "original_value": "Rhone",
+                "Wikidata_ID": "Q602"
+            },
+            {
+                "originalKey": "Drôme River",
+                "original_value": "Drôme",
+                "Wikidata_ID": "Q3364"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Agriturism",
+                "original_value": "Agritourism",
+                "Wikidata_ID": "Q1956672"
+            },
+            {
+                "originalKey": "Drome",
+                "original_value": "Drôme",
+                "Wikidata_ID": "Q3364"
+            },
+            {
+                "originalKey": "VC",
+                "original_value": "Venture capital",
+                "Wikidata_ID": "Q219409"
+            },
+            {
+                "originalKey": "farmers",
+                "original_value": "Farmer",
+                "Wikidata_ID": "Q131512"
+            },
+            {
+                "originalKey": "public administrations",
+                "original_value": "Public administration",
+                "Wikidata_ID": "Q31728"
+            },
+            {
+                "originalKey": "associations",
+                "original_value": "Association",
+                "Wikidata_ID": "Q2864132"
+            },
+            {
+                "originalKey": "marketing strategies",
+                "original_value": "Marketing strategy",
+                "Wikidata_ID": "Q1363963"
+            },
+            {
+                "originalKey": "territorial identity",
+                "original_value": "Cultural identity",
+                "Wikidata_ID": "Q1368367"
+            },
+            {
+                "originalKey": "governance systems",
+                "original_value": "Governance",
+                "Wikidata_ID": "Q1553864"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "ecosystemic services",
+                "original_value": "Ecosystem services",
+                "Wikidata_ID": "Q295865"
+            },
+            {
+                "originalKey": "agroecological models",
+                "original_value": "Agroecology",
+                "Wikidata_ID": "Q396338"
+            },
+            {
+                "originalKey": "pedagological role",
+                "original_value": "Pedagogy",
+                "Wikidata_ID": "Q7922"
+            },
+            {
+                "originalKey": "agroecology",
+                "original_value": "Agroecology",
+                "Wikidata_ID": "Q396338"
+            },
+            {
+                "originalKey": "direct sale",
+                "original_value": "Direct marketing",
+                "Wikidata_ID": "Q677073"
+            },
+            {
+                "originalKey": "agricultural territorial identity",
+                "original_value": "Sense of place",
+                "Wikidata_ID": "Q7450999"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Agriturism",
+                "original_value": "Agritourism",
+                "Wikidata_ID": "Q1956672"
+            },
+            {
+                "originalKey": "Drome",
+                "original_value": "Drôme",
+                "Wikidata_ID": "Q3364"
+            },
+            {
+                "originalKey": "regulations",
+                "original_value": "Regulation",
+                "Wikidata_ID": "Q428148"
+            },
+            {
+                "originalKey": "catering",
+                "original_value": "Catering",
+                "Wikidata_ID": "Q777754"
+            },
+            {
+                "originalKey": "direct sale",
+                "original_value": "Direct marketing",
+                "Wikidata_ID": "Q677073"
+            },
+            {
+                "originalKey": "housing",
+                "original_value": "Accommodation",
+                "Wikidata_ID": "Q122067"
+            },
+            {
+                "originalKey": "pedagogical activities",
+                "original_value": "Education",
+                "Wikidata_ID": "Q8434"
+            },
+            {
+                "originalKey": "VC",
+                "original_value": "Venture capital",
+                "Wikidata_ID": "Q219409"
+            },
+            {
+                "originalKey": "Innovative",
+                "original_value": "Innovation",
+                "Wikidata_ID": "Q174165"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Agritourism",
+                "original_value": "Agritourism",
+                "Wikidata_ID": "Q1956672"
+            },
+            {
+                "originalKey": "New processes",
+                "original_value": "Process innovation",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "New marketing strategies",
+                "original_value": "Marketing strategy",
+                "Wikidata_ID": "Q1363963"
+            },
+            {
+                "originalKey": "New governance systems",
+                "original_value": "Governance",
+                "Wikidata_ID": "Q1553864"
+            },
+            {
+                "originalKey": "Cropland",
+                "original_value": "Cropland",
+                "Wikidata_ID": "Q3395383"
+            },
+            {
+                "originalKey": "Natural land",
+                "original_value": "Land use",
+                "Wikidata_ID": "Q1165944"
+            }
+        ]
+    }
+]

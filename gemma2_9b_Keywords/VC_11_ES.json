@@ -1,0 +1,251 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "SPAIN",
+                "original_value": "Spain",
+                "Wikidata_ID": "Q29"
+            },
+            {
+                "originalKey": "Somontano D.O.",
+                "original_value": "Somontano",
+                "Wikidata_ID": "Q1938017"
+            },
+            {
+                "originalKey": "Huesca",
+                "original_value": "Huesca",
+                "Wikidata_ID": "Q11967"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Spanish Pyrenees",
+                "original_value": "Pyrénées",
+                "Wikidata_ID": "Q12431"
+            },
+            {
+                "originalKey": "Ayerbe",
+                "original_value": "Ayerbe",
+                "Wikidata_ID": "Q189749"
+            },
+            {
+                "originalKey": "Sierra Loarre",
+                "original_value": "Sierra Loarre",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Pirineos",
+                "original_value": "Pyrenees",
+                "Wikidata_ID": "Q12431"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Huesca",
+                "original_value": "Huesca",
+                "Wikidata_ID": "Q11967"
+            },
+            {
+                "originalKey": "Ribera del Gállego-Cinco Villas",
+                "original_value": "Ribera del Gállego-Cinco Villas",
+                "Wikidata_ID": "Q7322326"
+            },
+            {
+                "originalKey": "Somontano",
+                "original_value": "Somontano",
+                "Wikidata_ID": "Q1938017"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Pirineos",
+                "original_value": "Pyrénées",
+                "Wikidata_ID": "Q12431"
+            },
+            {
+                "originalKey": "Romanic churches",
+                "original_value": "Romanesque architecture",
+                "Wikidata_ID": "Q46261"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "small producers",
+                "original_value": "Small business",
+                "Wikidata_ID": "Q1109680"
+            },
+            {
+                "originalKey": "production costs",
+                "original_value": "Cost of production",
+                "Wikidata_ID": "Q6753108"
+            },
+            {
+                "originalKey": "Climate change",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            },
+            {
+                "originalKey": "ripening cycles of the grapes",
+                "original_value": "Viticulture",
+                "Wikidata_ID": "Q253140"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "organic production",
+                "original_value": "Organic farming",
+                "Wikidata_ID": "Q165647"
+            },
+            {
+                "originalKey": "tourism",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "tastings",
+                "original_value": "Wine tasting",
+                "Wikidata_ID": "Q2166448"
+            },
+            {
+                "originalKey": "New products",
+                "original_value": "Product development",
+                "Wikidata_ID": "Q1395034"
+            },
+            {
+                "originalKey": "Cropland",
+                "original_value": "Cropland",
+                "Wikidata_ID": "Q3395383"
+            },
+            {
+                "originalKey": "Natural",
+                "original_value": "Nature",
+                "Wikidata_ID": "Q7860"
+            },
+            {
+                "originalKey": "social",
+                "original_value": "Society",
+                "Wikidata_ID": "Q8425"
+            },
+            {
+                "originalKey": "cultural",
+                "original_value": "Culture",
+                "Wikidata_ID": "Q11042"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Spanish wines",
+                "original_value": "Wine of Spain",
+                "Wikidata_ID": "Q1432594"
+            },
+            {
+                "originalKey": "Aragon",
+                "original_value": "Aragon",
+                "Wikidata_ID": "Q4040"
+            },
+            {
+                "originalKey": "National wine production",
+                "original_value": "Wine of Spain",
+                "Wikidata_ID": "Q1432594"
+            },
+            {
+                "originalKey": "high mountain vine-growers",
+                "original_value": "Viticulture",
+                "Wikidata_ID": "Q253140"
+            }
+        ]
+    }
+]

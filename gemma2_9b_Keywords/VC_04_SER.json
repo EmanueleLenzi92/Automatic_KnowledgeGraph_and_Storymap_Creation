@@ -1,0 +1,281 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "SERBIA",
+                "original_value": "Serbia",
+                "Wikidata_ID": "Q403"
+            },
+            {
+                "originalKey": "Potatoes",
+                "original_value": "Potato",
+                "Wikidata_ID": "Q10998"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Western Serbia",
+                "original_value": "Western Serbia",
+                "Wikidata_ID": "Q25469402"
+            },
+            {
+                "originalKey": "Dinaric Alps",
+                "original_value": "Dinaric Alps",
+                "Wikidata_ID": "Q189915"
+            },
+            {
+                "originalKey": "Ivanjica",
+                "original_value": "Ivanjica",
+                "Wikidata_ID": "Q1002841"
+            },
+            {
+                "originalKey": "Mountain Golija",
+                "original_value": "Golija National Park",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Dinaric mountains",
+                "original_value": "Dinaric Alps",
+                "Wikidata_ID": "Q189915"
+            },
+            {
+                "originalKey": "Bosnia and Herzegovina",
+                "original_value": "Bosnia and Herzegovina",
+                "Wikidata_ID": "Q225"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            },
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Ivanjica potatoes",
+                "original_value": "Ivanjica potato",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Protected Designation of Origin",
+                "original_value": "Protected designation of origin",
+                "Wikidata_ID": "Q13439060"
+            },
+            {
+                "originalKey": "Golija Mountain",
+                "original_value": "Golija Mountains",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Natural Park (IUCN Ib protection)",
+                "original_value": "IUCN protected areas",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Mali Rzav",
+                "original_value": "Rzav River",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "European climate spa",
+                "original_value": "Spa town",
+                "Wikidata_ID": "Q4946461"
+            },
+            {
+                "originalKey": "sport fishing",
+                "original_value": "Sport fishing",
+                "Wikidata_ID": "Q283534"
+            },
+            {
+                "originalKey": "mining",
+                "original_value": "Mining",
+                "Wikidata_ID": "Q44497"
+            },
+            {
+                "originalKey": "antimony",
+                "original_value": "Antimony",
+                "Wikidata_ID": "Q1099"
+            },
+            {
+                "originalKey": "forests",
+                "original_value": "Forest",
+                "Wikidata_ID": "Q4421"
+            },
+            {
+                "originalKey": "wild animals",
+                "original_value": "Wildlife",
+                "Wikidata_ID": "Q241741"
+            },
+            {
+                "originalKey": "endangered species",
+                "original_value": "Endangered species",
+                "Wikidata_ID": "Q11394"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "potatoes",
+                "original_value": "Potato",
+                "Wikidata_ID": "Q10998"
+            },
+            {
+                "originalKey": "VC",
+                "original_value": "Venture capital",
+                "Wikidata_ID": "Q219409"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "protected designation of origin",
+                "original_value": "Protected designation of origin",
+                "Wikidata_ID": "Q13439060"
+            },
+            {
+                "originalKey": "New marketing strategies",
+                "original_value": "Marketing strategy",
+                "Wikidata_ID": "Q1363963"
+            },
+            {
+                "originalKey": "Cropland",
+                "original_value": "Cropland",
+                "Wikidata_ID": "Q3395383"
+            },
+            {
+                "originalKey": "Grassland",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            },
+            {
+                "originalKey": "Forestry",
+                "original_value": "Forestry",
+                "Wikidata_ID": "Q38112"
+            },
+            {
+                "originalKey": "Natural land",
+                "original_value": "Land use",
+                "Wikidata_ID": "Q1165944"
+            },
+            {
+                "originalKey": "Natural park and protected landscape of outstanding feature",
+                "original_value": "National park",
+                "Wikidata_ID": "Q46169"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Potatoes",
+                "original_value": "Potato",
+                "Wikidata_ID": "Q10998"
+            },
+            {
+                "originalKey": "Ivanjica potatoes",
+                "original_value": "Ivanjica",
+                "Wikidata_ID": "Q1002841"
+            }
+        ]
+    }
+]

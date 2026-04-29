@@ -1,0 +1,261 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "ITALY UNIMOL",
+                "original_value": "University of Molise",
+                "Wikidata_ID": "Q1093340"
+            },
+            {
+                "originalKey": "UNIPI",
+                "original_value": "University of Pisa",
+                "Wikidata_ID": "Q645663"
+            },
+            {
+                "originalKey": "Alto Molise",
+                "original_value": "Molise",
+                "Wikidata_ID": "Q1443"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Central Appennines",
+                "original_value": "Central Apennines",
+                "Wikidata_ID": "Q1285"
+            },
+            {
+                "originalKey": "Agnone",
+                "original_value": "Agnone",
+                "Wikidata_ID": "Q221126"
+            },
+            {
+                "originalKey": "Molise",
+                "original_value": "Molise",
+                "Wikidata_ID": "Q1443"
+            },
+            {
+                "originalKey": "Fonderia Martinelli",
+                "original_value": "Fonderia Martinelli",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Confetto riccio di Agnone",
+                "original_value": "Confetto riccio di Agnone",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Caciocavallo cheese",
+                "original_value": "Caciocavallo",
+                "Wikidata_ID": "Q293037"
+            },
+            {
+                "originalKey": "Alto Molise",
+                "original_value": "Molise",
+                "Wikidata_ID": "Q1443"
+            },
+            {
+                "originalKey": "transhumance",
+                "original_value": "Transhumance",
+                "Wikidata_ID": "Q4657754"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "dairy craft skills",
+                "original_value": "Dairy farming",
+                "Wikidata_ID": "Q14096331"
+            },
+            {
+                "originalKey": "cow breeding",
+                "original_value": "Cattle breeding",
+                "Wikidata_ID": "Q80962"
+            },
+            {
+                "originalKey": "value chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "internationalization",
+                "original_value": "Globalization",
+                "Wikidata_ID": "Q7181"
+            },
+            {
+                "originalKey": "artisanal",
+                "original_value": "Artisan",
+                "Wikidata_ID": "Q1294787"
+            },
+            {
+                "originalKey": "tourism",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "local institutions",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Caciocavallo cheese",
+                "original_value": "Caciocavallo",
+                "Wikidata_ID": "Q293037"
+            },
+            {
+                "originalKey": "New marketing strategies",
+                "original_value": "Marketing strategy",
+                "Wikidata_ID": "Q1363963"
+            },
+            {
+                "originalKey": "New governance systems",
+                "original_value": "Governance",
+                "Wikidata_ID": "Q1553864"
+            },
+            {
+                "originalKey": "Cropland",
+                "original_value": "Cropland",
+                "Wikidata_ID": "Q3395383"
+            },
+            {
+                "originalKey": "Grassland",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "quality certification",
+                "original_value": "Quality certification",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "milk supply chain",
+                "original_value": "Supply chain management",
+                "Wikidata_ID": "Q492886"
+            },
+            {
+                "originalKey": "awards",
+                "original_value": "Award",
+                "Wikidata_ID": "Q618779"
+            },
+            {
+                "originalKey": "innovation strategy",
+                "original_value": "Innovation",
+                "Wikidata_ID": "Q174165"
+            }
+        ]
+    }
+]

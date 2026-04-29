@@ -1,0 +1,307 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "ITALY UNIMOL",
+                "original_value": "University_of_Molise",
+                "Wikidata_ID": "Q1093340"
+            },
+            {
+                "originalKey": "UNIPI",
+                "original_value": "University_of_Pisa",
+                "Wikidata_ID": "Q645663"
+            },
+            {
+                "originalKey": "pasta",
+                "original_value": "Pasta",
+                "Wikidata_ID": "Q178"
+            },
+            {
+                "originalKey": "bread",
+                "original_value": "Bread",
+                "Wikidata_ID": "Q7802"
+            },
+            {
+                "originalKey": "chestnut flour",
+                "original_value": "Chestnut_flour",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "wheat flour",
+                "original_value": "Wheat_flour",
+                "Wikidata_ID": "Q2249305"
+            },
+            {
+                "originalKey": "catering sector",
+                "original_value": "Food_service",
+                "Wikidata_ID": "Q41958"
+            },
+            {
+                "originalKey": "organic product certification",
+                "original_value": "Organic_farming",
+                "Wikidata_ID": "Q165647"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Southern Apennines",
+                "original_value": "Southern Apennines",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Calabria",
+                "original_value": "Calabria",
+                "Wikidata_ID": "Q1458"
+            },
+            {
+                "originalKey": "Petilia Policastro",
+                "original_value": "Petilia Policastro",
+                "Wikidata_ID": "Q54513"
+            },
+            {
+                "originalKey": "Byzantine era",
+                "original_value": "Byzantine Era",
+                "Wikidata_ID": "Q1982627"
+            },
+            {
+                "originalKey": "Crotone",
+                "original_value": "Crotone",
+                "Wikidata_ID": "Q6681"
+            },
+            {
+                "originalKey": "National Park of Sila mountain",
+                "original_value": "Sila National Park",
+                "Wikidata_ID": "Q1091298"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "chestnut",
+                "original_value": "Chestnut",
+                "Wikidata_ID": "Q129324"
+            },
+            {
+                "originalKey": "organic farming",
+                "original_value": "Organic farming",
+                "Wikidata_ID": "Q165647"
+            },
+            {
+                "originalKey": "pasta",
+                "original_value": "Pasta",
+                "Wikidata_ID": "Q178"
+            },
+            {
+                "originalKey": "flour",
+                "original_value": "Flour",
+                "Wikidata_ID": "Q36465"
+            },
+            {
+                "originalKey": "bread",
+                "original_value": "Bread",
+                "Wikidata_ID": "Q7802"
+            },
+            {
+                "originalKey": "jams",
+                "original_value": "Jam",
+                "Wikidata_ID": "Q74048276"
+            },
+            {
+                "originalKey": "cakes",
+                "original_value": "Cake",
+                "Wikidata_ID": "Q13276"
+            },
+            {
+                "originalKey": "vincotto di fichi",
+                "original_value": "Vincotto",
+                "Wikidata_ID": "Q1702733"
+            },
+            {
+                "originalKey": "figs",
+                "original_value": "Fig",
+                "Wikidata_ID": "Q36146"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Chestnut groves",
+                "original_value": "Chestnut",
+                "Wikidata_ID": "Q129324"
+            },
+            {
+                "originalKey": "sustainable way",
+                "original_value": "Sustainable agriculture",
+                "Wikidata_ID": "Q2751054"
+            },
+            {
+                "originalKey": "chestnut products",
+                "original_value": "Chestnut",
+                "Wikidata_ID": "Q129324"
+            },
+            {
+                "originalKey": "cultural heritage",
+                "original_value": "Cultural heritage",
+                "Wikidata_ID": "Q210272"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "chestnuts",
+                "original_value": "Chestnut",
+                "Wikidata_ID": "Q129324"
+            },
+            {
+                "originalKey": "climate change",
+                "original_value": "Climate_change",
+                "Wikidata_ID": "Q125928"
+            },
+            {
+                "originalKey": "local and traditional high-quality production",
+                "original_value": "Local_food",
+                "Wikidata_ID": "Q2674120"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "chestnut",
+                "original_value": "Chestnut",
+                "Wikidata_ID": "Q129324"
+            },
+            {
+                "originalKey": "flour",
+                "original_value": "Flour",
+                "Wikidata_ID": "Q36465"
+            },
+            {
+                "originalKey": "local food and wine traditions",
+                "original_value": "Local cuisine",
+                "Wikidata_ID": "Q1778821"
+            },
+            {
+                "originalKey": "environmental sustainability",
+                "original_value": "Environmental sustainability",
+                "Wikidata_ID": "Q219416"
+            },
+            {
+                "originalKey": "Cropland",
+                "original_value": "Cropland",
+                "Wikidata_ID": "Q3395383"
+            },
+            {
+                "originalKey": "Forestry",
+                "original_value": "Forestry",
+                "Wikidata_ID": "Q38112"
+            },
+            {
+                "originalKey": "Natural and cultural",
+                "original_value": "Cultural heritage",
+                "Wikidata_ID": "Q210272"
+            }
+        ]
+    }
+]

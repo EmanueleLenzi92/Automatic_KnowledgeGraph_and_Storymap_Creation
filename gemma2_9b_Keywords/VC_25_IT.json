@@ -1,0 +1,287 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "ITALY UNIMOL",
+                "original_value": "University_of_Molise",
+                "Wikidata_ID": "Q1093340"
+            },
+            {
+                "originalKey": "UNIPI",
+                "original_value": "University_of_Pisa",
+                "Wikidata_ID": "Q645663"
+            },
+            {
+                "originalKey": "VC 25 IT",
+                "original_value": "None",
+                "Wikidata_ID": "Q395712"
+            },
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Supply_chain",
+                "Wikidata_ID": "Q1824206"
+            },
+            {
+                "originalKey": "SES",
+                "original_value": "Social_ecological_system",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Euroregion Alps-Mediterranean",
+                "original_value": "Euroregion Alp-Mediterranean",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Saint-Pierre",
+                "original_value": "Saint-Pierre, Aosta Valley",
+                "Wikidata_ID": "Q35418"
+            },
+            {
+                "originalKey": "Aosta Valley",
+                "original_value": "Aosta Valley",
+                "Wikidata_ID": "Q1222"
+            },
+            {
+                "originalKey": "Aosta",
+                "original_value": "Aosta",
+                "Wikidata_ID": "Q3367"
+            },
+            {
+                "originalKey": "Turin",
+                "original_value": "Turin",
+                "Wikidata_ID": "Q495"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Reg.(UE) n.1151/2012",
+                "original_value": "Regulation (EU) No 1151/2012",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Reg.(UE) n.665/2014",
+                "original_value": "Regulation (EU) No 665/2014",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Mountain Product",
+                "original_value": "Protected designation of origin",
+                "Wikidata_ID": "Q13439060"
+            },
+            {
+                "originalKey": "agricoltural products",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "organic production of cereals",
+                "original_value": "Organic farming",
+                "Wikidata_ID": "Q165647"
+            },
+            {
+                "originalKey": "Bakery",
+                "original_value": "Bakery",
+                "Wikidata_ID": "Q274393"
+            },
+            {
+                "originalKey": "bio-architecture",
+                "original_value": "Bioarchitecture",
+                "Wikidata_ID": "Q242606"
+            },
+            {
+                "originalKey": "photovoltaics",
+                "original_value": "Photovoltaics",
+                "Wikidata_ID": "Q192127"
+            },
+            {
+                "originalKey": "heat pump",
+                "original_value": "Heat pump",
+                "Wikidata_ID": "Q131313"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "classic bakery",
+                "original_value": "Bakery",
+                "Wikidata_ID": "Q274393"
+            },
+            {
+                "originalKey": "farm",
+                "original_value": "Farm",
+                "Wikidata_ID": "Q131596"
+            },
+            {
+                "originalKey": "supply chain",
+                "original_value": "Supply chain",
+                "Wikidata_ID": "Q1824206"
+            },
+            {
+                "originalKey": "cereals",
+                "original_value": "Cereals",
+                "Wikidata_ID": "Q12117"
+            },
+            {
+                "originalKey": "breads",
+                "original_value": "Bread",
+                "Wikidata_ID": "Q7802"
+            },
+            {
+                "originalKey": "VC",
+                "original_value": "Venture capital",
+                "Wikidata_ID": "Q219409"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Exogenous",
+                "original_value": "Exogenous variable",
+                "Wikidata_ID": "Q61985482"
+            },
+            {
+                "originalKey": "sourdough",
+                "original_value": "Sourdough bread",
+                "Wikidata_ID": "Q3360560"
+            },
+            {
+                "originalKey": "New processes",
+                "original_value": "Process innovation",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Cropland",
+                "original_value": "Cropland",
+                "Wikidata_ID": "Q3395383"
+            },
+            {
+                "originalKey": "Bioarchiteute",
+                "original_value": "Bioarchitecture",
+                "Wikidata_ID": "Q242606"
+            },
+            {
+                "originalKey": "Sustainability",
+                "original_value": "Sustainability",
+                "Wikidata_ID": "Q219416"
+            },
+            {
+                "originalKey": "Organic farm",
+                "original_value": "Organic farming",
+                "Wikidata_ID": "Q165647"
+            },
+            {
+                "originalKey": "Quality",
+                "original_value": "Quality",
+                "Wikidata_ID": "Q298413"
+            }
+        ]
+    }
+]

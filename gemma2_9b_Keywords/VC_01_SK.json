@@ -1,0 +1,241 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "SLOVAKIA",
+                "original_value": "Slovakia",
+                "Wikidata_ID": "Q214"
+            },
+            {
+                "originalKey": "PGI",
+                "original_value": "Protected geographical indication",
+                "Wikidata_ID": "Q363268"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Slovak Carpathians",
+                "original_value": "Carpathian Mountains",
+                "Wikidata_ID": "Q1288"
+            },
+            {
+                "originalKey": "Zázrivá",
+                "original_value": "Zázrivá",
+                "Wikidata_ID": "Q247105"
+            },
+            {
+                "originalKey": "'Slovenská bryndza'",
+                "original_value": "Bryndza",
+                "Wikidata_ID": "Q698632"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Slovenská bryndza",
+                "original_value": "Slovenská bryndza",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Slovenská parenica",
+                "original_value": "Slovenská parenica",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Slovenský oštiepok",
+                "original_value": "Slovenský oštiepok",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Protected Geographical Indication",
+                "original_value": "Protected_Geographical_Indication",
+                "Wikidata_ID": "Q363268"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Sheep",
+                "original_value": "Sheep",
+                "Wikidata_ID": "Q7368"
+            },
+            {
+                "originalKey": "cows",
+                "original_value": "Cow",
+                "Wikidata_ID": "Q830"
+            },
+            {
+                "originalKey": "mountain areas",
+                "original_value": "Mountain",
+                "Wikidata_ID": "Q8502"
+            },
+            {
+                "originalKey": "Slovak mountains",
+                "original_value": "Carpathian Mountains",
+                "Wikidata_ID": "Q1288"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "pasture",
+                "original_value": "Pasture",
+                "Wikidata_ID": "Q30121"
+            },
+            {
+                "originalKey": "afforestation",
+                "original_value": "Afforestation",
+                "Wikidata_ID": "Q2384419"
+            },
+            {
+                "originalKey": "globalization",
+                "original_value": "Globalization",
+                "Wikidata_ID": "Q7181"
+            },
+            {
+                "originalKey": "cheese production",
+                "original_value": "Cheesemaking",
+                "Wikidata_ID": "Q1281188"
+            },
+            {
+                "originalKey": "sheep's milk",
+                "original_value": "Sheep's milk",
+                "Wikidata_ID": "Q2736146"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "VC",
+                "original_value": "Venture_capital",
+                "Wikidata_ID": "Q219409"
+            },
+            {
+                "originalKey": "Grassland",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            },
+            {
+                "originalKey": "Natural and cultural",
+                "original_value": "Cultural_heritage",
+                "Wikidata_ID": "Q210272"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Sheep farming",
+                "original_value": "Sheep farming",
+                "Wikidata_ID": "Q1790941"
+            },
+            {
+                "originalKey": "Slovakia",
+                "original_value": "Slovakia",
+                "Wikidata_ID": "Q214"
+            },
+            {
+                "originalKey": "NUTS3",
+                "original_value": "Nomenclature of Territorial Units for Statistics (NUTS)",
+                "Wikidata_ID": "Q193083"
+            }
+        ]
+    }
+]

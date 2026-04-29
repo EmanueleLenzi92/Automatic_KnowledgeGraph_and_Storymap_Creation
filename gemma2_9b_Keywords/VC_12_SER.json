@@ -1,0 +1,312 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "SERBIA",
+                "original_value": "Serbia",
+                "Wikidata_ID": "Q403"
+            },
+            {
+                "originalKey": "donkey milk",
+                "original_value": "Donkey milk",
+                "Wikidata_ID": "Q1239497"
+            },
+            {
+                "originalKey": "organic production",
+                "original_value": "Organic farming",
+                "Wikidata_ID": "Q165647"
+            },
+            {
+                "originalKey": "e-commerce",
+                "original_value": "E-commerce",
+                "Wikidata_ID": "Q484847"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Eastern Serbia - Stara planina (Old mountain) / Rodophy mountains",
+                "original_value": "Stara Planina",
+                "Wikidata_ID": "Q170427"
+            },
+            {
+                "originalKey": "Old Mountain (Stara planina)",
+                "original_value": "Stara Planina",
+                "Wikidata_ID": "Q170427"
+            },
+            {
+                "originalKey": "Balkans",
+                "original_value": "Balkan Peninsula",
+                "Wikidata_ID": "Q23522"
+            },
+            {
+                "originalKey": "red buzzard (Buteo rufinus)",
+                "original_value": "Red-footed Falcon",
+                "Wikidata_ID": "Q179625"
+            },
+            {
+                "originalKey": "field woodpecker (Alauda arvensis)",
+                "original_value": "Wood Lark",
+                "Wikidata_ID": "Q26969"
+            },
+            {
+                "originalKey": "forest snipe (Scolopax rusticola)",
+                "original_value": "Woodcock",
+                "Wikidata_ID": "Q642855"
+            },
+            {
+                "originalKey": "Balkan subspecies of woodpecker (Eremophila alpestris balcanica)",
+                "original_value": "Horned Lark",
+                "Wikidata_ID": "Q207249"
+            },
+            {
+                "originalKey": "Serbian Orthodox churches",
+                "original_value": "Eastern Orthodoxy",
+                "Wikidata_ID": "Q3333484"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Balkan donkey",
+                "original_value": "Balkan donkey",
+                "Wikidata_ID": "Q16837336"
+            },
+            {
+                "originalKey": "Karakachan sheep",
+                "original_value": "Karakachan sheep",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Balkan goat",
+                "original_value": "Balkan goat",
+                "Wikidata_ID": "Q113212626"
+            },
+            {
+                "originalKey": "Svrglji hens",
+                "original_value": "Svrglji",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Karakachan dogs",
+                "original_value": "Karakachan Dog",
+                "Wikidata_ID": "Q38452"
+            },
+            {
+                "originalKey": "rural tourism",
+                "original_value": "Rural tourism",
+                "Wikidata_ID": "Q367125"
+            },
+            {
+                "originalKey": "sustainable development",
+                "original_value": "Sustainable development",
+                "Wikidata_ID": "Q131201"
+            },
+            {
+                "originalKey": "biodiversity protection",
+                "original_value": "Biodiversity conservation",
+                "Wikidata_ID": "Q641498"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "flora and fauna",
+                "original_value": "Flora and fauna",
+                "Wikidata_ID": "Q7239"
+            },
+            {
+                "originalKey": "geological diversity",
+                "original_value": "Geological diversity",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "landforms",
+                "original_value": "Landform",
+                "Wikidata_ID": "Q271669"
+            },
+            {
+                "originalKey": "medieval monasteries",
+                "original_value": "Monastery",
+                "Wikidata_ID": "Q44613"
+            },
+            {
+                "originalKey": "folk architecture",
+                "original_value": "Folk architecture",
+                "Wikidata_ID": "Q930314"
+            },
+            {
+                "originalKey": "cultural and gastronomy heritage",
+                "original_value": "Cultural heritage",
+                "Wikidata_ID": "Q210272"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Bulgaria",
+                "original_value": "Bulgaria",
+                "Wikidata_ID": "Q219"
+            },
+            {
+                "originalKey": "Dimitrovgrad municipality",
+                "original_value": "Dimitrovgrad, Serbia",
+                "Wikidata_ID": "Q747470"
+            },
+            {
+                "originalKey": "Pirot",
+                "original_value": "Pirot",
+                "Wikidata_ID": "Q309343"
+            },
+            {
+                "originalKey": "Serbia",
+                "original_value": "Serbia",
+                "Wikidata_ID": "Q403"
+            },
+            {
+                "originalKey": "organic production",
+                "original_value": "Organic farming",
+                "Wikidata_ID": "Q165647"
+            },
+            {
+                "originalKey": "rural tourism",
+                "original_value": "Rural tourism",
+                "Wikidata_ID": "Q367125"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Donkey milk",
+                "original_value": "Donkey milk",
+                "Wikidata_ID": "Q1239497"
+            },
+            {
+                "originalKey": "Balkan donkey",
+                "original_value": "Balkan donkey",
+                "Wikidata_ID": "Q16837336"
+            },
+            {
+                "originalKey": "rural tourism",
+                "original_value": "Rural tourism",
+                "Wikidata_ID": "Q367125"
+            },
+            {
+                "originalKey": "Cropland",
+                "original_value": "Cropland",
+                "Wikidata_ID": "Q3395383"
+            },
+            {
+                "originalKey": "Grassland",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            },
+            {
+                "originalKey": "Forestry",
+                "original_value": "Forestry",
+                "Wikidata_ID": "Q38112"
+            },
+            {
+                "originalKey": "Natural land",
+                "original_value": "Land use",
+                "Wikidata_ID": "Q1165944"
+            }
+        ]
+    }
+]

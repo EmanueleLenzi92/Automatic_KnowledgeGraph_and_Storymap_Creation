@@ -1,0 +1,241 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "HUNGARY",
+                "original_value": "Hungary",
+                "Wikidata_ID": "Q28"
+            },
+            {
+                "originalKey": "UNESCO World Heritage site",
+                "original_value": "UNESCO World Heritage Site",
+                "Wikidata_ID": "Q9259"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Transdanubian mountains",
+                "original_value": "Transdanubian Mountains",
+                "Wikidata_ID": "Q911639"
+            },
+            {
+                "originalKey": "Pannonhalma",
+                "original_value": "Pannonhalma",
+                "Wikidata_ID": "Q650015"
+            },
+            {
+                "originalKey": "Bakony mountains",
+                "original_value": "Bakony Mountains",
+                "Wikidata_ID": "Q695810"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "UNESCO World Heritage site",
+                "original_value": "UNESCO World Heritage Site",
+                "Wikidata_ID": "Q9259"
+            },
+            {
+                "originalKey": "levander",
+                "original_value": "Lavender",
+                "Wikidata_ID": "Q171892"
+            },
+            {
+                "originalKey": "thyme",
+                "original_value": "Thyme",
+                "Wikidata_ID": "Q3215980"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "herb garden",
+                "original_value": "Herb garden",
+                "Wikidata_ID": "Q624114"
+            },
+            {
+                "originalKey": "winery",
+                "original_value": "Winery",
+                "Wikidata_ID": "Q156362"
+            },
+            {
+                "originalKey": "brewery",
+                "original_value": "Brewery",
+                "Wikidata_ID": "Q131734"
+            },
+            {
+                "originalKey": "UNESCO World heritage site",
+                "original_value": "World Heritage Site",
+                "Wikidata_ID": "Q9259"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "monastery",
+                "original_value": "Monastery",
+                "Wikidata_ID": "Q44613"
+            },
+            {
+                "originalKey": "VC",
+                "original_value": "Venture capital",
+                "Wikidata_ID": "Q219409"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Endogenous and Exogenous",
+                "original_value": "Endogenous growth theory",
+                "Wikidata_ID": "Q576355"
+            },
+            {
+                "originalKey": "New products",
+                "original_value": "Product innovation",
+                "Wikidata_ID": "Q7247768"
+            },
+            {
+                "originalKey": "New processes",
+                "original_value": "Process innovation",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "New marketing strategies",
+                "original_value": "Marketing strategy",
+                "Wikidata_ID": "Q1363963"
+            },
+            {
+                "originalKey": "Cropland",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "Forestry",
+                "original_value": "Forestry",
+                "Wikidata_ID": "Q38112"
+            },
+            {
+                "originalKey": "Natural, social and cultural",
+                "original_value": "Cultural capital",
+                "Wikidata_ID": "Q918002"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "UNESCO world heritage site",
+                "original_value": "World Heritage Site",
+                "Wikidata_ID": "Q9259"
+            },
+            {
+                "originalKey": "local products and tourism claster",
+                "original_value": "Tourism cluster",
+                "Wikidata_ID": null
+            }
+        ]
+    }
+]

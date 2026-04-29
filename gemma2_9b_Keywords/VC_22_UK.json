@@ -1,0 +1,351 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "SCOTLAND HUTTON",
+                "original_value": "Scotland",
+                "Wikidata_ID": "Q22"
+            },
+            {
+                "originalKey": "Munro",
+                "original_value": "Munro (mountain)",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "National Trust for Scotland",
+                "original_value": "National Trust for Scotland",
+                "Wikidata_ID": "Q599997"
+            },
+            {
+                "originalKey": "Loch Lomond and Trossachs National Park Authority",
+                "original_value": "Loch Lomond and The Trossachs National Park",
+                "Wikidata_ID": "Q116661"
+            },
+            {
+                "originalKey": "Forestry Commission",
+                "original_value": "Forestry Commission Scotland",
+                "Wikidata_ID": "Q81469288"
+            },
+            {
+                "originalKey": "John Muir Trust",
+                "original_value": "John Muir Trust",
+                "Wikidata_ID": "Q3182134"
+            },
+            {
+                "originalKey": "Outdoor Access Trust for Scotland",
+                "original_value": "Outdoor Access Trust for Scotland",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Highlands and Islands",
+                "original_value": "Highlands and Islands (region)",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "West Central Scotland",
+                "original_value": "West Central Scotland",
+                "Wikidata_ID": "Q5600557"
+            },
+            {
+                "originalKey": "Helensburgh and Lomond",
+                "original_value": "Helensburgh and Lomond",
+                "Wikidata_ID": "Q1007088"
+            },
+            {
+                "originalKey": "Glasgow",
+                "original_value": "Glasgow",
+                "Wikidata_ID": "Q4093"
+            },
+            {
+                "originalKey": "Loch Lomond",
+                "original_value": "Loch Lomond",
+                "Wikidata_ID": "Q208926"
+            },
+            {
+                "originalKey": "Firth of Clyde",
+                "original_value": "Firth of Clyde",
+                "Wikidata_ID": "Q35654"
+            },
+            {
+                "originalKey": "Loch Long",
+                "original_value": "Loch Long",
+                "Wikidata_ID": "Q1867273"
+            },
+            {
+                "originalKey": "Loch Lomond and the Trossachs National Park",
+                "original_value": "Loch Lomond and The Trossachs National Park",
+                "Wikidata_ID": "Q116661"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Munro Bagging",
+                "original_value": "Munro",
+                "Wikidata_ID": "Q1320721"
+            },
+            {
+                "originalKey": "Loch Lomond",
+                "original_value": "Loch Lomond",
+                "Wikidata_ID": "Q208926"
+            },
+            {
+                "originalKey": "Ben Lomond",
+                "original_value": "Ben Lomond",
+                "Wikidata_ID": "Q816556"
+            },
+            {
+                "originalKey": "mountain climbing",
+                "original_value": "Mountain climbing",
+                "Wikidata_ID": "Q36908"
+            },
+            {
+                "originalKey": "hillwalking",
+                "original_value": "Hillwalking",
+                "Wikidata_ID": "Q11347618"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Loch Lomond",
+                "original_value": "Loch Lomond",
+                "Wikidata_ID": "Q208926"
+            },
+            {
+                "originalKey": "Ben Lomond",
+                "original_value": "Ben Lomond",
+                "Wikidata_ID": "Q816556"
+            },
+            {
+                "originalKey": "SSSI",
+                "original_value": "Site of Special Scientific Interest",
+                "Wikidata_ID": "Q422211"
+            },
+            {
+                "originalKey": "Munro",
+                "original_value": "Munro",
+                "Wikidata_ID": "Q1320721"
+            },
+            {
+                "originalKey": "Loch Lomond and Trossachs National Park",
+                "original_value": "Loch Lomond and The Trossachs National Park",
+                "Wikidata_ID": "Q116661"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "environmental protection",
+                "original_value": "Environmental protection",
+                "Wikidata_ID": "Q832237"
+            },
+            {
+                "originalKey": "SSSI species",
+                "original_value": "Site of Special Scientific Interest",
+                "Wikidata_ID": "Q422211"
+            },
+            {
+                "originalKey": "erosion from footfall",
+                "original_value": "Erosion",
+                "Wikidata_ID": "Q80026"
+            },
+            {
+                "originalKey": "wildlife disturbance",
+                "original_value": "Wildlife disturbance",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "drones",
+                "original_value": "Drone",
+                "Wikidata_ID": "Q298743"
+            },
+            {
+                "originalKey": "VC",
+                "original_value": "Village green",
+                "Wikidata_ID": "Q57743"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "mental health",
+                "original_value": "Mental health",
+                "Wikidata_ID": "Q317309"
+            },
+            {
+                "originalKey": "re-skilling",
+                "original_value": "Reskilling",
+                "Wikidata_ID": "Q3505966"
+            },
+            {
+                "originalKey": "green exercise",
+                "original_value": "Green exercise",
+                "Wikidata_ID": "Q5603510"
+            },
+            {
+                "originalKey": "online communities",
+                "original_value": "Online community",
+                "Wikidata_ID": "Q6576792"
+            },
+            {
+                "originalKey": "hill walking",
+                "original_value": "Hillwalking",
+                "Wikidata_ID": "Q11347618"
+            },
+            {
+                "originalKey": "mountaineering",
+                "original_value": "Mountaineering",
+                "Wikidata_ID": "Q36908"
+            },
+            {
+                "originalKey": "forestry",
+                "original_value": "Forestry",
+                "Wikidata_ID": "Q38112"
+            },
+            {
+                "originalKey": "Natural land",
+                "original_value": "Land use",
+                "Wikidata_ID": "Q1165944"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Ben Chonzie",
+                "original_value": "Ben_Chonzie",
+                "Wikidata_ID": "Q3397984"
+            },
+            {
+                "originalKey": "Ben Lawers",
+                "original_value": "Ben_Lawers",
+                "Wikidata_ID": "Q603956"
+            },
+            {
+                "originalKey": "Schiehallion",
+                "original_value": "Schiehallion",
+                "Wikidata_ID": "Q948061"
+            },
+            {
+                "originalKey": "Mount Keen",
+                "original_value": "Mount_Keen",
+                "Wikidata_ID": "Q1638167"
+            },
+            {
+                "originalKey": "Driesh",
+                "original_value": "Driesh",
+                "Wikidata_ID": "Q3397180"
+            },
+            {
+                "originalKey": "Mayar",
+                "original_value": "Mayar",
+                "Wikidata_ID": "Q29430587"
+            },
+            {
+                "originalKey": "Mount Snowdon",
+                "original_value": "Snowdon",
+                "Wikidata_ID": "Q217142"
+            },
+            {
+                "originalKey": "Ben Lomond",
+                "original_value": "Ben_Lomond",
+                "Wikidata_ID": "Q816556"
+            },
+            {
+                "originalKey": "Snowdonia National Park",
+                "original_value": "Snowdonia_National_Park",
+                "Wikidata_ID": "Q867913"
+            }
+        ]
+    }
+]

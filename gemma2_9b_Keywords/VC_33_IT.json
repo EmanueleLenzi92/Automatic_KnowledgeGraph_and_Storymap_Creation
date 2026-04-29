@@ -1,0 +1,292 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "PDO 5terre",
+                "original_value": "Protected Designation of Origin",
+                "Wikidata_ID": "Q13439060"
+            },
+            {
+                "originalKey": "PDO 5terre schiacchetra",
+                "original_value": "Protected Designation of Origin",
+                "Wikidata_ID": "Q13439060"
+            },
+            {
+                "originalKey": "HORECA",
+                "original_value": "HoReCa",
+                "Wikidata_ID": "Q1495452"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Cinque Terre",
+                "original_value": "Cinque Terre",
+                "Wikidata_ID": "Q275639"
+            },
+            {
+                "originalKey": "Liguria",
+                "original_value": "Liguria",
+                "Wikidata_ID": "Q1256"
+            },
+            {
+                "originalKey": "Italy",
+                "original_value": "Italy",
+                "Wikidata_ID": "Q38"
+            },
+            {
+                "originalKey": "La Spezia Province",
+                "original_value": "Province of La Spezia",
+                "Wikidata_ID": "Q16188"
+            },
+            {
+                "originalKey": "Monterosso al Mare",
+                "original_value": "Monterosso al Mare",
+                "Wikidata_ID": "Q270217"
+            },
+            {
+                "originalKey": "Vernazza",
+                "original_value": "Vernazza",
+                "Wikidata_ID": "Q270328"
+            },
+            {
+                "originalKey": "Corniglia",
+                "original_value": "Corniglia",
+                "Wikidata_ID": "Q508135"
+            },
+            {
+                "originalKey": "Manarola",
+                "original_value": "Manarola",
+                "Wikidata_ID": "Q917970"
+            },
+            {
+                "originalKey": "Riomaggiore",
+                "original_value": "Riomaggiore",
+                "Wikidata_ID": "Q270295"
+            },
+            {
+                "originalKey": "Cinque Terre National Park",
+                "original_value": "Cinque Terre National Park",
+                "Wikidata_ID": "Q1886487"
+            },
+            {
+                "originalKey": "UNESCO World Heritage Site",
+                "original_value": "World Heritage Site",
+                "Wikidata_ID": "Q9259"
+            },
+            {
+                "originalKey": "Ligurian Sea",
+                "original_value": "Ligurian Sea",
+                "Wikidata_ID": "Q42820"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            },
+            {
+                "originalKey": "employment",
+                "original_value": "Employment",
+                "Wikidata_ID": "Q656365"
+            },
+            {
+                "originalKey": "Province",
+                "original_value": "Province",
+                "Wikidata_ID": "Q34876"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Survival viticulture",
+                "original_value": "Viticulture",
+                "Wikidata_ID": "Q253140"
+            },
+            {
+                "originalKey": "Cinque Terre",
+                "original_value": "Cinque Terre",
+                "Wikidata_ID": "Q275639"
+            },
+            {
+                "originalKey": "irrigation",
+                "original_value": "Irrigation",
+                "Wikidata_ID": "Q11453"
+            },
+            {
+                "originalKey": "monorail",
+                "original_value": "Monorail",
+                "Wikidata_ID": "Q187934"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Cinque Terre",
+                "original_value": "Cinque_Terre",
+                "Wikidata_ID": "Q275639"
+            },
+            {
+                "originalKey": "cooperative winery",
+                "original_value": "Cooperative",
+                "Wikidata_ID": "Q4539"
+            },
+            {
+                "originalKey": "monorail",
+                "original_value": "Monorail",
+                "Wikidata_ID": "Q187934"
+            },
+            {
+                "originalKey": "stone walls",
+                "original_value": "Drystone_wall",
+                "Wikidata_ID": "Q5608878"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Cinque Terre",
+                "original_value": "Cinque Terre",
+                "Wikidata_ID": "Q275639"
+            },
+            {
+                "originalKey": "viticulture",
+                "original_value": "Viticulture",
+                "Wikidata_ID": "Q253140"
+            },
+            {
+                "originalKey": "heroic viticulture",
+                "original_value": "Heroic viticulture",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "monorails",
+                "original_value": "Monorail",
+                "Wikidata_ID": "Q187934"
+            },
+            {
+                "originalKey": "vineyard parcels",
+                "original_value": "Vineyard",
+                "Wikidata_ID": "Q22715"
+            },
+            {
+                "originalKey": "wet plant protection treatments",
+                "original_value": "Plant protection",
+                "Wikidata_ID": "Q2306047"
+            },
+            {
+                "originalKey": "cement-free stone walls",
+                "original_value": "Drystone walling",
+                "Wikidata_ID": "Q5608878"
+            },
+            {
+                "originalKey": "Natural land",
+                "original_value": "Land use",
+                "Wikidata_ID": "Q1165944"
+            }
+        ]
+    }
+]

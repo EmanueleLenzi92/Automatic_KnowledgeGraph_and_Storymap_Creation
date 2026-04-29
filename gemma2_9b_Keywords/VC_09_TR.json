@@ -1,0 +1,266 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "TURKEY",
+                "original_value": "Turkey",
+                "Wikidata_ID": "Q43"
+            },
+            {
+                "originalKey": "sheep",
+                "original_value": "Sheep",
+                "Wikidata_ID": "Q7368"
+            },
+            {
+                "originalKey": "goat",
+                "original_value": "Goat",
+                "Wikidata_ID": "Q2934"
+            },
+            {
+                "originalKey": "cheese",
+                "original_value": "Cheese",
+                "Wikidata_ID": "Q10943"
+            },
+            {
+                "originalKey": "cooperatives",
+                "original_value": "Cooperative",
+                "Wikidata_ID": "Q4539"
+            },
+            {
+                "originalKey": "dairy firms",
+                "original_value": "Dairy industry",
+                "Wikidata_ID": "Q637776"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Kiraz, İzmir",
+                "original_value": "Kiraz,_İzmir",
+                "Wikidata_ID": "Q2709049"
+            },
+            {
+                "originalKey": "Kiraz",
+                "original_value": "Kiraz,_İzmir",
+                "Wikidata_ID": "Q2709049"
+            },
+            {
+                "originalKey": "Bozdağ",
+                "original_value": "Bozdağ",
+                "Wikidata_ID": "Q4952811"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "İzmir Tulum cheese",
+                "original_value": "Tulum cheese",
+                "Wikidata_ID": "Q3183584"
+            },
+            {
+                "originalKey": "Kiraz",
+                "original_value": "Kiraz, İzmir",
+                "Wikidata_ID": "Q2709049"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tulum cheese",
+                "original_value": "Tulum cheese",
+                "Wikidata_ID": "Q3183584"
+            },
+            {
+                "originalKey": "pastoral farming",
+                "original_value": "Pastoralism",
+                "Wikidata_ID": "Q9056738"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "mountain villages",
+                "original_value": "Mountain village",
+                "Wikidata_ID": "Q524803"
+            },
+            {
+                "originalKey": "plain village",
+                "original_value": "Village",
+                "Wikidata_ID": "Q532"
+            },
+            {
+                "originalKey": "hygene",
+                "original_value": "Hygiene",
+                "Wikidata_ID": "Q162297"
+            },
+            {
+                "originalKey": "grazing animals",
+                "original_value": "Livestock grazing",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "farmers",
+                "original_value": "Farmer",
+                "Wikidata_ID": "Q131512"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "VC",
+                "original_value": "Venture_capital",
+                "Wikidata_ID": "Q219409"
+            },
+            {
+                "originalKey": "Grassland",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            },
+            {
+                "originalKey": "Natural and cultural",
+                "original_value": "Cultural_heritage",
+                "Wikidata_ID": "Q210272"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "goat milk",
+                "original_value": "Goat milk",
+                "Wikidata_ID": "Q1418287"
+            },
+            {
+                "originalKey": "sheep milk",
+                "original_value": "Sheep milk",
+                "Wikidata_ID": "Q2736146"
+            },
+            {
+                "originalKey": "Serbia",
+                "original_value": "Serbia",
+                "Wikidata_ID": "Q403"
+            },
+            {
+                "originalKey": "Spain",
+                "original_value": "Spain",
+                "Wikidata_ID": "Q29"
+            },
+            {
+                "originalKey": "Switzerland",
+                "original_value": "Switzerland",
+                "Wikidata_ID": "Q39"
+            },
+            {
+                "originalKey": "İzmir tulum cheese",
+                "original_value": "Tulum cheese",
+                "Wikidata_ID": "Q3183584"
+            },
+            {
+                "originalKey": "goat skin",
+                "original_value": "Goat skin",
+                "Wikidata_ID": "Q5575379"
+            },
+            {
+                "originalKey": "sheep skin",
+                "original_value": "Sheepskin",
+                "Wikidata_ID": "Q1083901"
+            }
+        ]
+    }
+]

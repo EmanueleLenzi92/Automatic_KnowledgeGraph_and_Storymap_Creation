@@ -1,0 +1,327 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "SPAIN",
+                "original_value": "Spain",
+                "Wikidata_ID": "Q29"
+            },
+            {
+                "originalKey": "VC (Value Chain)",
+                "original_value": "Supply chain",
+                "Wikidata_ID": "Q1824206"
+            },
+            {
+                "originalKey": "cheeses",
+                "original_value": "Cheese",
+                "Wikidata_ID": "Q10943"
+            },
+            {
+                "originalKey": "PDO",
+                "original_value": "Protected designation of origin",
+                "Wikidata_ID": "Q13439060"
+            },
+            {
+                "originalKey": "PGI",
+                "original_value": "Protected geographical indication",
+                "Wikidata_ID": "Q363268"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Picos de Europa",
+                "original_value": "Picos_de_Europa",
+                "Wikidata_ID": "Q1141172"
+            },
+            {
+                "originalKey": "Cabrales",
+                "original_value": "Cabrales",
+                "Wikidata_ID": "Q58343"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "PDO",
+                "original_value": "Protected Designation of Origin",
+                "Wikidata_ID": "Q13439060"
+            },
+            {
+                "originalKey": "PGI",
+                "original_value": "Protected Geographical Indication",
+                "Wikidata_ID": "Q363268"
+            },
+            {
+                "originalKey": "cheesemaking",
+                "original_value": "Cheesemaking",
+                "Wikidata_ID": "Q1281188"
+            },
+            {
+                "originalKey": "Ntional Park",
+                "original_value": "National park",
+                "Wikidata_ID": "Q46169"
+            },
+            {
+                "originalKey": "E-commerce",
+                "original_value": "E-commerce",
+                "Wikidata_ID": "Q484847"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Abandonment of traditional practices",
+                "original_value": "Cultural change",
+                "Wikidata_ID": "Q5193493"
+            },
+            {
+                "originalKey": "shepherds and artisan cheesemakers",
+                "original_value": "Cheesemaking",
+                "Wikidata_ID": "Q1281188"
+            },
+            {
+                "originalKey": "generational replacement",
+                "original_value": "Succession planning",
+                "Wikidata_ID": "Q1144384"
+            },
+            {
+                "originalKey": "Low production",
+                "original_value": "Production (economics)",
+                "Wikidata_ID": "Q739302"
+            },
+            {
+                "originalKey": "scarce marketing strategies",
+                "original_value": "Marketing strategy",
+                "Wikidata_ID": "Q1363963"
+            },
+            {
+                "originalKey": "Current and Predicted",
+                "original_value": "Trend forecasting",
+                "Wikidata_ID": "Q7838279"
+            },
+            {
+                "originalKey": "Traditional and Innovative",
+                "original_value": "Innovation",
+                "Wikidata_ID": "Q174165"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Exogenous",
+                "original_value": "Exogenous variable",
+                "Wikidata_ID": "Q61985482"
+            },
+            {
+                "originalKey": "e-commerce strategies",
+                "original_value": "E-commerce",
+                "Wikidata_ID": "Q484847"
+            },
+            {
+                "originalKey": "geographical certifications",
+                "original_value": "Geographical indication",
+                "Wikidata_ID": "Q325668"
+            },
+            {
+                "originalKey": "New marketing strategies",
+                "original_value": "Marketing strategy",
+                "Wikidata_ID": "Q1363963"
+            },
+            {
+                "originalKey": "Grassland",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            },
+            {
+                "originalKey": "Animal skin / leather",
+                "original_value": "Leather",
+                "Wikidata_ID": "Q286"
+            },
+            {
+                "originalKey": "Natural and cultural",
+                "original_value": "Cultural heritage",
+                "Wikidata_ID": "Q210272"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Cabrales",
+                "original_value": "Cabrales",
+                "Wikidata_ID": "Q58343"
+            },
+            {
+                "originalKey": "Peñamellera Alta",
+                "original_value": "Peñamellera Alta",
+                "Wikidata_ID": "Q740381"
+            },
+            {
+                "originalKey": "Cangas de Onís",
+                "original_value": "Cangas de Onís",
+                "Wikidata_ID": "Q225515"
+            },
+            {
+                "originalKey": "Onís",
+                "original_value": "Onís",
+                "Wikidata_ID": "Q946233"
+            },
+            {
+                "originalKey": "Amieva",
+                "original_value": "Amieva",
+                "Wikidata_ID": "Q470989"
+            },
+            {
+                "originalKey": "Ponga",
+                "original_value": "Ponga",
+                "Wikidata_ID": "Q3396210"
+            },
+            {
+                "originalKey": "Cabezón de Liébana",
+                "original_value": "Cabezón de Liébana",
+                "Wikidata_ID": "Q1606045"
+            },
+            {
+                "originalKey": "Camaleño",
+                "original_value": "Camaleño",
+                "Wikidata_ID": "Q1443934"
+            },
+            {
+                "originalKey": "Cillórigo de Liébana",
+                "original_value": "Cillórigo de Liébana",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Peñarrubia",
+                "original_value": "Peñarrubia",
+                "Wikidata_ID": "Q441287"
+            },
+            {
+                "originalKey": "Pesaguero",
+                "original_value": "Pesaguero",
+                "Wikidata_ID": "Q1649407"
+            },
+            {
+                "originalKey": "Potes",
+                "original_value": "Potes",
+                "Wikidata_ID": "Q919035"
+            },
+            {
+                "originalKey": "Tresviso",
+                "original_value": "Tresviso",
+                "Wikidata_ID": "Q1623031"
+            },
+            {
+                "originalKey": "Vega de Liébana",
+                "original_value": "Vega de Liébana",
+                "Wikidata_ID": "Q1614822"
+            },
+            {
+                "originalKey": "Posada de Valdeón",
+                "original_value": "Posada de Valdeón",
+                "Wikidata_ID": "Q1635220"
+            },
+            {
+                "originalKey": "Oseja de Sajambre",
+                "original_value": "Oseja de Sajambre",
+                "Wikidata_ID": "Q1640150"
+            }
+        ]
+    }
+]

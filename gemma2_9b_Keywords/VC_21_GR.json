@@ -1,0 +1,321 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "GREECE",
+                "original_value": "Greece",
+                "Wikidata_ID": "Q41"
+            },
+            {
+                "originalKey": "ksinochondros",
+                "original_value": "Ksinochondros",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Crete",
+                "original_value": "Crete",
+                "Wikidata_ID": "Q34374"
+            },
+            {
+                "originalKey": "Gergeri",
+                "original_value": "Gergeri",
+                "Wikidata_ID": "Q3104044"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Psiloritis Mountain",
+                "original_value": "Psiloritis",
+                "Wikidata_ID": "Q83659"
+            },
+            {
+                "originalKey": "Anogeia",
+                "original_value": "Anogeia",
+                "Wikidata_ID": "Q567511"
+            },
+            {
+                "originalKey": "Crete",
+                "original_value": "Crete",
+                "Wikidata_ID": "Q34374"
+            },
+            {
+                "originalKey": "Greece",
+                "original_value": "Greece",
+                "Wikidata_ID": "Q41"
+            },
+            {
+                "originalKey": "Unesco Global Geopark",
+                "original_value": "Global Geopark",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Skinakas observatory",
+                "original_value": "Skinakas Observatory",
+                "Wikidata_ID": "Q12874150"
+            },
+            {
+                "originalKey": "Idaion Andron Cave",
+                "original_value": "Idaion Andron",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Zeus",
+                "original_value": "Zeus",
+                "Wikidata_ID": "Q34201"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "ksinochondros",
+                "original_value": "Ksinochondros",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "frumeny",
+                "original_value": "Frumenty",
+                "Wikidata_ID": "Q904018"
+            },
+            {
+                "originalKey": "hand mill",
+                "original_value": "Handmill",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "sour milk",
+                "original_value": "Sour milk",
+                "Wikidata_ID": "Q253333"
+            },
+            {
+                "originalKey": "Anogeia",
+                "original_value": "Anogeia",
+                "Wikidata_ID": "Q567511"
+            },
+            {
+                "originalKey": "Psiloritis",
+                "original_value": "Mount Psiloritis",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "sour cream",
+                "original_value": "Sour cream",
+                "Wikidata_ID": "Q840171"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "animal breeding",
+                "original_value": "Animal husbandry",
+                "Wikidata_ID": "Q80962"
+            },
+            {
+                "originalKey": "sheep",
+                "original_value": "Sheep",
+                "Wikidata_ID": "Q7368"
+            },
+            {
+                "originalKey": "goats",
+                "original_value": "Goat",
+                "Wikidata_ID": "Q2934"
+            },
+            {
+                "originalKey": "forest of Rouvas",
+                "original_value": "Forest",
+                "Wikidata_ID": "Q4421"
+            },
+            {
+                "originalKey": "ksinochondros",
+                "original_value": "Cretan cuisine",
+                "Wikidata_ID": "Q3561179"
+            },
+            {
+                "originalKey": "mountaineers of Crete",
+                "original_value": "Crete",
+                "Wikidata_ID": "Q34374"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Anogeia",
+                "original_value": "Anogeia",
+                "Wikidata_ID": "Q567511"
+            },
+            {
+                "originalKey": null,
+                "original_value": "Dairy sheep",
+                "Wikidata_ID": "Q2736146"
+            },
+            {
+                "originalKey": "goats breeds",
+                "original_value": "Goat breeds",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "European subcidies",
+                "original_value": "Common Agricultural Policy",
+                "Wikidata_ID": "Q220687"
+            },
+            {
+                "originalKey": "Ksinochondros",
+                "original_value": "Ksinokhondros",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "super food",
+                "original_value": "Superfood",
+                "Wikidata_ID": "Q3772675"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "sour cream",
+                "original_value": "Sour cream",
+                "Wikidata_ID": "Q840171"
+            },
+            {
+                "originalKey": "Greece",
+                "original_value": "Greece",
+                "Wikidata_ID": "Q41"
+            },
+            {
+                "originalKey": "cereals",
+                "original_value": "Cereals",
+                "Wikidata_ID": "Q12117"
+            },
+            {
+                "originalKey": "Grassland",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            },
+            {
+                "originalKey": "Forestry",
+                "original_value": "Forestry",
+                "Wikidata_ID": "Q38112"
+            },
+            {
+                "originalKey": "Natural land",
+                "original_value": "Land use",
+                "Wikidata_ID": "Q1165944"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Xynochondros",
+                "original_value": "Xynochondros",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Crete",
+                "original_value": "Crete",
+                "Wikidata_ID": "Q34374"
+            }
+        ]
+    }
+]

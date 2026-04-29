@@ -1,0 +1,238 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "SPAIN",
+                "original_value": "Spain",
+                "Wikidata_ID": "Q29"
+            },
+            {
+                "originalKey": "Guadarrama National Park",
+                "original_value": "Guadarrama National Park",
+                "Wikidata_ID": "Q1324805"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Sierra del Guadarrama",
+                "original_value": "Sierra de Guadarrama",
+                "Wikidata_ID": "Q53711"
+            },
+            {
+                "originalKey": "El Boalo",
+                "original_value": "El Boalo",
+                "Wikidata_ID": "Q1772163"
+            },
+            {
+                "originalKey": "TERRAE Network",
+                "original_value": "TERRAE",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Agroecology",
+                "original_value": "Agroecology",
+                "Wikidata_ID": "Q396338"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "goat breed",
+                "original_value": "Goat breeds",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "municipality",
+                "original_value": "Municipality",
+                "Wikidata_ID": "Q15284"
+            },
+            {
+                "originalKey": "mountain pastures",
+                "original_value": "Mountain pasture",
+                "Wikidata_ID": "Q14774083"
+            },
+            {
+                "originalKey": "fire prevention",
+                "original_value": "Fire prevention",
+                "Wikidata_ID": "Q5451640"
+            },
+            {
+                "originalKey": "School of Sheperds",
+                "original_value": "Shepherd",
+                "Wikidata_ID": "Q81710"
+            },
+            {
+                "originalKey": "touristic packages",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Abandonment of traditional practices",
+                "original_value": "Cultural change",
+                "Wikidata_ID": "Q5193493"
+            },
+            {
+                "originalKey": "sheperd",
+                "original_value": "Shepherd",
+                "Wikidata_ID": "Q81710"
+            },
+            {
+                "originalKey": "demography",
+                "original_value": "Demography",
+                "Wikidata_ID": "Q37732"
+            },
+            {
+                "originalKey": "modern life style",
+                "original_value": "Modernity",
+                "Wikidata_ID": "Q11084414"
+            },
+            {
+                "originalKey": "global markets",
+                "original_value": "Global market",
+                "Wikidata_ID": "Q2746910"
+            },
+            {
+                "originalKey": "competitivity",
+                "original_value": "Competition",
+                "Wikidata_ID": "Q476300"
+            },
+            {
+                "originalKey": "livestock producers",
+                "original_value": "Livestock farming",
+                "Wikidata_ID": "Q103459"
+            },
+            {
+                "originalKey": "natural resources",
+                "original_value": "Natural resource",
+                "Wikidata_ID": "Q188460"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Endogenous",
+                "original_value": "Endogenous growth theory",
+                "Wikidata_ID": "Q576355"
+            },
+            {
+                "originalKey": "governance system",
+                "original_value": "Governance",
+                "Wikidata_ID": "Q1553864"
+            },
+            {
+                "originalKey": "New governance systems",
+                "original_value": "New public management",
+                "Wikidata_ID": "Q294245"
+            },
+            {
+                "originalKey": "Grassland",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            },
+            {
+                "originalKey": "Natural and cultural",
+                "original_value": "Cultural heritage",
+                "Wikidata_ID": "Q210272"
+            }
+        ]
+    }
+]

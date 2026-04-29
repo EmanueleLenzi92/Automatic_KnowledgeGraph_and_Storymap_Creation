@@ -1,0 +1,302 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "HUNGARY",
+                "original_value": "Hungary",
+                "Wikidata_ID": "Q28"
+            },
+            {
+                "originalKey": null,
+                "original_value": "Rural tourism",
+                "Wikidata_ID": "Q367125"
+            },
+            {
+                "originalKey": "climate change",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Transdanubian mountains",
+                "original_value": "Transdanubian Mountains",
+                "Wikidata_ID": "Q911639"
+            },
+            {
+                "originalKey": "Köveskál",
+                "original_value": "Köveskál",
+                "Wikidata_ID": "Q1089887"
+            },
+            {
+                "originalKey": "Veszprém county",
+                "original_value": "Veszprém County",
+                "Wikidata_ID": "Q188890"
+            },
+            {
+                "originalKey": "Balaton-Uplands area",
+                "original_value": "Balaton Uplands",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Tapolca",
+                "original_value": "Tapolca",
+                "Wikidata_ID": "Q288413"
+            },
+            {
+                "originalKey": "Budapest",
+                "original_value": "Budapest",
+                "Wikidata_ID": "Q1781"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "boutique hotel",
+                "original_value": "Boutique hotel",
+                "Wikidata_ID": "Q259618"
+            },
+            {
+                "originalKey": "restaurant",
+                "original_value": "Restaurant",
+                "Wikidata_ID": "Q11707"
+            },
+            {
+                "originalKey": "wineries",
+                "original_value": "Winery",
+                "Wikidata_ID": "Q156362"
+            },
+            {
+                "originalKey": "art gallery",
+                "original_value": "Art gallery",
+                "Wikidata_ID": "Q1007870"
+            },
+            {
+                "originalKey": "rural tourism",
+                "original_value": "Rural tourism",
+                "Wikidata_ID": "Q367125"
+            },
+            {
+                "originalKey": "local products",
+                "original_value": "Local food",
+                "Wikidata_ID": "Q2674120"
+            },
+            {
+                "originalKey": "co-operation",
+                "original_value": "Cooperation",
+                "Wikidata_ID": "Q380962"
+            },
+            {
+                "originalKey": "marketing",
+                "original_value": "Marketing",
+                "Wikidata_ID": "Q39809"
+            },
+            {
+                "originalKey": "events",
+                "original_value": "Event",
+                "Wikidata_ID": "Q1297532"
+            },
+            {
+                "originalKey": "municipality",
+                "original_value": "Municipality",
+                "Wikidata_ID": "Q15284"
+            },
+            {
+                "originalKey": "infrastructure",
+                "original_value": "Infrastructure",
+                "Wikidata_ID": "Q121359"
+            },
+            {
+                "originalKey": "self governance",
+                "original_value": "Self-governance",
+                "Wikidata_ID": "Q417633"
+            },
+            {
+                "originalKey": "social networks",
+                "original_value": "Social network",
+                "Wikidata_ID": "Q2715623"
+            },
+            {
+                "originalKey": "ICT",
+                "original_value": "Information and communications technology",
+                "Wikidata_ID": "Q5268834"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Eat the View",
+                "original_value": "Eat-the-view",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Gastro village",
+                "original_value": "Gastronomy tourism",
+                "Wikidata_ID": "Q4134126"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourism",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "infrastructure",
+                "original_value": "Infrastructure",
+                "Wikidata_ID": "Q121359"
+            },
+            {
+                "originalKey": "traffic pollution",
+                "original_value": "Air pollution",
+                "Wikidata_ID": "Q131123"
+            },
+            {
+                "originalKey": "local food producers",
+                "original_value": "Local food movement",
+                "Wikidata_ID": "Q2674120"
+            },
+            {
+                "originalKey": "house prices",
+                "original_value": "Housing market",
+                "Wikidata_ID": "Q110196021"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Exogenous",
+                "original_value": "Exogenous innovation",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "New processes",
+                "original_value": "Process innovation",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "New marketing strategies",
+                "original_value": "Marketing innovation",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "New governance systems",
+                "original_value": "Governance innovation",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "wineries",
+                "original_value": "Winery",
+                "Wikidata_ID": "Q156362"
+            },
+            {
+                "originalKey": "restaurants",
+                "original_value": "Restaurant",
+                "Wikidata_ID": "Q11707"
+            }
+        ]
+    }
+]

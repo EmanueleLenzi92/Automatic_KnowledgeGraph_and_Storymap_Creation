@@ -1,0 +1,266 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "GREECE",
+                "original_value": "Greece",
+                "Wikidata_ID": "Q41"
+            },
+            {
+                "originalKey": "Psiloritis UNESCO geopark",
+                "original_value": "Psiloritis",
+                "Wikidata_ID": "Q83659"
+            },
+            {
+                "originalKey": "UNESCO Global Geopark",
+                "original_value": "Global Geopark Network",
+                "Wikidata_ID": "Q53444003"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "PSILOREITIS MOUNTAIN",
+                "original_value": "Psiloreitis",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "MARGARITES",
+                "original_value": "Margarites, Crete",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Unesco territorial site",
+                "original_value": "List of UNESCO World Heritage Sites in Greece",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Mountain Idi (Psiloreitis)",
+                "original_value": "Psiloreitis",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "geotourism",
+                "original_value": "Geotourism",
+                "Wikidata_ID": "Q3055133"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Margarites village",
+                "original_value": "Margarites",
+                "Wikidata_ID": "Q3140158"
+            },
+            {
+                "originalKey": "schist",
+                "original_value": "Schist",
+                "Wikidata_ID": "Q15315"
+            },
+            {
+                "originalKey": "Psiloritis Mountain",
+                "original_value": "Mount Psiloritis",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Mountain Ida or Idi",
+                "original_value": "Mount Ida",
+                "Wikidata_ID": "Q6421270"
+            },
+            {
+                "originalKey": "Psiloritis UNESCO Global Geopark",
+                "original_value": "Psiloritis UNESCO Global Geopark",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Margarites village",
+                "original_value": "Margarites, Crete",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Pottery",
+                "original_value": "Pottery",
+                "Wikidata_ID": "Q11642"
+            },
+            {
+                "originalKey": "Minoan times",
+                "original_value": "Minoan civilization",
+                "Wikidata_ID": "Q134178"
+            },
+            {
+                "originalKey": "Psiloritis geopark",
+                "original_value": "Psiloritis Geopark",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Crete",
+                "original_value": "Crete",
+                "Wikidata_ID": "Q34374"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Crete Island",
+                "original_value": "Crete",
+                "Wikidata_ID": "Q34374"
+            },
+            {
+                "originalKey": "covid-19",
+                "original_value": "COVID-19 pandemic",
+                "Wikidata_ID": "Q81068910"
+            },
+            {
+                "originalKey": "Margarites",
+                "original_value": "Margarites, Crete",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Urbanization",
+                "original_value": "Urbanization",
+                "Wikidata_ID": "Q161078"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Neolithic period",
+                "original_value": "Neolithic",
+                "Wikidata_ID": "Q36422"
+            },
+            {
+                "originalKey": "Psiloritis UNESCO Global Geopark",
+                "original_value": "Psiloritis",
+                "Wikidata_ID": "Q83659"
+            },
+            {
+                "originalKey": "Margarites Village Pottery and Ceramics",
+                "original_value": "Margarites",
+                "Wikidata_ID": "Q3140158"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "VC",
+                "original_value": "Unknown",
+                "Wikidata_ID": "Q400506"
+            },
+            {
+                "originalKey": "Crete",
+                "original_value": "Crete",
+                "Wikidata_ID": "Q34374"
+            },
+            {
+                "originalKey": "Margarites",
+                "original_value": "Margarites, Crete",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Psiloreitis",
+                "original_value": "Mount Psiloreitis",
+                "Wikidata_ID": null
+            }
+        ]
+    }
+]

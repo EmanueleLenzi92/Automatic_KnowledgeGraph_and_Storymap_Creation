@@ -1,0 +1,261 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "BULGARIA",
+                "original_value": "Bulgaria",
+                "Wikidata_ID": "Q219"
+            },
+            {
+                "originalKey": "Sofia",
+                "original_value": "Sofia",
+                "Wikidata_ID": "Q472"
+            },
+            {
+                "originalKey": "National Parks",
+                "original_value": "National park",
+                "Wikidata_ID": "Q46169"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Western Stara Planina",
+                "original_value": "Stara Planina",
+                "Wikidata_ID": "Q170427"
+            },
+            {
+                "originalKey": "Vitosha Mountain",
+                "original_value": "Vitosha",
+                "Wikidata_ID": "Q378943"
+            },
+            {
+                "originalKey": "Sofia City Province",
+                "original_value": "Sofia Province",
+                "Wikidata_ID": "Q202904"
+            },
+            {
+                "originalKey": "Stolichna Municipality",
+                "original_value": "City of Sofia",
+                "Wikidata_ID": "Q472"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Mushrooms Bulgaria",
+                "original_value": "Mushrooms Bulgaria",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Black Trumpet",
+                "original_value": "Craterellus cornucopioides",
+                "Wikidata_ID": "Q857903"
+            },
+            {
+                "originalKey": "Chanterelle",
+                "original_value": "Cantharellus",
+                "Wikidata_ID": "Q922335"
+            },
+            {
+                "originalKey": "Fairy Ring",
+                "original_value": "Marasmius oreades",
+                "Wikidata_ID": "Q752492"
+            },
+            {
+                "originalKey": "Morel",
+                "original_value": "Morchella",
+                "Wikidata_ID": "Q371101"
+            },
+            {
+                "originalKey": "Porcini",
+                "original_value": "Boletus edulis",
+                "Wikidata_ID": "Q19740"
+            },
+            {
+                "originalKey": "Saffron Milk Caps",
+                "original_value": "Lactarius deliciosus",
+                "Wikidata_ID": "Q62138"
+            },
+            {
+                "originalKey": "St. George",
+                "original_value": "Calocybe gambosa",
+                "Wikidata_ID": "Q731944"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "wild collected foods",
+                "original_value": "Wild food",
+                "Wikidata_ID": "Q891382"
+            },
+            {
+                "originalKey": "herbs",
+                "original_value": "Herb",
+                "Wikidata_ID": "Q207123"
+            },
+            {
+                "originalKey": "berries",
+                "original_value": "Berry",
+                "Wikidata_ID": "Q16128920"
+            },
+            {
+                "originalKey": "mushrooms",
+                "original_value": "Mushroom",
+                "Wikidata_ID": "Q83093"
+            },
+            {
+                "originalKey": "contamination",
+                "original_value": "Contamination",
+                "Wikidata_ID": "Q60528603"
+            },
+            {
+                "originalKey": "sustainable harvesting",
+                "original_value": "Sustainable harvesting",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "overexploitation",
+                "original_value": "Overexploitation",
+                "Wikidata_ID": "Q3050262"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "VC",
+                "original_value": "Venture capital",
+                "Wikidata_ID": "Q219409"
+            },
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Forestry",
+                "original_value": "Forestry",
+                "Wikidata_ID": "Q38112"
+            },
+            {
+                "originalKey": "Natural",
+                "original_value": "Nature",
+                "Wikidata_ID": "Q7860"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Mountain Product",
+                "original_value": "Protected designation of origin",
+                "Wikidata_ID": "Q13439060"
+            },
+            {
+                "originalKey": "optional quality term (OQT)",
+                "original_value": "Geographical indication",
+                "Wikidata_ID": "Q325668"
+            }
+        ]
+    }
+]

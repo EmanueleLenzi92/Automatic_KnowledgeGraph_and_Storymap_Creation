@@ -1,0 +1,376 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "SCOTLAND HUTTON",
+                "original_value": "Scotland",
+                "Wikidata_ID": "Q22"
+            },
+            {
+                "originalKey": "Highland Spring",
+                "original_value": "Highland Spring Group",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Tesco Perthshire",
+                "original_value": "Tesco",
+                "Wikidata_ID": "Q487494"
+            },
+            {
+                "originalKey": "Ochil Hills",
+                "original_value": "Ochil Hills",
+                "Wikidata_ID": "Q45828"
+            },
+            {
+                "originalKey": "Soil Association",
+                "original_value": "Soil Association",
+                "Wikidata_ID": "Q7554873"
+            },
+            {
+                "originalKey": "Sustainable Restaurant Association",
+                "original_value": "Sustainable Restaurant Association",
+                "Wikidata_ID": "Q16952016"
+            },
+            {
+                "originalKey": "Visit Scotland",
+                "original_value": "VisitScotland",
+                "Wikidata_ID": "Q7936279"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Highlands and Islands",
+                "original_value": "Highlands and Islands (region)",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Eastern Scotland",
+                "original_value": "Scotland",
+                "Wikidata_ID": "Q22"
+            },
+            {
+                "originalKey": "Perth and Kinross",
+                "original_value": "Perth and Kinross",
+                "Wikidata_ID": "Q207679"
+            },
+            {
+                "originalKey": "Tay",
+                "original_value": "River Tay",
+                "Wikidata_ID": "Q19719"
+            },
+            {
+                "originalKey": "Earn",
+                "original_value": "River Earn",
+                "Wikidata_ID": "Q1277544"
+            },
+            {
+                "originalKey": "Perth",
+                "original_value": "Perth, Scotland",
+                "Wikidata_ID": "Q203000"
+            },
+            {
+                "originalKey": "Highlands",
+                "original_value": "Scottish Highlands",
+                "Wikidata_ID": "Q106652"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Highland Spring",
+                "original_value": "Highland Spring",
+                "Wikidata_ID": "Q5759128"
+            },
+            {
+                "originalKey": "Blaen Twyni Breacon Beacon National Park",
+                "original_value": "Brecon Beacons National Park",
+                "Wikidata_ID": "Q15052206"
+            },
+            {
+                "originalKey": "Scottish mineral water",
+                "original_value": "Mineral water",
+                "Wikidata_ID": "Q178921"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Perthshire Mineral Water",
+                "original_value": "Perthshire Mineral Water",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Highland Spring",
+                "original_value": "Highland Spring Group",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Water Stewardship",
+                "original_value": "Water stewardship",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "fossil water use",
+                "original_value": "Fossil water",
+                "Wikidata_ID": "Q1132019"
+            },
+            {
+                "originalKey": "carbon neutrality",
+                "original_value": "Carbon neutrality",
+                "Wikidata_ID": "Q121734997"
+            },
+            {
+                "originalKey": "plastic packaging/transport emissions",
+                "original_value": "Plastic pollution",
+                "Wikidata_ID": "Q7202090"
+            },
+            {
+                "originalKey": "Climate change projections",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            },
+            {
+                "originalKey": "groundwater",
+                "original_value": "Groundwater",
+                "Wikidata_ID": "Q161598"
+            },
+            {
+                "originalKey": "Covid 19",
+                "original_value": "COVID-19 pandemic",
+                "Wikidata_ID": "Q81068910"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Highland Spring",
+                "original_value": "Highland Spring Group",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "WRAP (UK government Plastic Pact)",
+                "original_value": "UK Plastics Pact",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "SEDEX",
+                "original_value": "Sedex",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Tesco",
+                "original_value": "Tesco",
+                "Wikidata_ID": "Q487494"
+            },
+            {
+                "originalKey": "Natural land",
+                "original_value": "Land use",
+                "Wikidata_ID": "Q1165944"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Lammermuir Hills",
+                "original_value": "Lammermuir Hills",
+                "Wikidata_ID": "Q1216412"
+            },
+            {
+                "originalKey": "Scottish Borders",
+                "original_value": "Scottish Borders",
+                "Wikidata_ID": "Q211113"
+            },
+            {
+                "originalKey": "Aberdeenshire",
+                "original_value": "Aberdeenshire",
+                "Wikidata_ID": "Q189912"
+            },
+            {
+                "originalKey": "Angus/Perthshire",
+                "original_value": "Angus",
+                "Wikidata_ID": "Q234103"
+            },
+            {
+                "originalKey": "Campsie Fells",
+                "original_value": "Campsie Fells",
+                "Wikidata_ID": "Q1031632"
+            },
+            {
+                "originalKey": "Helensburgh and Lomond",
+                "original_value": "Helensburgh and Lomond",
+                "Wikidata_ID": "Q1007088"
+            },
+            {
+                "originalKey": "Strathrowan",
+                "original_value": "Strathmore Water",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Ben Nevis",
+                "original_value": "Ben Nevis",
+                "Wikidata_ID": "Q104674"
+            },
+            {
+                "originalKey": "Lochaber",
+                "original_value": "Lochaber",
+                "Wikidata_ID": "Q3181006"
+            },
+            {
+                "originalKey": "Ross and Cromarty",
+                "original_value": "Ross and Cromarty",
+                "Wikidata_ID": "Q1586842"
+            },
+            {
+                "originalKey": "Cairngorms",
+                "original_value": "Cairngorms National Park",
+                "Wikidata_ID": "Q1025953"
+            },
+            {
+                "originalKey": "Strathspey",
+                "original_value": "Strathspey",
+                "Wikidata_ID": "Q7622167"
+            },
+            {
+                "originalKey": "Islay",
+                "original_value": "Islay",
+                "Wikidata_ID": "Q273"
+            },
+            {
+                "originalKey": "Argyll and Bute",
+                "original_value": "Argyll and Bute",
+                "Wikidata_ID": "Q202174"
+            },
+            {
+                "originalKey": "Neath Port Talbot",
+                "original_value": "Neath Port Talbot",
+                "Wikidata_ID": "Q748078"
+            },
+            {
+                "originalKey": "Wales",
+                "original_value": "Wales",
+                "Wikidata_ID": "Q25"
+            },
+            {
+                "originalKey": "Buxton spring",
+                "original_value": "Buxton Water",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Derbyshire Dales",
+                "original_value": "Derbyshire Dales",
+                "Wikidata_ID": "Q1199980"
+            },
+            {
+                "originalKey": "Harrogate Springs",
+                "original_value": "Harrogate Spring Water",
+                "Wikidata_ID": "Q5666426"
+            },
+            {
+                "originalKey": "Harrogate",
+                "original_value": "Harrogate",
+                "Wikidata_ID": "Q215829"
+            }
+        ]
+    }
+]

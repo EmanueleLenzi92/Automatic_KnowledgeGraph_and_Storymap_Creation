@@ -1,0 +1,247 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "France",
+                "original_value": "France",
+                "Wikidata_ID": "Q142"
+            },
+            {
+                "originalKey": "Wine growing",
+                "original_value": "Viticulture",
+                "Wikidata_ID": "Q253140"
+            },
+            {
+                "originalKey": "Vins de Savoie Jongieux cru",
+                "original_value": "Vins de Savoie",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Rousette de Savoie Marestel cru",
+                "original_value": "Rousette de Savoie",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Route des Vins de Savoie",
+                "original_value": "Route des vins",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Rhône-Alpes",
+                "original_value": "Auvergne-Rhône-Alpes",
+                "Wikidata_ID": "Q18338206"
+            },
+            {
+                "originalKey": "Jongieux",
+                "original_value": "Jongieux",
+                "Wikidata_ID": "Q753785"
+            },
+            {
+                "originalKey": "Savoie",
+                "original_value": "Savoie",
+                "Wikidata_ID": "Q12745"
+            },
+            {
+                "originalKey": "Auvergne-Rhône-Alpes",
+                "original_value": "Auvergne-Rhône-Alpes",
+                "Wikidata_ID": "Q18338206"
+            },
+            {
+                "originalKey": "Vin de Savoie",
+                "original_value": "Vin de Savoie",
+                "Wikidata_ID": "Q2526374"
+            },
+            {
+                "originalKey": "Belley",
+                "original_value": "Belley",
+                "Wikidata_ID": "Q188496"
+            },
+            {
+                "originalKey": "Mont du Chat",
+                "original_value": "Mont du Chat",
+                "Wikidata_ID": "Q3483603"
+            },
+            {
+                "originalKey": "Rhône river",
+                "original_value": "Rhone",
+                "Wikidata_ID": "Q602"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Savoyard vineyards",
+                "original_value": "Vineyards of Savoie",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "vine growers",
+                "original_value": "Winemaker",
+                "Wikidata_ID": "Q897317"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Altesse",
+                "original_value": "Altesse_(grape)",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Roussette de Savoie",
+                "original_value": "Roussette_de_Savoie",
+                "Wikidata_ID": "Q2169345"
+            },
+            {
+                "originalKey": "Marestel",
+                "original_value": "Marestel_(cru)",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "coteaux Marestel",
+                "original_value": "Marestel_(cru)",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "vineyard",
+                "original_value": "Vineyard",
+                "Wikidata_ID": "Q22715"
+            },
+            {
+                "originalKey": "coteaux Marestel",
+                "original_value": "Côteaux-du-Marnestel",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "mountain wine production",
+                "original_value": "Hillside viticulture",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "VC (Value Chain)",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Cropland",
+                "original_value": "Cropland",
+                "Wikidata_ID": "Q3395383"
+            },
+            {
+                "originalKey": "vineyards",
+                "original_value": "Vineyard",
+                "Wikidata_ID": "Q22715"
+            },
+            {
+                "originalKey": "Natural and cultural",
+                "original_value": "Cultural heritage",
+                "Wikidata_ID": "Q210272"
+            }
+        ]
+    }
+]

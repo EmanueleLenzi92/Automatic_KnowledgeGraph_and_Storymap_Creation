@@ -1,0 +1,261 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "GREECE",
+                "original_value": "Greece",
+                "Wikidata_ID": "Q41"
+            },
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "wine/juice extraction",
+                "original_value": "Winemaking",
+                "Wikidata_ID": "Q213376"
+            },
+            {
+                "originalKey": "spirit products",
+                "original_value": "Spirits",
+                "Wikidata_ID": "Q226161"
+            },
+            {
+                "originalKey": "'Korsa Drinks'",
+                "original_value": "Korsa Drinks",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "'BaiRaki'",
+                "original_value": "BaiRaki",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Psiloritis mountain",
+                "original_value": "Mount Psiloretis",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "HAGIA VARVARA",
+                "original_value": "Hagia Varvara, Crete",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Idi mountain range",
+                "original_value": "Ida Mountains",
+                "Wikidata_ID": "Q6421270"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tsikoudia",
+                "original_value": "Tsikoudia",
+                "Wikidata_ID": "Q1607962"
+            },
+            {
+                "originalKey": "raki",
+                "original_value": "Raki",
+                "Wikidata_ID": "Q344462"
+            },
+            {
+                "originalKey": "Psiloritis mountain",
+                "original_value": "Mount Psiloritis",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "gape varieties",
+                "original_value": "Grape",
+                "Wikidata_ID": "Q10978"
+            },
+            {
+                "originalKey": "tsikoudia",
+                "original_value": "Tsikoudia",
+                "Wikidata_ID": "Q1607962"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "VC",
+                "original_value": "Venture_capital",
+                "Wikidata_ID": "Q219409"
+            },
+            {
+                "originalKey": "climate change",
+                "original_value": "Climate_change",
+                "Wikidata_ID": "Q125928"
+            },
+            {
+                "originalKey": "grape varieties",
+                "original_value": "Grape_cultivar",
+                "Wikidata_ID": "Q1357585"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Tsikoudia",
+                "original_value": "Tsikoudia",
+                "Wikidata_ID": "Q1607962"
+            },
+            {
+                "originalKey": "Cretan",
+                "original_value": "Crete",
+                "Wikidata_ID": "Q34374"
+            },
+            {
+                "originalKey": "e-shops",
+                "original_value": "E-commerce",
+                "Wikidata_ID": "Q484847"
+            },
+            {
+                "originalKey": "New products",
+                "original_value": "Product development",
+                "Wikidata_ID": "Q1395034"
+            },
+            {
+                "originalKey": "New processes",
+                "original_value": "Process innovation",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "New marketing strategies",
+                "original_value": "Marketing strategy",
+                "Wikidata_ID": "Q1363963"
+            },
+            {
+                "originalKey": "Cropland",
+                "original_value": "Cropland",
+                "Wikidata_ID": "Q3395383"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Wesdtern Macedonia",
+                "original_value": "Western Macedonia, Greece",
+                "Wikidata_ID": "Q165408"
+            },
+            {
+                "originalKey": "MRL - NUTS3",
+                "original_value": "NUTS: 2016 Nomenclature of Territorial Units for Statistics",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "EL432, EL433, EL434",
+                "original_value": "None",
+                "Wikidata_ID": "Q395712"
+            }
+        ]
+    }
+]

@@ -1,0 +1,306 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "SKANDINAVIAN UCO",
+                "original_value": "Nordic Council of Ministers",
+                "Wikidata_ID": "Q182379"
+            },
+            {
+                "originalKey": "Finland",
+                "original_value": "Finland",
+                "Wikidata_ID": "Q33"
+            },
+            {
+                "originalKey": "Forest industry",
+                "original_value": "Forestry",
+                "Wikidata_ID": "Q38112"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Scandinavian mountains",
+                "original_value": "Scandinavian Mountains",
+                "Wikidata_ID": "Q186547"
+            },
+            {
+                "originalKey": "Lapland",
+                "original_value": "Lapland",
+                "Wikidata_ID": "Q1079386"
+            },
+            {
+                "originalKey": "Rovaniemi",
+                "original_value": "Rovaniemi",
+                "Wikidata_ID": "Q103717"
+            },
+            {
+                "originalKey": "Artic Circle",
+                "original_value": "Arctic Circle",
+                "Wikidata_ID": "Q176609"
+            },
+            {
+                "originalKey": "northern lights",
+                "original_value": "Aurora Borealis",
+                "Wikidata_ID": "Q40609"
+            },
+            {
+                "originalKey": "Santa Claus",
+                "original_value": "Santa Claus",
+                "Wikidata_ID": "Q315796"
+            },
+            {
+                "originalKey": "Forestry Museum of Lapland",
+                "original_value": "Forestry Museum of Lapland",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Kemijärvi",
+                "original_value": "Kemijärvi",
+                "Wikidata_ID": "Q744704"
+            },
+            {
+                "originalKey": "biorefinery",
+                "original_value": "Biorefinery",
+                "Wikidata_ID": "Q864683"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Finalnd",
+                "original_value": "Finland",
+                "Wikidata_ID": "Q33"
+            },
+            {
+                "originalKey": "Scandinavia",
+                "original_value": "Scandinavia",
+                "Wikidata_ID": "Q21195"
+            },
+            {
+                "originalKey": "forest management",
+                "original_value": "Forest management",
+                "Wikidata_ID": "Q372561"
+            },
+            {
+                "originalKey": "logging techniques",
+                "original_value": "Logging",
+                "Wikidata_ID": "Q845249"
+            },
+            {
+                "originalKey": "digital twin",
+                "original_value": "Digital twin",
+                "Wikidata_ID": "Q25099680"
+            },
+            {
+                "originalKey": "wood nanocellulose",
+                "original_value": "Nanocellulose",
+                "Wikidata_ID": "Q6964006"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Finland",
+                "original_value": "Finland",
+                "Wikidata_ID": "Q33"
+            },
+            {
+                "originalKey": "forest",
+                "original_value": "Forest",
+                "Wikidata_ID": "Q4421"
+            },
+            {
+                "originalKey": "boreal latitudes",
+                "original_value": "Boreal forest",
+                "Wikidata_ID": "Q69564"
+            },
+            {
+                "originalKey": "Scott pine",
+                "original_value": "Scots pine",
+                "Wikidata_ID": "Q133128"
+            },
+            {
+                "originalKey": "spruce",
+                "original_value": "Spruce",
+                "Wikidata_ID": "Q26782"
+            },
+            {
+                "originalKey": "birch",
+                "original_value": "Birch",
+                "Wikidata_ID": "Q25243"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Climate change",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            },
+            {
+                "originalKey": "logging",
+                "original_value": "Logging",
+                "Wikidata_ID": "Q845249"
+            },
+            {
+                "originalKey": "alternative logging methods",
+                "original_value": "Sustainable forestry",
+                "Wikidata_ID": "Q372561"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "continuous-cover method",
+                "original_value": "Continuous cover forestry",
+                "Wikidata_ID": "Q1172908"
+            },
+            {
+                "originalKey": "clear cutting",
+                "original_value": "Clearcutting",
+                "Wikidata_ID": "Q1721219"
+            },
+            {
+                "originalKey": "wood isolation foams",
+                "original_value": "Wood insulation",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "wood-based packaging",
+                "original_value": "Bioplastics",
+                "Wikidata_ID": "Q413458"
+            },
+            {
+                "originalKey": "digital twin",
+                "original_value": "Digital twin",
+                "Wikidata_ID": "Q25099680"
+            },
+            {
+                "originalKey": "Forests",
+                "original_value": "Forestry",
+                "Wikidata_ID": "Q38112"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Finland",
+                "original_value": "Finland",
+                "Wikidata_ID": "Q33"
+            },
+            {
+                "originalKey": "Sweden",
+                "original_value": "Sweden",
+                "Wikidata_ID": "Q34"
+            },
+            {
+                "originalKey": "Norway",
+                "original_value": "Norway",
+                "Wikidata_ID": "Q20"
+            }
+        ]
+    }
+]

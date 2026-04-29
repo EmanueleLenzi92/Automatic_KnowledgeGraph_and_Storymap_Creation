@@ -1,0 +1,317 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "ITALY UNIMOL",
+                "original_value": "University of Molise",
+                "Wikidata_ID": "Q1093340"
+            },
+            {
+                "originalKey": "UNIPI",
+                "original_value": "University of Pisa",
+                "Wikidata_ID": "Q645663"
+            },
+            {
+                "originalKey": "Qualità Marche",
+                "original_value": "Marche",
+                "Wikidata_ID": "Q1279"
+            },
+            {
+                "originalKey": "'Prodotto di Montagna'",
+                "original_value": "Protected designation of origin",
+                "Wikidata_ID": "Q13439060"
+            },
+            {
+                "originalKey": "Monti Sibillini",
+                "original_value": "Sibillini Mountains",
+                "Wikidata_ID": "Q691073"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Central Apennines - Marche",
+                "original_value": "Central Apennines",
+                "Wikidata_ID": "Q1285"
+            },
+            {
+                "originalKey": "Amandola",
+                "original_value": "Amandola",
+                "Wikidata_ID": "Q59110"
+            },
+            {
+                "originalKey": "Province of Fermo",
+                "original_value": "Province of Fermo",
+                "Wikidata_ID": "Q16167"
+            },
+            {
+                "originalKey": "Marche region",
+                "original_value": "Marche",
+                "Wikidata_ID": "Q1279"
+            },
+            {
+                "originalKey": "Central Italy",
+                "original_value": "Central Italy",
+                "Wikidata_ID": "Q1127320"
+            },
+            {
+                "originalKey": "Monti Sibillini natural park",
+                "original_value": "Monti Sibillini National Park",
+                "Wikidata_ID": "Q1425191"
+            },
+            {
+                "originalKey": "Tenna river",
+                "original_value": "Tenna",
+                "Wikidata_ID": "Q1145289"
+            },
+            {
+                "originalKey": "Italian Touring Club",
+                "original_value": " Touring Club Italiano",
+                "Wikidata_ID": "Q1069349"
+            },
+            {
+                "originalKey": "Bandiera arancione",
+                "original_value": "Orange Flag",
+                "Wikidata_ID": "Q36951157"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "dairy",
+                "original_value": "Dairy farming",
+                "Wikidata_ID": "Q14096331"
+            },
+            {
+                "originalKey": "cheese",
+                "original_value": "Cheese",
+                "Wikidata_ID": "Q10943"
+            },
+            {
+                "originalKey": "QM certification (Qualità Marche)",
+                "original_value": "DOP (Protected Designation of Origin)",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Prodotto di montagna",
+                "original_value": "Protected Geographical Indication",
+                "Wikidata_ID": "Q363268"
+            },
+            {
+                "originalKey": "Monti Sibillini",
+                "original_value": "Sibillini Mountains",
+                "Wikidata_ID": "Q691073"
+            },
+            {
+                "originalKey": "mozzarella cheese",
+                "original_value": "Mozzarella",
+                "Wikidata_ID": "Q14088"
+            },
+            {
+                "originalKey": "EU",
+                "original_value": "European Union",
+                "Wikidata_ID": "Q458"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Sibillini",
+                "original_value": "Sibillini Mountains",
+                "Wikidata_ID": "Q691073"
+            },
+            {
+                "originalKey": "Giacomo Leopardi",
+                "original_value": "Giacomo Leopardi",
+                "Wikidata_ID": "Q172599"
+            },
+            {
+                "originalKey": "Marche",
+                "original_value": "Marche",
+                "Wikidata_ID": "Q1279"
+            },
+            {
+                "originalKey": "mezzadria",
+                "original_value": "Mezzadria",
+                "Wikidata_ID": "Q1155875"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "high-quality and traditional cheese market",
+                "original_value": "Cheese",
+                "Wikidata_ID": "Q10943"
+            },
+            {
+                "originalKey": "I-Milka 2",
+                "original_value": "I-Milka",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "2016 earthquake in central Italy",
+                "original_value": "2016 Central Italy earthquakes",
+                "Wikidata_ID": "Q27664907"
+            },
+            {
+                "originalKey": "Comitato Sisma del Centro Italia",
+                "original_value": "Comitato Sisma del Centro Italia",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Current and Predicted",
+                "original_value": "Risk assessment",
+                "Wikidata_ID": "Q1058438"
+            },
+            {
+                "originalKey": "Traditional and Innovative",
+                "original_value": "Innovation",
+                "Wikidata_ID": "Q174165"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Sicily",
+                "original_value": "Sicily",
+                "Wikidata_ID": "Q1460"
+            },
+            {
+                "originalKey": "Marche cattle breed",
+                "original_value": "Marchigiana",
+                "Wikidata_ID": "Q2424850"
+            },
+            {
+                "originalKey": "New products",
+                "original_value": "Product innovation",
+                "Wikidata_ID": "Q7247768"
+            },
+            {
+                "originalKey": "New processes",
+                "original_value": "Process innovation",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "New marketing strategies",
+                "original_value": "Marketing strategy",
+                "Wikidata_ID": "Q1363963"
+            },
+            {
+                "originalKey": "New governance systems",
+                "original_value": "Corporate governance",
+                "Wikidata_ID": "Q380767"
+            },
+            {
+                "originalKey": "Cropland",
+                "original_value": "Arable land",
+                "Wikidata_ID": "Q843920"
+            },
+            {
+                "originalKey": "Natural",
+                "original_value": "Nature",
+                "Wikidata_ID": "Q7860"
+            }
+        ]
+    }
+]

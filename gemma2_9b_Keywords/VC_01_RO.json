@@ -1,0 +1,291 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "ROMANIA",
+                "original_value": "Romania",
+                "Wikidata_ID": "Q218"
+            },
+            {
+                "originalKey": "Brasov county",
+                "original_value": "Brașov County",
+                "Wikidata_ID": "Q182614"
+            },
+            {
+                "originalKey": "honey production",
+                "original_value": "Honey production",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Southern Romanian Carpathian Mountains",
+                "original_value": "Southern Carpathians",
+                "Wikidata_ID": "Q217202"
+            },
+            {
+                "originalKey": "Braşov County",
+                "original_value": "Brașov County",
+                "Wikidata_ID": "Q182614"
+            },
+            {
+                "originalKey": "Transylvania",
+                "original_value": "Transylvania",
+                "Wikidata_ID": "Q39473"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Bee-keeping",
+                "original_value": "Beekeeping",
+                "Wikidata_ID": "Q176353"
+            },
+            {
+                "originalKey": "National Beekeeping Programme",
+                "original_value": "National Beekeeping Programme",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "transhumance of hives",
+                "original_value": "Transhumance",
+                "Wikidata_ID": "Q4657754"
+            },
+            {
+                "originalKey": "varroasis",
+                "original_value": "Varroa destructor",
+                "Wikidata_ID": "Q48564"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Acacia",
+                "original_value": "Acacia honey",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Lime",
+                "original_value": "Linden honey",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Poliflora",
+                "original_value": "Polyfloral honey",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "mountain raspberry",
+                "original_value": "Raspberry honey",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "mountain pasture",
+                "original_value": "Meadow honey",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "organically-certified poliflora honey",
+                "original_value": "Organic honey",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "disease",
+                "original_value": "Disease",
+                "Wikidata_ID": "Q12136"
+            },
+            {
+                "originalKey": "invasive species",
+                "original_value": "Invasive species",
+                "Wikidata_ID": "Q183368"
+            },
+            {
+                "originalKey": "habitats",
+                "original_value": "Habitat",
+                "Wikidata_ID": "Q52105"
+            },
+            {
+                "originalKey": "feeding sources",
+                "original_value": "Food source",
+                "Wikidata_ID": "Q2095"
+            },
+            {
+                "originalKey": "insecticides",
+                "original_value": "Insecticide",
+                "Wikidata_ID": "Q181322"
+            },
+            {
+                "originalKey": "grasslands",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            },
+            {
+                "originalKey": "climate change",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            },
+            {
+                "originalKey": "climate variability",
+                "original_value": "Climate variability",
+                "Wikidata_ID": "Q5133621"
+            },
+            {
+                "originalKey": "honeybees",
+                "original_value": "Honey bee",
+                "Wikidata_ID": "Q102857"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "VC (Value Chain)",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Grassland",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            },
+            {
+                "originalKey": "Forestry",
+                "original_value": "Forestry",
+                "Wikidata_ID": "Q38112"
+            },
+            {
+                "originalKey": "Natural land",
+                "original_value": "Land use",
+                "Wikidata_ID": "Q1165944"
+            },
+            {
+                "originalKey": "Natural",
+                "original_value": "Nature",
+                "Wikidata_ID": "Q7860"
+            },
+            {
+                "originalKey": "cultural",
+                "original_value": "Culture",
+                "Wikidata_ID": "Q11042"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "AgroVision",
+                "original_value": "AgroVision",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "honey production",
+                "original_value": "Honey production",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "bee keeping",
+                "original_value": "Beekeeping",
+                "Wikidata_ID": "Q176353"
+            }
+        ]
+    }
+]

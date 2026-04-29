@@ -1,0 +1,261 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "SCOTLAND HUTTON",
+                "original_value": "Scotland",
+                "Wikidata_ID": "Q22"
+            },
+            {
+                "originalKey": "Dinorwig power station",
+                "original_value": "Dinorwig Power Station",
+                "Wikidata_ID": "Q1146238"
+            },
+            {
+                "originalKey": "Snowdonia National Park",
+                "original_value": "Snowdonia National Park",
+                "Wikidata_ID": "Q867913"
+            },
+            {
+                "originalKey": "National Grid",
+                "original_value": "National Grid",
+                "Wikidata_ID": "Q1967261"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "West Wales",
+                "original_value": "West Wales",
+                "Wikidata_ID": "Q3094812"
+            },
+            {
+                "originalKey": "Gwynedd",
+                "original_value": "Gwynedd",
+                "Wikidata_ID": "Q109128"
+            },
+            {
+                "originalKey": "Snowdonia National Park",
+                "original_value": "Snowdonia National Park",
+                "Wikidata_ID": "Q867913"
+            },
+            {
+                "originalKey": "Wales",
+                "original_value": "Wales",
+                "Wikidata_ID": "Q25"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "pumped storage hydropwer",
+                "original_value": "Pumped-storage hydroelectricity",
+                "Wikidata_ID": "Q339353"
+            },
+            {
+                "originalKey": "Electric Mountain",
+                "original_value": "Dinorwig Power Station",
+                "Wikidata_ID": "Q1146238"
+            },
+            {
+                "originalKey": "perregrine falcons",
+                "original_value": "Peregrine falcon",
+                "Wikidata_ID": "Q30535"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Snowdonia National Park",
+                "original_value": "Snowdonia",
+                "Wikidata_ID": "Q867913"
+            },
+            {
+                "originalKey": "Electric Mountain",
+                "original_value": "Dinorwig Power Station",
+                "Wikidata_ID": "Q1146238"
+            },
+            {
+                "originalKey": "Snowdonia Marathon",
+                "original_value": "Snowdonia Marathon",
+                "Wikidata_ID": "Q7548598"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Welsh Arctic Charr",
+                "original_value": "Arctic char",
+                "Wikidata_ID": "Q421047"
+            },
+            {
+                "originalKey": "hydro-electric power",
+                "original_value": "Hydroelectricity",
+                "Wikidata_ID": "Q80638"
+            },
+            {
+                "originalKey": "Snowdonia National Park",
+                "original_value": "Snowdonia National Park",
+                "Wikidata_ID": "Q867913"
+            },
+            {
+                "originalKey": "pumped hydro-electric schemes",
+                "original_value": "Pumped-storage hydroelectricity",
+                "Wikidata_ID": "Q339353"
+            },
+            {
+                "originalKey": "cleaber ebergy production",
+                "original_value": "Renewable energy",
+                "Wikidata_ID": "Q12705"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "pumped hydro-electric",
+                "original_value": "Pumped-storage hydroelectric power",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Natural land",
+                "original_value": "Land use",
+                "Wikidata_ID": "Q1165944"
+            },
+            {
+                "originalKey": "upland mountainous lakes",
+                "original_value": "Lake",
+                "Wikidata_ID": "Q23397"
+            },
+            {
+                "originalKey": "Natural and social",
+                "original_value": "Social capital",
+                "Wikidata_ID": "Q214693"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Electric mountain",
+                "original_value": "Dinorwig Power Station",
+                "Wikidata_ID": "Q1146238"
+            },
+            {
+                "originalKey": "Ffestiniog Station",
+                "original_value": "Ffestiniog Pumped-Storage Hydroelectric Plant",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Cruachan",
+                "original_value": "Cruachan Power Station",
+                "Wikidata_ID": "Q15212096"
+            },
+            {
+                "originalKey": "Foyers",
+                "original_value": "Foyers Hydroelectric Power Station",
+                "Wikidata_ID": null
+            }
+        ]
+    }
+]

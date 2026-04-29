@@ -1,0 +1,281 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "SCOTLAND HUTTON",
+                "original_value": "Scotland",
+                "Wikidata_ID": "Q22"
+            },
+            {
+                "originalKey": "Scottish Highlands",
+                "original_value": "Scottish Highlands",
+                "Wikidata_ID": "Q106652"
+            },
+            {
+                "originalKey": "Scottish Wild Salmon",
+                "original_value": "Salmon",
+                "Wikidata_ID": "Q2796766"
+            },
+            {
+                "originalKey": "Protected designation of origin (PDO)",
+                "original_value": "Protected Designation of Origin",
+                "Wikidata_ID": "Q13439060"
+            },
+            {
+                "originalKey": "River Spey",
+                "original_value": "River Spey",
+                "Wikidata_ID": "Q19720"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Highlands and Islands",
+                "original_value": "Highlands and Islands",
+                "Wikidata_ID": "Q729025"
+            },
+            {
+                "originalKey": "Badenoch and Strathspey",
+                "original_value": "Badenoch and Strathspey",
+                "Wikidata_ID": "Q4840777"
+            },
+            {
+                "originalKey": "Cairngorm mountains",
+                "original_value": "Cairngorms",
+                "Wikidata_ID": "Q747064"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Scottish wild salmon",
+                "original_value": "Atlantic salmon",
+                "Wikidata_ID": "Q188879"
+            },
+            {
+                "originalKey": "PDO",
+                "original_value": "Protected designation of origin",
+                "Wikidata_ID": "Q13439060"
+            },
+            {
+                "originalKey": "Rivers Spey and Findhorn",
+                "original_value": "River Spey",
+                "Wikidata_ID": "Q19720"
+            },
+            {
+                "originalKey": "Badenoch and Strathspey",
+                "original_value": "Badenoch and Strathspey",
+                "Wikidata_ID": "Q4840777"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "fly fishing",
+                "original_value": "Fly fishing",
+                "Wikidata_ID": "Q898886"
+            },
+            {
+                "originalKey": "salmon",
+                "original_value": "Salmon",
+                "Wikidata_ID": "Q2796766"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "salmon",
+                "original_value": "Salmon",
+                "Wikidata_ID": "Q2796766"
+            },
+            {
+                "originalKey": null,
+                "original_value": "Flooding",
+                "Wikidata_ID": "Q8068"
+            },
+            {
+                "originalKey": "COVID-19",
+                "original_value": "COVID-19 pandemic",
+                "Wikidata_ID": "Q81068910"
+            },
+            {
+                "originalKey": "Brexit",
+                "original_value": "Brexit",
+                "Wikidata_ID": "Q7888194"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "VC (Value Chain)",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "fy fishing",
+                "original_value": "Fishing",
+                "Wikidata_ID": "Q14373"
+            },
+            {
+                "originalKey": "Rivers",
+                "original_value": "River",
+                "Wikidata_ID": "Q4022"
+            },
+            {
+                "originalKey": "Natural",
+                "original_value": "Nature",
+                "Wikidata_ID": "Q7860"
+            },
+            {
+                "originalKey": "Social",
+                "original_value": "Society",
+                "Wikidata_ID": "Q8425"
+            },
+            {
+                "originalKey": "Cultural",
+                "original_value": "Culture",
+                "Wikidata_ID": "Q11042"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Aberdeenshire",
+                "original_value": "Aberdeenshire",
+                "Wikidata_ID": "Q189912"
+            },
+            {
+                "originalKey": "River Dee",
+                "original_value": "River Dee (Scotland)",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Caithness",
+                "original_value": "Caithness",
+                "Wikidata_ID": "Q864668"
+            },
+            {
+                "originalKey": "Sutherland",
+                "original_value": "Sutherland (council area)",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Inverness and Nairn",
+                "original_value": "Highland council area",
+                "Wikidata_ID": "Q208279"
+            },
+            {
+                "originalKey": "Badenoch and Strathspey",
+                "original_value": "Badenoch and Strathspey",
+                "Wikidata_ID": "Q4840777"
+            },
+            {
+                "originalKey": "Lochaber",
+                "original_value": "Lochaber",
+                "Wikidata_ID": "Q3181006"
+            },
+            {
+                "originalKey": "Wales",
+                "original_value": "Wales",
+                "Wikidata_ID": "Q25"
+            }
+        ]
+    }
+]

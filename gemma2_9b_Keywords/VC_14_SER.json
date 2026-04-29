@@ -1,0 +1,332 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "SERBIA",
+                "original_value": "Serbia",
+                "Wikidata_ID": "Q403"
+            },
+            {
+                "originalKey": "Zlatibor",
+                "original_value": "Zlatibor",
+                "Wikidata_ID": "Q207143"
+            },
+            {
+                "originalKey": "Javor mountains",
+                "original_value": "Javor Mountains",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Požega",
+                "original_value": "Požega District",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Dragačevo valleys",
+                "original_value": "Dragačevo",
+                "Wikidata_ID": "Q3038622"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Western Serbia",
+                "original_value": "Western Serbia",
+                "Wikidata_ID": "Q25469402"
+            },
+            {
+                "originalKey": "Dinaric Alps",
+                "original_value": "Dinaric Alps",
+                "Wikidata_ID": "Q189915"
+            },
+            {
+                "originalKey": "Dinarid mountains",
+                "original_value": "Dinaric Mountains",
+                "Wikidata_ID": "Q189915"
+            },
+            {
+                "originalKey": "Šumadija",
+                "original_value": "Šumadija",
+                "Wikidata_ID": "Q261430"
+            },
+            {
+                "originalKey": "Dinaric Arc",
+                "original_value": "Dinaric Arc",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Arilje",
+                "original_value": "Arilje",
+                "Wikidata_ID": "Q922060"
+            },
+            {
+                "originalKey": "Zlatibor District",
+                "original_value": "Zlatibor District",
+                "Wikidata_ID": "Q478278"
+            },
+            {
+                "originalKey": "Rzav",
+                "original_value": "Rzav River",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Moravica",
+                "original_value": "Morava River",
+                "Wikidata_ID": "Q228912"
+            },
+            {
+                "originalKey": "Zlatibor",
+                "original_value": "Zlatibor",
+                "Wikidata_ID": "Q207143"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            },
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "frozen raspberries",
+                "original_value": "Raspberry",
+                "Wikidata_ID": "Q13179"
+            },
+            {
+                "originalKey": "Arilje, Serbia",
+                "original_value": "Arilje",
+                "Wikidata_ID": "Q922060"
+            },
+            {
+                "originalKey": "Protected Designation of Origin (PDO)",
+                "original_value": "Protected designation of origin",
+                "Wikidata_ID": "Q13439060"
+            },
+            {
+                "originalKey": "Serbia",
+                "original_value": "Serbia",
+                "Wikidata_ID": "Q403"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Good soil",
+                "original_value": "Soil science",
+                "Wikidata_ID": "Q9161265"
+            },
+            {
+                "originalKey": "climate conditions",
+                "original_value": "Climate",
+                "Wikidata_ID": "Q7937"
+            },
+            {
+                "originalKey": "cultivate",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "Bosnia-Herzegovina",
+                "original_value": "Bosnia and Herzegovina",
+                "Wikidata_ID": "Q225"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "fruit production",
+                "original_value": "Fruit production",
+                "Wikidata_ID": "Q28311020"
+            },
+            {
+                "originalKey": "climate change",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            },
+            {
+                "originalKey": "drought",
+                "original_value": "Drought",
+                "Wikidata_ID": "Q43059"
+            },
+            {
+                "originalKey": "flash floods",
+                "original_value": "Flash flood",
+                "Wikidata_ID": "Q860333"
+            },
+            {
+                "originalKey": "hail storms",
+                "original_value": "Hailstorm",
+                "Wikidata_ID": "Q37602"
+            },
+            {
+                "originalKey": "pests",
+                "original_value": "Pest",
+                "Wikidata_ID": "Q235306"
+            },
+            {
+                "originalKey": "invasive species",
+                "original_value": "Invasive species",
+                "Wikidata_ID": "Q183368"
+            },
+            {
+                "originalKey": "early warning systems",
+                "original_value": "Early warning system",
+                "Wikidata_ID": "Q5326904"
+            },
+            {
+                "originalKey": "hail rockets",
+                "original_value": "Hail cannon",
+                "Wikidata_ID": "Q1968722"
+            },
+            {
+                "originalKey": "hail nets",
+                "original_value": "Hail net",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "irrigation systems",
+                "original_value": "Irrigation",
+                "Wikidata_ID": "Q11453"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "EU",
+                "original_value": "European Union",
+                "Wikidata_ID": "Q458"
+            },
+            {
+                "originalKey": "hi-tech orchards",
+                "original_value": "Orchard",
+                "Wikidata_ID": "Q236371"
+            },
+            {
+                "originalKey": "climate change adaptation measures",
+                "original_value": "Climate change adaptation",
+                "Wikidata_ID": "Q260607"
+            },
+            {
+                "originalKey": "New products",
+                "original_value": "Product innovation",
+                "Wikidata_ID": "Q7247768"
+            },
+            {
+                "originalKey": "New processes",
+                "original_value": "Process innovation",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "New marketing strategies",
+                "original_value": "Marketing strategy",
+                "Wikidata_ID": "Q1363963"
+            },
+            {
+                "originalKey": "New governance systems",
+                "original_value": "Governance",
+                "Wikidata_ID": "Q1553864"
+            },
+            {
+                "originalKey": "Forestry",
+                "original_value": "Forestry",
+                "Wikidata_ID": "Q38112"
+            },
+            {
+                "originalKey": "Natural land",
+                "original_value": "Land use",
+                "Wikidata_ID": "Q1165944"
+            }
+        ]
+    }
+]

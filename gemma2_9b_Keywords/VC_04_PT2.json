@@ -1,0 +1,311 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "PORTUGAL ESTRELA",
+                "original_value": "Serra da Estrela",
+                "Wikidata_ID": "Q738004"
+            },
+            {
+                "originalKey": "Bordaleira Serra da Estrela breed",
+                "original_value": "Bordaleira",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Serra da Estrela Lamb PDO meat",
+                "original_value": "Protected designation of origin",
+                "Wikidata_ID": "Q13439060"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Cordilheira Central",
+                "original_value": "Serra da Estrela",
+                "Wikidata_ID": "Q738004"
+            },
+            {
+                "originalKey": "Manteigas",
+                "original_value": "Manteigas",
+                "Wikidata_ID": "Q986093"
+            },
+            {
+                "originalKey": "Zêzere Glacier Valley",
+                "original_value": "Zêzere River",
+                "Wikidata_ID": "Q15671"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Lamb meat",
+                "original_value": "Lamb",
+                "Wikidata_ID": "Q366735"
+            },
+            {
+                "originalKey": "Bordaleira Serra da Estrela",
+                "original_value": "Serra da Estrela Sheep",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Serra da Estrela Lamb DPO",
+                "original_value": "Protected designation of origin",
+                "Wikidata_ID": "Q13439060"
+            },
+            {
+                "originalKey": "Serra da Estrela Cheese PDO",
+                "original_value": "Serra da Estrela cheese",
+                "Wikidata_ID": "Q76872"
+            },
+            {
+                "originalKey": "PDO certification",
+                "original_value": "Protected designation of origin",
+                "Wikidata_ID": "Q13439060"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Bordaleira Serra da Estrela sheep breed",
+                "original_value": "Serra da Estrela Sheep",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "dairy aptitude",
+                "original_value": "Dairy farming",
+                "Wikidata_ID": "Q14096331"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "shepherds",
+                "original_value": "Shepherd",
+                "Wikidata_ID": "Q81710"
+            },
+            {
+                "originalKey": "VC",
+                "original_value": "Venture capital",
+                "Wikidata_ID": "Q219409"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "VC",
+                "original_value": "Venture capital",
+                "Wikidata_ID": "Q219409"
+            },
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Grassland",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            },
+            {
+                "originalKey": "Natural",
+                "original_value": "Nature",
+                "Wikidata_ID": "Q7860"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Serra da Estrela Lamb PDO",
+                "original_value": "Serra da Estrela Cheese",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Carregal do Sal",
+                "original_value": "Carregal do Sal",
+                "Wikidata_ID": "Q796938"
+            },
+            {
+                "originalKey": "Celorico da Beira",
+                "original_value": "Celorico da Beira",
+                "Wikidata_ID": "Q523596"
+            },
+            {
+                "originalKey": "Fornos de Algodres",
+                "original_value": "Fornos de Algodres",
+                "Wikidata_ID": "Q641715"
+            },
+            {
+                "originalKey": "Gouveia",
+                "original_value": "Gouveia",
+                "Wikidata_ID": "Q416250"
+            },
+            {
+                "originalKey": "Mangualde",
+                "original_value": "Mangualde",
+                "Wikidata_ID": "Q597789"
+            },
+            {
+                "originalKey": "Manteigas",
+                "original_value": "Manteigas",
+                "Wikidata_ID": "Q986093"
+            },
+            {
+                "originalKey": "Nelas",
+                "original_value": "Nelas",
+                "Wikidata_ID": "Q687790"
+            },
+            {
+                "originalKey": "Oliveira do Hospital",
+                "original_value": "Oliveira do Hospital",
+                "Wikidata_ID": "Q990381"
+            },
+            {
+                "originalKey": "Penalva do Castelo",
+                "original_value": "Penalva do Castelo",
+                "Wikidata_ID": "Q780374"
+            },
+            {
+                "originalKey": "Seia",
+                "original_value": "Seia",
+                "Wikidata_ID": "Q76017"
+            },
+            {
+                "originalKey": "Aguiar da Beira",
+                "original_value": "Aguiar da Beira",
+                "Wikidata_ID": "Q175373"
+            },
+            {
+                "originalKey": "Arganil",
+                "original_value": "Arganil",
+                "Wikidata_ID": "Q426953"
+            },
+            {
+                "originalKey": "Covilhã",
+                "original_value": "Covilhã",
+                "Wikidata_ID": "Q849026"
+            },
+            {
+                "originalKey": "Guarda",
+                "original_value": "Guarda",
+                "Wikidata_ID": "Q299767"
+            },
+            {
+                "originalKey": "Tábua",
+                "original_value": "Tábua",
+                "Wikidata_ID": "Q988846"
+            },
+            {
+                "originalKey": "Tondela",
+                "original_value": "Tondela",
+                "Wikidata_ID": "Q796656"
+            },
+            {
+                "originalKey": "Trancoso",
+                "original_value": "Trancoso",
+                "Wikidata_ID": "Q399568"
+            },
+            {
+                "originalKey": "Viseu",
+                "original_value": "Viseu",
+                "Wikidata_ID": "Q117676"
+            }
+        ]
+    }
+]

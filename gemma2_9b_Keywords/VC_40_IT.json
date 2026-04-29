@@ -1,0 +1,326 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "ITALY VINIDEA",
+                "original_value": "Italy",
+                "Wikidata_ID": "Q38"
+            },
+            {
+                "originalKey": "PEFC certification",
+                "original_value": "Programme for the Endorsement of Forest Certification",
+                "Wikidata_ID": "Q2112204"
+            },
+            {
+                "originalKey": "biomass plants",
+                "original_value": "Biomass",
+                "Wikidata_ID": "Q18537"
+            },
+            {
+                "originalKey": "cooperative (https://www.legnoservizi.it/soci/) ",
+                "original_value": "Cooperative",
+                "Wikidata_ID": "Q4539"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Eastern Alps",
+                "original_value": "Eastern Alps",
+                "Wikidata_ID": "Q63817"
+            },
+            {
+                "originalKey": "Ampezzo and Sauris",
+                "original_value": "Sauris",
+                "Wikidata_ID": "Q53363"
+            },
+            {
+                "originalKey": "Carnia",
+                "original_value": "Carnia",
+                "Wikidata_ID": "Q369765"
+            },
+            {
+                "originalKey": "Friuli Venezia Giulia Region",
+                "original_value": "Friuli-Venezia Giulia",
+                "Wikidata_ID": "Q1250"
+            },
+            {
+                "originalKey": "Carniche Alps",
+                "original_value": "Carnic Alps",
+                "Wikidata_ID": "Q660390"
+            },
+            {
+                "originalKey": "Natural Park of Friulian Dolomites",
+                "original_value": "Natural Regional Park of the Dolomites",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Second World Word",
+                "original_value": "World War II",
+                "Wikidata_ID": "Q362"
+            },
+            {
+                "originalKey": "skying resorts",
+                "original_value": "Ski resort",
+                "Wikidata_ID": "Q130003"
+            },
+            {
+                "originalKey": "trekking",
+                "original_value": "Trekking",
+                "Wikidata_ID": "Q12014173"
+            },
+            {
+                "originalKey": "biking",
+                "original_value": "Cycling",
+                "Wikidata_ID": "Q53121"
+            },
+            {
+                "originalKey": "outdoor activities",
+                "original_value": "Outdoor recreation",
+                "Wikidata_ID": "Q968907"
+            },
+            {
+                "originalKey": "thermal stations",
+                "original_value": "Thermal bath",
+                "Wikidata_ID": "Q1341387"
+            },
+            {
+                "originalKey": "dairy production",
+                "original_value": "Dairy farming",
+                "Wikidata_ID": "Q14096331"
+            },
+            {
+                "originalKey": "mountain huts",
+                "original_value": "Mountain hut",
+                "Wikidata_ID": "Q182676"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "high quality wood products",
+                "original_value": "Woodworking",
+                "Wikidata_ID": "Q816871"
+            },
+            {
+                "originalKey": "PEFC (Programme for Endorsement of Forest Certification schemes)",
+                "original_value": "Forest Stewardship Council",
+                "Wikidata_ID": "Q748367"
+            },
+            {
+                "originalKey": "valorization of by-products",
+                "original_value": "Biomass",
+                "Wikidata_ID": "Q18537"
+            },
+            {
+                "originalKey": "partially collective ownership or public ownership of the forests",
+                "original_value": "Forestry",
+                "Wikidata_ID": "Q38112"
+            },
+            {
+                "originalKey": "cooperative whose members are all involved actors (municipalities, private forest owners, wood/timber processors, users.)",
+                "original_value": "Cooperative",
+                "Wikidata_ID": "Q4539"
+            },
+            {
+                "originalKey": "National or Regional Natural Protected Areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            },
+            {
+                "originalKey": "touristic value",
+                "original_value": "Ecotourism",
+                "Wikidata_ID": "Q187449"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Friuli Venezia Giulia",
+                "original_value": "Friuli-Venezia Giulia",
+                "Wikidata_ID": "Q1250"
+            },
+            {
+                "originalKey": "Venice Republic",
+                "original_value": "Republic of Venice",
+                "Wikidata_ID": "Q4948"
+            },
+            {
+                "originalKey": "Consorzio Boschi Carnici",
+                "original_value": "Consorzio Boschi Carnici",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Sauris",
+                "original_value": "Sauris",
+                "Wikidata_ID": "Q53363"
+            },
+            {
+                "originalKey": "Ampezzo",
+                "original_value": "Cortina d'Ampezzo",
+                "Wikidata_ID": "Q41158"
+            },
+            {
+                "originalKey": "Furlan",
+                "original_value": "Friulian language",
+                "Wikidata_ID": "Q33441"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "VAIA storm",
+                "original_value": "2018 European windstorm",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Regional RDP project",
+                "original_value": "Rural Development Programme",
+                "Wikidata_ID": "Q1377910"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "environmental certification",
+                "original_value": "Forest certification",
+                "Wikidata_ID": "Q3610429"
+            },
+            {
+                "originalKey": "cooperative",
+                "original_value": "Cooperative",
+                "Wikidata_ID": "Q4539"
+            },
+            {
+                "originalKey": "forestry",
+                "original_value": "Forestry",
+                "Wikidata_ID": "Q38112"
+            },
+            {
+                "originalKey": "vineyard area",
+                "original_value": "Vineyard",
+                "Wikidata_ID": "Q22715"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Austria",
+                "original_value": "Austria",
+                "Wikidata_ID": "Q40"
+            },
+            {
+                "originalKey": "Slovenia",
+                "original_value": "Slovenia",
+                "Wikidata_ID": "Q215"
+            },
+            {
+                "originalKey": "Interreg",
+                "original_value": "Interreg",
+                "Wikidata_ID": "Q17334063"
+            }
+        ]
+    }
+]

@@ -1,0 +1,217 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "ROMANIA",
+                "original_value": "Romania",
+                "Wikidata_ID": "Q218"
+            },
+            {
+                "originalKey": "Eid al-Adha",
+                "original_value": "Eid al-Adha",
+                "Wikidata_ID": "Q514400"
+            },
+            {
+                "originalKey": "EU",
+                "original_value": "European Union",
+                "Wikidata_ID": "Q458"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Southern Romanian Carpathian Mountains",
+                "original_value": "Southern Carpathians",
+                "Wikidata_ID": "Q217202"
+            },
+            {
+                "originalKey": "Caţa commune",
+                "original_value": "Cața, Brașov",
+                "Wikidata_ID": "Q1070994"
+            },
+            {
+                "originalKey": "Braşov County",
+                "original_value": "Brașov County",
+                "Wikidata_ID": "Q182614"
+            },
+            {
+                "originalKey": "Transylvania",
+                "original_value": "Transylvania",
+                "Wikidata_ID": "Q39473"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Romania",
+                "original_value": "Romania",
+                "Wikidata_ID": "Q218"
+            },
+            {
+                "originalKey": "Carpathians",
+                "original_value": "Carpathian Mountains",
+                "Wikidata_ID": "Q1288"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Tsurcana breed",
+                "original_value": "Tsurcana",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Tsigai breed",
+                "original_value": "Tsigai sheep",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Carpathians",
+                "original_value": "Carpathian Mountains",
+                "Wikidata_ID": "Q1288"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "live export of sheep and lambs",
+                "original_value": "Live animal transport",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "animal welfare",
+                "original_value": "Animal welfare",
+                "Wikidata_ID": "Q459426"
+            },
+            {
+                "originalKey": "Black Sea",
+                "original_value": "Black Sea",
+                "Wikidata_ID": "Q166"
+            },
+            {
+                "originalKey": "Romania",
+                "original_value": "Romania",
+                "Wikidata_ID": "Q218"
+            },
+            {
+                "originalKey": "Saudi Arabia",
+                "original_value": "Saudi Arabia",
+                "Wikidata_ID": "Q851"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "VC (Value Chain)",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Grassland",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            },
+            {
+                "originalKey": "Live sheep and lambs",
+                "original_value": "Sheep",
+                "Wikidata_ID": "Q7368"
+            }
+        ]
+    }
+]

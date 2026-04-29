@@ -1,0 +1,272 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "PORTUGAL ESTRELA",
+                "original_value": "Portugal",
+                "Wikidata_ID": "Q45"
+            },
+            {
+                "originalKey": "Vila Nova de Foz Côa",
+                "original_value": "Vila Nova de Foz Côa",
+                "Wikidata_ID": "Q537471"
+            },
+            {
+                "originalKey": "DO Porto",
+                "original_value": "Douro DOC",
+                "Wikidata_ID": "Q1094448"
+            },
+            {
+                "originalKey": "DO Douro",
+                "original_value": "Douro DOC",
+                "Wikidata_ID": "Q1094448"
+            },
+            {
+                "originalKey": "Barca Velha",
+                "original_value": "Barca Velha",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Iberian Mountains",
+                "original_value": "Iberian Peninsula",
+                "Wikidata_ID": "Q12837"
+            },
+            {
+                "originalKey": "Massif Hespérico",
+                "original_value": "Hesperian Mountains",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Central Cordillera",
+                "original_value": "Central Iberian Zone",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Iberian Peninsula",
+                "original_value": "Iberian Peninsula",
+                "Wikidata_ID": "Q12837"
+            },
+            {
+                "originalKey": "Hespérico Massif",
+                "original_value": "Hesperian Mountains",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Zona Centro Ibérica",
+                "original_value": "Central Iberian Zone",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Alto Douro Wine Region",
+                "original_value": "Douro Wine Region",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "UNESCO",
+                "original_value": "UNESCO",
+                "Wikidata_ID": "Q7809"
+            },
+            {
+                "originalKey": "climate change",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            },
+            {
+                "originalKey": "rural tourism",
+                "original_value": "Rural tourism",
+                "Wikidata_ID": "Q367125"
+            },
+            {
+                "originalKey": "wine tourism",
+                "original_value": "Wine tourism",
+                "Wikidata_ID": "Q2180552"
+            },
+            {
+                "originalKey": "sustainability",
+                "original_value": "Sustainability",
+                "Wikidata_ID": "Q219416"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Douro Wine Region",
+                "original_value": "Douro_Wine_Region",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Douro Demarcated Region (RDD)",
+                "original_value": "Douro_Demarcated_Region",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Port Wine",
+                "original_value": "Port_wine",
+                "Wikidata_ID": "Q191034"
+            },
+            {
+                "originalKey": "Douro wine",
+                "original_value": "Douro_wine",
+                "Wikidata_ID": "Q1094448"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Vila Nova de Foz Côa",
+                "original_value": "Vila Nova de Foz Côa",
+                "Wikidata_ID": "Q537471"
+            },
+            {
+                "originalKey": "Douro region",
+                "original_value": "Douro Region",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "climate change",
+                "original_value": "Climate Change",
+                "Wikidata_ID": "Q125928"
+            },
+            {
+                "originalKey": "vines",
+                "original_value": "Vine",
+                "Wikidata_ID": "Q917284"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Vila Nova de Foz Côa",
+                "original_value": "Vila_Nova_de_Foz_Côa",
+                "Wikidata_ID": "Q537471"
+            },
+            {
+                "originalKey": "Côa Museum",
+                "original_value": "Museu_da_Côa",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "UNESCO",
+                "original_value": "UNESCO",
+                "Wikidata_ID": "Q7809"
+            },
+            {
+                "originalKey": "World Heritage Site",
+                "original_value": "World_Heritage_Site",
+                "Wikidata_ID": "Q9259"
+            },
+            {
+                "originalKey": "paleolithic rock engravings",
+                "original_value": "Paleolithic_rock_art",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Alto Douro Wine Region",
+                "original_value": "Douro_Wine_Region",
+                "Wikidata_ID": null
+            }
+        ]
+    }
+]

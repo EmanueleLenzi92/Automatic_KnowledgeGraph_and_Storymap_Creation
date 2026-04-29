@@ -1,0 +1,277 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "HUNGARY",
+                "original_value": "Hungary",
+                "Wikidata_ID": "Q28"
+            },
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "forestry",
+                "original_value": "Forestry",
+                "Wikidata_ID": "Q38112"
+            },
+            {
+                "originalKey": "biodiversity",
+                "original_value": "Biodiversity",
+                "Wikidata_ID": "Q47041"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Transdanubian mountains",
+                "original_value": "Transdanubian Mountains",
+                "Wikidata_ID": "Q911639"
+            },
+            {
+                "originalKey": "Zirc",
+                "original_value": "Zirc",
+                "Wikidata_ID": "Q205607"
+            },
+            {
+                "originalKey": "Veszprém county",
+                "original_value": "Veszprém County",
+                "Wikidata_ID": "Q188890"
+            },
+            {
+                "originalKey": "Bakony",
+                "original_value": "Bakony",
+                "Wikidata_ID": "Q695810"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Logging for firewood",
+                "original_value": "Logging",
+                "Wikidata_ID": "Q845249"
+            },
+            {
+                "originalKey": "sawmill",
+                "original_value": "Sawmill",
+                "Wikidata_ID": "Q505213"
+            },
+            {
+                "originalKey": "thermal power plant",
+                "original_value": "Thermal power station",
+                "Wikidata_ID": "Q200297"
+            },
+            {
+                "originalKey": "Replantation and maintenance of the forest",
+                "original_value": "Forest management",
+                "Wikidata_ID": "Q372561"
+            },
+            {
+                "originalKey": "tourist routes",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "resting places",
+                "original_value": "Rest area",
+                "Wikidata_ID": "Q786014"
+            },
+            {
+                "originalKey": "watch towers",
+                "original_value": "Watchtower",
+                "Wikidata_ID": "Q947103"
+            },
+            {
+                "originalKey": "modern machinery",
+                "original_value": "Machinery",
+                "Wikidata_ID": "Q11019"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Forest management",
+                "original_value": "Forest management",
+                "Wikidata_ID": "Q372561"
+            },
+            {
+                "originalKey": "traditional local knowledge",
+                "original_value": "Traditional ecological knowledge",
+                "Wikidata_ID": "Q7832334"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Climate change",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            },
+            {
+                "originalKey": "extreme weather conditions",
+                "original_value": "Extreme weather",
+                "Wikidata_ID": "Q1277161"
+            },
+            {
+                "originalKey": "draught",
+                "original_value": "Drought",
+                "Wikidata_ID": "Q43059"
+            },
+            {
+                "originalKey": "frost damages",
+                "original_value": "Frost damage",
+                "Wikidata_ID": "Q1470560"
+            },
+            {
+                "originalKey": "forest workers",
+                "original_value": "Forestry worker",
+                "Wikidata_ID": "Q1124183"
+            },
+            {
+                "originalKey": "theft of wood",
+                "original_value": "Illegal logging",
+                "Wikidata_ID": "Q597393"
+            },
+            {
+                "originalKey": "wildl animals",
+                "original_value": "Wildlife damage",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Conflicts with forest users",
+                "original_value": "Forest management",
+                "Wikidata_ID": "Q372561"
+            },
+            {
+                "originalKey": "littering",
+                "original_value": "Littering",
+                "Wikidata_ID": "Q1780867"
+            },
+            {
+                "originalKey": "visitor pressure",
+                "original_value": "Recreation and tourism",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Vandalism",
+                "original_value": "Vandalism",
+                "Wikidata_ID": "Q6160"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Forestry",
+                "original_value": "Forestry",
+                "Wikidata_ID": "Q38112"
+            },
+            {
+                "originalKey": "Natural and cultural",
+                "original_value": "Cultural heritage",
+                "Wikidata_ID": "Q210272"
+            }
+        ]
+    }
+]

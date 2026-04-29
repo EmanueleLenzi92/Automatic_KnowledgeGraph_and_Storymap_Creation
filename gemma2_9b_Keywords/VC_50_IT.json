@@ -1,0 +1,262 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "ITALY UNIMOL",
+                "original_value": "University of Molise",
+                "Wikidata_ID": "Q1093340"
+            },
+            {
+                "originalKey": "UNIPI",
+                "original_value": "University of Pisa",
+                "Wikidata_ID": "Q645663"
+            },
+            {
+                "originalKey": "Grigio Alpina",
+                "original_value": "Grigio Alpina",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Formai de Ceresegn",
+                "original_value": "Formaggio di Ceresegno",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Southern Alps",
+                "original_value": "Southern Alps",
+                "Wikidata_ID": "Q206650"
+            },
+            {
+                "originalKey": "Brescia Prealps",
+                "original_value": "Brescian Alps",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Vobarno",
+                "original_value": "Vobarno",
+                "Wikidata_ID": "Q112226"
+            },
+            {
+                "originalKey": "Brescia",
+                "original_value": "Brescia",
+                "Wikidata_ID": "Q6221"
+            },
+            {
+                "originalKey": "Lombardy",
+                "original_value": "Lombardy",
+                "Wikidata_ID": "Q1210"
+            },
+            {
+                "originalKey": "Garda lake",
+                "original_value": "Lake Garda",
+                "Wikidata_ID": "Q6414"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Cheese",
+                "original_value": "Cheese",
+                "Wikidata_ID": "Q10943"
+            },
+            {
+                "originalKey": "proteins",
+                "original_value": "Protein",
+                "Wikidata_ID": "Q8054"
+            },
+            {
+                "originalKey": "minerals",
+                "original_value": "Mineral",
+                "Wikidata_ID": "Q7946"
+            },
+            {
+                "originalKey": "phosphorus",
+                "original_value": "Phosphorus",
+                "Wikidata_ID": "Q674"
+            },
+            {
+                "originalKey": "calcium",
+                "original_value": "Calcium",
+                "Wikidata_ID": "Q706"
+            },
+            {
+                "originalKey": "vitamins",
+                "original_value": "Vitamin",
+                "Wikidata_ID": "Q34956"
+            },
+            {
+                "originalKey": "A",
+                "original_value": "Vitamin A",
+                "Wikidata_ID": "Q18225"
+            },
+            {
+                "originalKey": "B2",
+                "original_value": "Riboflavin",
+                "Wikidata_ID": "Q130365"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "grasslands",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            },
+            {
+                "originalKey": "meadows",
+                "original_value": "Meadow",
+                "Wikidata_ID": "Q7777019"
+            },
+            {
+                "originalKey": "Alps",
+                "original_value": "Alps",
+                "Wikidata_ID": "Q1286"
+            },
+            {
+                "originalKey": "dairy products",
+                "original_value": "Dairy product",
+                "Wikidata_ID": "Q185217"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Cheese",
+                "original_value": "Cheese",
+                "Wikidata_ID": "Q10943"
+            },
+            {
+                "originalKey": "butter",
+                "original_value": "Butter",
+                "Wikidata_ID": "Q34172"
+            },
+            {
+                "originalKey": "VC",
+                "original_value": "Venture capital",
+                "Wikidata_ID": "Q219409"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "VC (Value Chain)",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Grassland",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            },
+            {
+                "originalKey": "Natural land",
+                "original_value": "Land cover",
+                "Wikidata_ID": "Q3001793"
+            },
+            {
+                "originalKey": "Natural",
+                "original_value": "Nature",
+                "Wikidata_ID": "Q7860"
+            }
+        ]
+    }
+]

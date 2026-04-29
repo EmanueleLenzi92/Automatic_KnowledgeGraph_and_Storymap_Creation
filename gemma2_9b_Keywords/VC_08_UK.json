@@ -1,0 +1,421 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "SCOTLAND HUTTON",
+                "original_value": "Scotland",
+                "Wikidata_ID": "Q22"
+            },
+            {
+                "originalKey": "VC 08 UK",
+                "original_value": "United Kingdom",
+                "Wikidata_ID": "Q145"
+            },
+            {
+                "originalKey": "tree planting",
+                "original_value": "Afforestation",
+                "Wikidata_ID": "Q2384419"
+            },
+            {
+                "originalKey": "habitat restoration",
+                "original_value": "Habitat restoration",
+                "Wikidata_ID": "Q2428433"
+            },
+            {
+                "originalKey": "flora and fauna",
+                "original_value": "Biodiversity",
+                "Wikidata_ID": "Q47041"
+            },
+            {
+                "originalKey": "NGOs",
+                "original_value": "Non-governmental organization",
+                "Wikidata_ID": "Q79913"
+            },
+            {
+                "originalKey": "students/academics and volunteers",
+                "original_value": "Volunteerism",
+                "Wikidata_ID": "Q188844"
+            },
+            {
+                "originalKey": "natural capital monitoring tools",
+                "original_value": "Natural capital",
+                "Wikidata_ID": "Q1540268"
+            },
+            {
+                "originalKey": "SES system",
+                "original_value": "Social-ecological systems",
+                "Wikidata_ID": "Q7552762"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Highlands and Islands",
+                "original_value": "Highlands and Islands (region)",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Inverness and Nairn",
+                "original_value": "Inverness and Nairn",
+                "Wikidata_ID": "Q1396337"
+            },
+            {
+                "originalKey": "Loch Ness",
+                "original_value": "Loch Ness",
+                "Wikidata_ID": "Q49650"
+            },
+            {
+                "originalKey": "Moray Firth",
+                "original_value": "Moray Firth",
+                "Wikidata_ID": "Q1360927"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Caledonian Forest",
+                "original_value": "Caledonian Forest",
+                "Wikidata_ID": "Q2663355"
+            },
+            {
+                "originalKey": "rewilding",
+                "original_value": "Rewilding",
+                "Wikidata_ID": "Q13878863"
+            },
+            {
+                "originalKey": "Highlands",
+                "original_value": "Scottish Highlands",
+                "Wikidata_ID": "Q106652"
+            },
+            {
+                "originalKey": "Loch Ness",
+                "original_value": "Loch Ness",
+                "Wikidata_ID": "Q49650"
+            },
+            {
+                "originalKey": "citizen science",
+                "original_value": "Citizen science",
+                "Wikidata_ID": "Q1093434"
+            },
+            {
+                "originalKey": "R&D",
+                "original_value": "Research and development",
+                "Wikidata_ID": "Q276099"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Upland Scottish estates",
+                "original_value": "Scottish Highlands",
+                "Wikidata_ID": "Q106652"
+            },
+            {
+                "originalKey": "EU Natura 2000",
+                "original_value": "Natura 2000",
+                "Wikidata_ID": "Q503021"
+            },
+            {
+                "originalKey": "rewilding",
+                "original_value": "Rewilding",
+                "Wikidata_ID": "Q13878863"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Rewilding",
+                "original_value": "Rewilding",
+                "Wikidata_ID": "Q13878863"
+            },
+            {
+                "originalKey": "Nature Agency",
+                "original_value": "NatureScot",
+                "Wikidata_ID": "Q1537425"
+            },
+            {
+                "originalKey": "boar",
+                "original_value": "Wild boar",
+                "Wikidata_ID": "Q58697"
+            },
+            {
+                "originalKey": "golden eagles",
+                "original_value": "Golden eagle",
+                "Wikidata_ID": "Q41181"
+            },
+            {
+                "originalKey": "beavers",
+                "original_value": "Beaver",
+                "Wikidata_ID": "Q47542"
+            },
+            {
+                "originalKey": "deer",
+                "original_value": "Deer",
+                "Wikidata_ID": "Q23390"
+            },
+            {
+                "originalKey": "grouse",
+                "original_value": "Grouse",
+                "Wikidata_ID": "Q201240"
+            },
+            {
+                "originalKey": "carbon markets",
+                "original_value": "Carbon market",
+                "Wikidata_ID": "Q5037988"
+            },
+            {
+                "originalKey": "wildlife tourism",
+                "original_value": "Wildlife tourism",
+                "Wikidata_ID": "Q8001469"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "rewilding",
+                "original_value": "Rewilding",
+                "Wikidata_ID": "Q13878863"
+            },
+            {
+                "originalKey": "climate and bio diversity crises",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            },
+            {
+                "originalKey": "New products",
+                "original_value": "Product innovation",
+                "Wikidata_ID": "Q7247768"
+            },
+            {
+                "originalKey": "New processes",
+                "original_value": "Process innovation",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "New governance systems",
+                "original_value": "Governance",
+                "Wikidata_ID": "Q1553864"
+            },
+            {
+                "originalKey": "Cropland",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "Grassland",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            },
+            {
+                "originalKey": "Forestry",
+                "original_value": "Forestry",
+                "Wikidata_ID": "Q38112"
+            },
+            {
+                "originalKey": "Natural land and freshwater wetlands",
+                "original_value": "Wetland",
+                "Wikidata_ID": "Q170321"
+            },
+            {
+                "originalKey": "Natural",
+                "original_value": "Nature",
+                "Wikidata_ID": "Q7860"
+            },
+            {
+                "originalKey": "social",
+                "original_value": "Society",
+                "Wikidata_ID": "Q8425"
+            },
+            {
+                "originalKey": "cultural",
+                "original_value": "Culture",
+                "Wikidata_ID": "Q11042"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Alladale Estate",
+                "original_value": "Alladale Wilderness Reserve",
+                "Wikidata_ID": "Q4730268"
+            },
+            {
+                "originalKey": "Glenfeshie Estate",
+                "original_value": "Glenfeshie",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Cairngorms Connect",
+                "original_value": "Cairngorms Connect",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Carrifran Wildwood",
+                "original_value": "Carrifran Wildwood",
+                "Wikidata_ID": "Q105359870"
+            },
+            {
+                "originalKey": "Glenlude",
+                "original_value": "Glenlude",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Bamff Estate",
+                "original_value": "Bamff Estate",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Creag Meagaigh",
+                "original_value": "Creag Meagaidh National Nature Reserve",
+                "Wikidata_ID": "Q3397446"
+            },
+            {
+                "originalKey": "Mar Lodge",
+                "original_value": "Mar Lodge Estate",
+                "Wikidata_ID": "Q6754403"
+            },
+            {
+                "originalKey": "Knoydart",
+                "original_value": "Knoydart",
+                "Wikidata_ID": "Q2750709"
+            },
+            {
+                "originalKey": "Wild Ennerdale",
+                "original_value": "Wild Ennerdale",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Haweswater",
+                "original_value": "Haweswater",
+                "Wikidata_ID": "Q1480495"
+            },
+            {
+                "originalKey": "Lowther",
+                "original_value": "Lowther Castle and Gardens",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Gettsdale",
+                "original_value": "Gelt Valley",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Ingleborough",
+                "original_value": "Ingleborough",
+                "Wikidata_ID": "Q1164985"
+            },
+            {
+                "originalKey": "Broughton",
+                "original_value": "Broughton, North Yorkshire",
+                "Wikidata_ID": "Q356848"
+            },
+            {
+                "originalKey": "Rottal Estate",
+                "original_value": "Rottal Estate",
+                "Wikidata_ID": null
+            }
+        ]
+    }
+]

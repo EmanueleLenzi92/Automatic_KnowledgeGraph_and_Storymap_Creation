@@ -1,0 +1,392 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "SPAIN",
+                "original_value": "Spain",
+                "Wikidata_ID": "Q29"
+            },
+            {
+                "originalKey": "Sierra Morena",
+                "original_value": "Sierra Morena",
+                "Wikidata_ID": "Q686362"
+            },
+            {
+                "originalKey": "merina",
+                "original_value": "Merino sheep",
+                "Wikidata_ID": "Q651765"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Sierra Morena",
+                "original_value": "Sierra_Morena",
+                "Wikidata_ID": "Q686362"
+            },
+            {
+                "originalKey": "Pozoblanco",
+                "original_value": "Pozoblanco",
+                "Wikidata_ID": "Q820240"
+            },
+            {
+                "originalKey": "Córdoba (NUTS3)",
+                "original_value": "Córdoba",
+                "Wikidata_ID": "Q900722"
+            },
+            {
+                "originalKey": "Los Pedroches",
+                "original_value": "Comarca_de_Los_Pedroches",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "holm oak",
+                "original_value": "Holm_oak",
+                "Wikidata_ID": "Q104552567"
+            },
+            {
+                "originalKey": "cork oak",
+                "original_value": "Cork_oak",
+                "Wikidata_ID": "Q156137"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "COVAP",
+                "original_value": "COVAP",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "cooperative of producers of animal products",
+                "original_value": "Agricultural cooperative",
+                "Wikidata_ID": "Q2996615"
+            },
+            {
+                "originalKey": "dehesas",
+                "original_value": "Dehesa",
+                "Wikidata_ID": "Q1182952"
+            },
+            {
+                "originalKey": "meat industry processes",
+                "original_value": "Meat processing",
+                "Wikidata_ID": "Q955043"
+            },
+            {
+                "originalKey": "laboratory anlysis",
+                "original_value": "Laboratory analysis",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "export oriented approach",
+                "original_value": "Export-oriented industrialization",
+                "Wikidata_ID": "Q495274"
+            },
+            {
+                "originalKey": "certifications",
+                "original_value": "Product certification",
+                "Wikidata_ID": "Q16155280"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "international markets",
+                "original_value": "International trade",
+                "Wikidata_ID": "Q178803"
+            },
+            {
+                "originalKey": "livestock industry",
+                "original_value": "Livestock",
+                "Wikidata_ID": "Q103459"
+            },
+            {
+                "originalKey": "overgrazing",
+                "original_value": "Overgrazing",
+                "Wikidata_ID": "Q334487"
+            },
+            {
+                "originalKey": "VC",
+                "original_value": "Venture capital",
+                "Wikidata_ID": "Q219409"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "slaughter house",
+                "original_value": "Abattoir",
+                "Wikidata_ID": "Q385557"
+            },
+            {
+                "originalKey": "organic meat",
+                "original_value": "Organic farming",
+                "Wikidata_ID": "Q165647"
+            },
+            {
+                "originalKey": "halal meat",
+                "original_value": "Halal",
+                "Wikidata_ID": "Q177823"
+            },
+            {
+                "originalKey": "e-commerce platform",
+                "original_value": "E-commerce",
+                "Wikidata_ID": "Q484847"
+            },
+            {
+                "originalKey": "Grassland",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            },
+            {
+                "originalKey": "Natural land",
+                "original_value": "Natural environment",
+                "Wikidata_ID": "Q43619"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Sierra Morena",
+                "original_value": "Sierra Morena",
+                "Wikidata_ID": "Q686362"
+            },
+            {
+                "originalKey": "Seville",
+                "original_value": "Seville",
+                "Wikidata_ID": "Q8717"
+            },
+            {
+                "originalKey": "Huelva",
+                "original_value": "Huelva",
+                "Wikidata_ID": "Q12246"
+            },
+            {
+                "originalKey": "Cordoba",
+                "original_value": "Córdoba",
+                "Wikidata_ID": "Q900722"
+            },
+            {
+                "originalKey": "Los Pedroches",
+                "original_value": "Los Pedroches",
+                "Wikidata_ID": "Q1117207"
+            },
+            {
+                "originalKey": "Alcaracejos",
+                "original_value": "Alcaracejos",
+                "Wikidata_ID": "Q854490"
+            },
+            {
+                "originalKey": "Añora",
+                "original_value": "Añora",
+                "Wikidata_ID": "Q854390"
+            },
+            {
+                "originalKey": "Belalcazar",
+                "original_value": "Belalcázar",
+                "Wikidata_ID": "Q2359626"
+            },
+            {
+                "originalKey": "Belmez",
+                "original_value": "Belmez",
+                "Wikidata_ID": "Q4884278"
+            },
+            {
+                "originalKey": "Cardeña",
+                "original_value": "Cardeña",
+                "Wikidata_ID": "Q1645727"
+            },
+            {
+                "originalKey": "Conquista",
+                "original_value": "Conquista",
+                "Wikidata_ID": "Q1047607"
+            },
+            {
+                "originalKey": "Dos Torres",
+                "original_value": "Dos Torres",
+                "Wikidata_ID": "Q1373904"
+            },
+            {
+                "originalKey": "El Guijo",
+                "original_value": "El Guijo",
+                "Wikidata_ID": "Q1451119"
+            },
+            {
+                "originalKey": "El Viso",
+                "original_value": "El Viso",
+                "Wikidata_ID": "Q879483"
+            },
+            {
+                "originalKey": "Espiel",
+                "original_value": "Espiel",
+                "Wikidata_ID": "Q1447434"
+            },
+            {
+                "originalKey": "Fuente Obejuna",
+                "original_value": "Fuente Obejuna",
+                "Wikidata_ID": "Q1443636"
+            },
+            {
+                "originalKey": "Hinojosa del Duque",
+                "original_value": "Hinojosa del Duque",
+                "Wikidata_ID": "Q657396"
+            },
+            {
+                "originalKey": "La Granjuela",
+                "original_value": "La Granjuela",
+                "Wikidata_ID": "Q1443651"
+            },
+            {
+                "originalKey": "Los Blazquez",
+                "original_value": "Los Blázquez",
+                "Wikidata_ID": "Q967365"
+            },
+            {
+                "originalKey": "Pedroche",
+                "original_value": "Pedroche",
+                "Wikidata_ID": "Q1447333"
+            },
+            {
+                "originalKey": "Peñarroya- Pueblonuevo",
+                "original_value": "Peñarroya-Pueblonuevo",
+                "Wikidata_ID": "Q1406749"
+            },
+            {
+                "originalKey": "Pozoblanco",
+                "original_value": "Pozoblanco",
+                "Wikidata_ID": "Q820240"
+            },
+            {
+                "originalKey": "Santa Eufemia",
+                "original_value": "Santa Eufemia",
+                "Wikidata_ID": "Q364618"
+            },
+            {
+                "originalKey": "Torrecampo",
+                "original_value": "Torrecampo",
+                "Wikidata_ID": "Q975665"
+            },
+            {
+                "originalKey": "Valsequillo",
+                "original_value": "Valsequillo",
+                "Wikidata_ID": "Q409169"
+            },
+            {
+                "originalKey": "Villanueva de Córdoba",
+                "original_value": "Villanueva de Córdoba",
+                "Wikidata_ID": "Q879493"
+            },
+            {
+                "originalKey": "Villanueva del Rey",
+                "original_value": "Villanueva del Rey",
+                "Wikidata_ID": "Q879487"
+            },
+            {
+                "originalKey": "Villanueva del Duque",
+                "original_value": "Villanueva del Duque",
+                "Wikidata_ID": "Q878608"
+            }
+        ]
+    }
+]

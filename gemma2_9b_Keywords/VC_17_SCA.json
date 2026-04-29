@@ -1,0 +1,271 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "Sami people",
+                "original_value": "Sami people",
+                "Wikidata_ID": "Q48199"
+            },
+            {
+                "originalKey": "reindeer calf earmarking",
+                "original_value": "Reindeer herding",
+                "Wikidata_ID": "Q2640734"
+            },
+            {
+                "originalKey": "Sami culture",
+                "original_value": "Sami culture",
+                "Wikidata_ID": "Q48199"
+            },
+            {
+                "originalKey": "Sami handicraft",
+                "original_value": "Sami crafts",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Sami markets and festivals",
+                "original_value": "Sami culture",
+                "Wikidata_ID": "Q48199"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Scandinavian Mountains - Scandes",
+                "original_value": "Scandinavian Mountains",
+                "Wikidata_ID": "Q186547"
+            },
+            {
+                "originalKey": "Guovdageaidnu - Kautokeino",
+                "original_value": "Kautokeino",
+                "Wikidata_ID": "Q5828199"
+            },
+            {
+                "originalKey": "Norwegian Sapmi area",
+                "original_value": "Sápmi",
+                "Wikidata_ID": "Q62132"
+            },
+            {
+                "originalKey": "Finnmarksvidda mountain plateau",
+                "original_value": "Finnmark",
+                "Wikidata_ID": "Q50632"
+            },
+            {
+                "originalKey": "Sami festivals, the Easter Festival of Kautokeino",
+                "original_value": "Sami culture",
+                "Wikidata_ID": "Q48199"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "VC",
+                "original_value": "Venture capital",
+                "Wikidata_ID": "Q219409"
+            },
+            {
+                "originalKey": "Sami people",
+                "original_value": "Sami people",
+                "Wikidata_ID": "Q48199"
+            },
+            {
+                "originalKey": "e-commerce",
+                "original_value": "E-commerce",
+                "Wikidata_ID": "Q484847"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Sami culture",
+                "original_value": "Sami people",
+                "Wikidata_ID": "Q48199"
+            },
+            {
+                "originalKey": "Arctic landscapes",
+                "original_value": "Arctic",
+                "Wikidata_ID": "Q25322"
+            },
+            {
+                "originalKey": "reindeer herding",
+                "original_value": "Reindeer herding",
+                "Wikidata_ID": "Q2640734"
+            },
+            {
+                "originalKey": "VC",
+                "original_value": "Venture capital",
+                "Wikidata_ID": "Q219409"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Sami",
+                "original_value": "Sami people",
+                "Wikidata_ID": "Q48199"
+            },
+            {
+                "originalKey": "Sapmi",
+                "original_value": "Sápmi",
+                "Wikidata_ID": "Q62132"
+            },
+            {
+                "originalKey": "mining",
+                "original_value": "Mining",
+                "Wikidata_ID": "Q44497"
+            },
+            {
+                "originalKey": "energy",
+                "original_value": "Energy",
+                "Wikidata_ID": "Q11379"
+            },
+            {
+                "originalKey": "logging",
+                "original_value": "Logging",
+                "Wikidata_ID": "Q845249"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "COVID-19 Pandemic",
+                "original_value": "COVID-19 pandemic",
+                "Wikidata_ID": "Q81068910"
+            },
+            {
+                "originalKey": "Jokkmokk Market",
+                "original_value": "Jokkmokk Market",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Natural land",
+                "original_value": "Land use",
+                "Wikidata_ID": "Q1165944"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Sapmi",
+                "original_value": "Sápmi",
+                "Wikidata_ID": "Q62132"
+            },
+            {
+                "originalKey": "Norway",
+                "original_value": "Norway",
+                "Wikidata_ID": "Q20"
+            },
+            {
+                "originalKey": "Sweden",
+                "original_value": "Sweden",
+                "Wikidata_ID": "Q34"
+            },
+            {
+                "originalKey": "Finland",
+                "original_value": "Finland",
+                "Wikidata_ID": "Q33"
+            }
+        ]
+    }
+]

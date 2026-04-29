@@ -1,0 +1,252 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "ITALY VINIDEA",
+                "original_value": "Vinitaly",
+                "Wikidata_ID": "Q1895561"
+            },
+            {
+                "originalKey": "Valtellina Superiore DOCG Sassella",
+                "original_value": "Valtellina Superiore",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Sforzato",
+                "original_value": "Sforzato di Valtellina",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Consortium for protection of Valtellina Wine",
+                "original_value": "Consorzio tutela vini Valtellina",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Region of Lombardy",
+                "original_value": "Lombardy",
+                "Wikidata_ID": "Q1210"
+            },
+            {
+                "originalKey": "Valtellina Wine Road",
+                "original_value": "Valtellina Wine Road",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Central Eastern Alps",
+                "original_value": "Central Eastern Alps",
+                "Wikidata_ID": "Q190348"
+            },
+            {
+                "originalKey": "Castione Andevenno",
+                "original_value": "Castione Andevenno",
+                "Wikidata_ID": "Q40853"
+            },
+            {
+                "originalKey": "Province of Sondrio",
+                "original_value": "Province of Sondrio",
+                "Wikidata_ID": "Q16282"
+            },
+            {
+                "originalKey": "Lombardy",
+                "original_value": "Lombardy",
+                "Wikidata_ID": "Q1210"
+            },
+            {
+                "originalKey": "Valtellina wines",
+                "original_value": "Valtellina wine",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Sassella cru",
+                "original_value": "Sassella",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "red wines",
+                "original_value": "Red wine",
+                "Wikidata_ID": "Q1827"
+            },
+            {
+                "originalKey": "Nebbiolo",
+                "original_value": "Nebbiolo",
+                "Wikidata_ID": "Q202290"
+            },
+            {
+                "originalKey": "Alps",
+                "original_value": "Alps",
+                "Wikidata_ID": "Q1286"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Valtellina vineyard",
+                "original_value": "Valtellina wine",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "dry stone walls",
+                "original_value": "Drystone walling",
+                "Wikidata_ID": "Q5608878"
+            },
+            {
+                "originalKey": "Nebbiolo grapevine variety",
+                "original_value": "Nebbiolo",
+                "Wikidata_ID": "Q202290"
+            },
+            {
+                "originalKey": "Piemonte",
+                "original_value": "Piedmont",
+                "Wikidata_ID": "Q1216"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "dry stone walls",
+                "original_value": "Drystone walling",
+                "Wikidata_ID": "Q5608878"
+            },
+            {
+                "originalKey": "vineyard plots",
+                "original_value": "Vineyard",
+                "Wikidata_ID": "Q22715"
+            },
+            {
+                "originalKey": "VC",
+                "original_value": "Venture capital",
+                "Wikidata_ID": "Q219409"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "VC",
+                "original_value": "Venture_capital",
+                "Wikidata_ID": "Q219409"
+            },
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value_chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Cropland",
+                "original_value": "Cropland",
+                "Wikidata_ID": "Q3395383"
+            },
+            {
+                "originalKey": "Natural",
+                "original_value": "Nature",
+                "Wikidata_ID": "Q7860"
+            },
+            {
+                "originalKey": "Social",
+                "original_value": "Society",
+                "Wikidata_ID": "Q8425"
+            }
+        ]
+    }
+]

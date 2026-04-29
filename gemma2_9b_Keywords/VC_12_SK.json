@@ -1,0 +1,341 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "SLOVAKIA",
+                "original_value": "Slovakia",
+                "Wikidata_ID": "Q214"
+            },
+            {
+                "originalKey": "VC",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "wood buying",
+                "original_value": "Forestry",
+                "Wikidata_ID": "Q38112"
+            },
+            {
+                "originalKey": "wood processing",
+                "original_value": "Woodworking",
+                "Wikidata_ID": "Q816871"
+            },
+            {
+                "originalKey": "foresters",
+                "original_value": "Forester",
+                "Wikidata_ID": "Q1895303"
+            },
+            {
+                "originalKey": "purchasers of the wood buildings",
+                "original_value": "Construction industry",
+                "Wikidata_ID": "Q3875186"
+            },
+            {
+                "originalKey": "SES",
+                "original_value": "Social and economic system",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Slovak Carpathians",
+                "original_value": "Slovak_Carpathians",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Zázrivá",
+                "original_value": "Zázrivá",
+                "Wikidata_ID": "Q247105"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "wooden buildings",
+                "original_value": "Timber framing",
+                "Wikidata_ID": "Q629000"
+            },
+            {
+                "originalKey": "forest land use",
+                "original_value": "Forest management",
+                "Wikidata_ID": "Q372561"
+            },
+            {
+                "originalKey": "e-commerce",
+                "original_value": "E-commerce",
+                "Wikidata_ID": "Q484847"
+            },
+            {
+                "originalKey": "wood house builders",
+                "original_value": "Prefabricated housing",
+                "Wikidata_ID": "Q3629007"
+            },
+            {
+                "originalKey": "Slovak forests",
+                "original_value": "Forests of Slovakia",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "wooden houses",
+                "original_value": "Log cabin",
+                "Wikidata_ID": "Q695207"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "forests",
+                "original_value": "Forest",
+                "Wikidata_ID": "Q4421"
+            },
+            {
+                "originalKey": "wood production",
+                "original_value": "Timber production",
+                "Wikidata_ID": "Q995609"
+            },
+            {
+                "originalKey": "wooden houses",
+                "original_value": "Wooden house",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Finland",
+                "original_value": "Finland",
+                "Wikidata_ID": "Q33"
+            },
+            {
+                "originalKey": "Slovakia",
+                "original_value": "Slovakia",
+                "Wikidata_ID": "Q214"
+            },
+            {
+                "originalKey": "VC",
+                "original_value": "Venture capital",
+                "Wikidata_ID": "Q219409"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "wooden houses",
+                "original_value": "Timber framing",
+                "Wikidata_ID": "Q629000"
+            },
+            {
+                "originalKey": "Slovak mountains",
+                "original_value": "Carpathian Mountains",
+                "Wikidata_ID": "Q1288"
+            },
+            {
+                "originalKey": "New products",
+                "original_value": "Product innovation",
+                "Wikidata_ID": "Q7247768"
+            },
+            {
+                "originalKey": "Forestry",
+                "original_value": "Forestry",
+                "Wikidata_ID": "Q38112"
+            },
+            {
+                "originalKey": "Natural",
+                "original_value": "Nature",
+                "Wikidata_ID": "Q7860"
+            },
+            {
+                "originalKey": "social",
+                "original_value": "Society",
+                "Wikidata_ID": "Q8425"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "VC",
+                "original_value": "Venture capital",
+                "Wikidata_ID": "Q219409"
+            },
+            {
+                "originalKey": "LAU1",
+                "original_value": "List of Slovak municipalities by district#Liptovský Mikuláš District",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "SK 031A",
+                "original_value": "None",
+                "Wikidata_ID": "Q395712"
+            },
+            {
+                "originalKey": "SK 031B",
+                "original_value": "None",
+                "Wikidata_ID": "Q395712"
+            },
+            {
+                "originalKey": "SK 0312",
+                "original_value": "None",
+                "Wikidata_ID": "Q395712"
+            },
+            {
+                "originalKey": "SK 0313",
+                "original_value": "None",
+                "Wikidata_ID": "Q395712"
+            },
+            {
+                "originalKey": "SK 0317",
+                "original_value": "None",
+                "Wikidata_ID": "Q395712"
+            },
+            {
+                "originalKey": "SK 0323",
+                "original_value": "None",
+                "Wikidata_ID": "Q395712"
+            },
+            {
+                "originalKey": "LAU 2",
+                "original_value": "List of Slovak municipalities by district#Žilina District",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Trstená 510106",
+                "original_value": "Trstená",
+                "Wikidata_ID": "Q847350"
+            },
+            {
+                "originalKey": "Korna 509230",
+                "original_value": "Korna",
+                "Wikidata_ID": "Q1669095"
+            },
+            {
+                "originalKey": "Rajecká Lesná 517925",
+                "original_value": "Rajecká Lesná",
+                "Wikidata_ID": "Q1004056"
+            },
+            {
+                "originalKey": "Rajec 517917",
+                "original_value": "Rajec",
+                "Wikidata_ID": "Q909333"
+            },
+            {
+                "originalKey": "Zázrivá 510211",
+                "original_value": "Zázrivá",
+                "Wikidata_ID": "Q247105"
+            },
+            {
+                "originalKey": "Námestovo 509868",
+                "original_value": "Námestovo",
+                "Wikidata_ID": "Q377650"
+            },
+            {
+                "originalKey": "Čierny Balog 508527",
+                "original_value": "Čierny Balog",
+                "Wikidata_ID": "Q341490"
+            }
+        ]
+    }
+]

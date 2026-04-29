@@ -1,0 +1,281 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "SERBIA",
+                "original_value": "Serbia",
+                "Wikidata_ID": "Q403"
+            },
+            {
+                "originalKey": "climate change",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            },
+            {
+                "originalKey": "HACCP standard",
+                "original_value": "Hazard Analysis and Critical Control Points",
+                "Wikidata_ID": "Q279454"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Kopaonik Mountain",
+                "original_value": "Kopaonik",
+                "Wikidata_ID": "Q1266471"
+            },
+            {
+                "originalKey": "Dinaric Alps region",
+                "original_value": "Dinaric Alps",
+                "Wikidata_ID": "Q189915"
+            },
+            {
+                "originalKey": "Dinarid mountains",
+                "original_value": "Dinaric Mountains",
+                "Wikidata_ID": "Q189915"
+            },
+            {
+                "originalKey": "Pančić's Peak",
+                "original_value": "Pančić's Peak",
+                "Wikidata_ID": "Q2050272"
+            },
+            {
+                "originalKey": "Kopaonik ski resort",
+                "original_value": "Ski resorts in Serbia",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Southeast Europe",
+                "original_value": "Southeast Europe",
+                "Wikidata_ID": "Q263686"
+            },
+            {
+                "originalKey": "Balkans",
+                "original_value": "Balkan Peninsula",
+                "Wikidata_ID": "Q23522"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            },
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "raspberries",
+                "original_value": "Raspberry",
+                "Wikidata_ID": "Q13179"
+            },
+            {
+                "originalKey": "blueberries",
+                "original_value": "Blueberry",
+                "Wikidata_ID": "Q13178"
+            },
+            {
+                "originalKey": "blackberries",
+                "original_value": "Blackberry",
+                "Wikidata_ID": "Q19842373"
+            },
+            {
+                "originalKey": "aronia",
+                "original_value": "Aronia",
+                "Wikidata_ID": "Q158983"
+            },
+            {
+                "originalKey": "Kopaonik Mountain",
+                "original_value": "Kopaonik",
+                "Wikidata_ID": "Q1266471"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "soil",
+                "original_value": "Soil",
+                "Wikidata_ID": "Q36133"
+            },
+            {
+                "originalKey": "climate",
+                "original_value": "Climate",
+                "Wikidata_ID": "Q7937"
+            },
+            {
+                "originalKey": "cultivate",
+                "original_value": "Cultivation",
+                "Wikidata_ID": "Q5193165"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "climate change",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            },
+            {
+                "originalKey": "drought",
+                "original_value": "Drought",
+                "Wikidata_ID": "Q43059"
+            },
+            {
+                "originalKey": "hail storms",
+                "original_value": "Hailstorm",
+                "Wikidata_ID": "Q37602"
+            },
+            {
+                "originalKey": "flash floods",
+                "original_value": "Flash flood",
+                "Wikidata_ID": "Q860333"
+            },
+            {
+                "originalKey": "invasive species",
+                "original_value": "Invasive species",
+                "Wikidata_ID": "Q183368"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "marketing strategies",
+                "original_value": "Marketing strategy",
+                "Wikidata_ID": "Q1363963"
+            },
+            {
+                "originalKey": "EU",
+                "original_value": "European Union",
+                "Wikidata_ID": "Q458"
+            },
+            {
+                "originalKey": "hi-tech orchards",
+                "original_value": "Orchard",
+                "Wikidata_ID": "Q236371"
+            },
+            {
+                "originalKey": "climate change adaptation measures",
+                "original_value": "Climate change adaptation",
+                "Wikidata_ID": "Q260607"
+            },
+            {
+                "originalKey": "logistics infrastructure",
+                "original_value": "Logistics",
+                "Wikidata_ID": "Q177777"
+            },
+            {
+                "originalKey": "Cropland",
+                "original_value": "Cropland",
+                "Wikidata_ID": "Q3395383"
+            },
+            {
+                "originalKey": "Forestry",
+                "original_value": "Forestry",
+                "Wikidata_ID": "Q38112"
+            },
+            {
+                "originalKey": "Natural land",
+                "original_value": "Land use",
+                "Wikidata_ID": "Q1165944"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Wikipedia",
+                "original_value": "Wikipedia",
+                "Wikidata_ID": "Q52"
+            }
+        ]
+    }
+]

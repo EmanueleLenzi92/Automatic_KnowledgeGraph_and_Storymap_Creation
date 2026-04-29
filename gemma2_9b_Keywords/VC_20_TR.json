@@ -1,0 +1,271 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "TURKEY",
+                "original_value": "Turkey",
+                "Wikidata_ID": "Q43"
+            },
+            {
+                "originalKey": "Hazelnut",
+                "original_value": "Hazelnut",
+                "Wikidata_ID": "Q578307"
+            },
+            {
+                "originalKey": "FİSKOBİRLİK",
+                "original_value": "Union of Hazelnut Agricultural Sales Cooperatives",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Eastern Black Sea Mountains",
+                "original_value": "Eastern Black Sea Mountains",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Ulubey",
+                "original_value": "Ulubey",
+                "Wikidata_ID": "Q410580"
+            },
+            {
+                "originalKey": "Black Sea Region of Turkey",
+                "original_value": "Black Sea Region, Turkey",
+                "Wikidata_ID": "Q155533"
+            },
+            {
+                "originalKey": "Ordu Province",
+                "original_value": "Ordu Province",
+                "Wikidata_ID": "Q483180"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "hazelnuts",
+                "original_value": "Hazelnut",
+                "Wikidata_ID": "Q578307"
+            },
+            {
+                "originalKey": "Black Sea region",
+                "original_value": "Black Sea Region",
+                "Wikidata_ID": "Q155533"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Hazelnuts",
+                "original_value": "Hazelnut",
+                "Wikidata_ID": "Q578307"
+            },
+            {
+                "originalKey": "Black Sea Region",
+                "original_value": "Black Sea region",
+                "Wikidata_ID": "Q155533"
+            },
+            {
+                "originalKey": "soil erosion",
+                "original_value": "Soil erosion",
+                "Wikidata_ID": "Q889503"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "hazelnut",
+                "original_value": "Hazelnut",
+                "Wikidata_ID": "Q578307"
+            },
+            {
+                "originalKey": "frost",
+                "original_value": "Frost",
+                "Wikidata_ID": "Q4590598"
+            },
+            {
+                "originalKey": "drought",
+                "original_value": "Drought",
+                "Wikidata_ID": "Q43059"
+            },
+            {
+                "originalKey": "hazelnut orchards",
+                "original_value": "Hazelnut",
+                "Wikidata_ID": "Q578307"
+            },
+            {
+                "originalKey": "value-added hazelnut production",
+                "original_value": "Value-added product",
+                "Wikidata_ID": "Q1434924"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "VC",
+                "original_value": "Venture_capital",
+                "Wikidata_ID": "Q219409"
+            },
+            {
+                "originalKey": "Cropland",
+                "original_value": "Cropland",
+                "Wikidata_ID": "Q3395383"
+            },
+            {
+                "originalKey": "Natural and cultural",
+                "original_value": "Cultural_heritage",
+                "Wikidata_ID": "Q210272"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Turkey",
+                "original_value": "Turkey",
+                "Wikidata_ID": "Q43"
+            },
+            {
+                "originalKey": "hazelnut",
+                "original_value": "Hazelnut",
+                "Wikidata_ID": "Q578307"
+            },
+            {
+                "originalKey": "Ordu",
+                "original_value": "Ordu Province",
+                "Wikidata_ID": "Q483180"
+            },
+            {
+                "originalKey": "Samsun",
+                "original_value": "Samsun Province",
+                "Wikidata_ID": "Q483040"
+            },
+            {
+                "originalKey": "Sakarya",
+                "original_value": "Sakarya Province",
+                "Wikidata_ID": "Q83069"
+            },
+            {
+                "originalKey": "Giresun",
+                "original_value": "Giresun Province",
+                "Wikidata_ID": "Q482779"
+            },
+            {
+                "originalKey": "Düzce",
+                "original_value": "Düzce Province",
+                "Wikidata_ID": "Q432391"
+            },
+            {
+                "originalKey": "Trabzon",
+                "original_value": "Trabzon Province",
+                "Wikidata_ID": "Q388995"
+            },
+            {
+                "originalKey": "Italy",
+                "original_value": "Italy",
+                "Wikidata_ID": "Q38"
+            },
+            {
+                "originalKey": "France",
+                "original_value": "France",
+                "Wikidata_ID": "Q142"
+            }
+        ]
+    }
+]

@@ -1,0 +1,237 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "SPAIN",
+                "original_value": "Spain",
+                "Wikidata_ID": "Q29"
+            },
+            {
+                "originalKey": "leather tanneries",
+                "original_value": "Tannery",
+                "Wikidata_ID": "Q211578"
+            },
+            {
+                "originalKey": "goat",
+                "original_value": "Goat",
+                "Wikidata_ID": "Q2934"
+            },
+            {
+                "originalKey": "pigs",
+                "original_value": "Pig",
+                "Wikidata_ID": "Q787"
+            },
+            {
+                "originalKey": "cows",
+                "original_value": "Cow",
+                "Wikidata_ID": "Q830"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Sierra Morena",
+                "original_value": "Sierra Morena",
+                "Wikidata_ID": "Q686362"
+            },
+            {
+                "originalKey": "Montoro",
+                "original_value": "Montoro",
+                "Wikidata_ID": "Q1375851"
+            },
+            {
+                "originalKey": "Iberian Lynx",
+                "original_value": "Iberian lynx",
+                "Wikidata_ID": "Q129727"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "leather products",
+                "original_value": "Leather goods",
+                "Wikidata_ID": "Q286"
+            },
+            {
+                "originalKey": "family bussinesses",
+                "original_value": "Family business",
+                "Wikidata_ID": "Q1395324"
+            },
+            {
+                "originalKey": "hunting boots",
+                "original_value": "Hunting boot",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "e-commerce strategies",
+                "original_value": "E-commerce",
+                "Wikidata_ID": "Q484847"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Access to the markets",
+                "original_value": "Market access",
+                "Wikidata_ID": "Q6770787"
+            },
+            {
+                "originalKey": "Compete with industrial products and globalised markets",
+                "original_value": "Globalization",
+                "Wikidata_ID": "Q7181"
+            },
+            {
+                "originalKey": "Loss of traditional knowledge",
+                "original_value": "Loss of biodiversity",
+                "Wikidata_ID": "Q18466271"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "e-commerce platforms",
+                "original_value": "E-commerce",
+                "Wikidata_ID": "Q484847"
+            },
+            {
+                "originalKey": "Animal skin / leather",
+                "original_value": "Leather",
+                "Wikidata_ID": "Q286"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Sierra Morena",
+                "original_value": "Sierra Morena",
+                "Wikidata_ID": "Q686362"
+            },
+            {
+                "originalKey": "Cardeña",
+                "original_value": "Cardeña, Córdoba",
+                "Wikidata_ID": "Q1645727"
+            },
+            {
+                "originalKey": "El Viso",
+                "original_value": "El Viso, Córdoba",
+                "Wikidata_ID": "Q879483"
+            },
+            {
+                "originalKey": "Peñarroya- Pueblonuevo",
+                "original_value": "Peñarroya-Pueblonuevo",
+                "Wikidata_ID": "Q1406749"
+            },
+            {
+                "originalKey": "Cortelazor",
+                "original_value": "Cortelazor, Córdoba",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "La Carolina",
+                "original_value": "La Carolina",
+                "Wikidata_ID": "Q649981"
+            }
+        ]
+    }
+]

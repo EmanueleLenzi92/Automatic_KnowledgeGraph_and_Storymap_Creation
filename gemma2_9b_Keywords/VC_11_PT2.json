@@ -1,0 +1,256 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "PORTUGAL ESTRELA",
+                "original_value": "Serra da Estrela",
+                "Wikidata_ID": "Q738004"
+            },
+            {
+                "originalKey": "Dão Demarcated Region",
+                "original_value": "Douro Wine Region",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Dão Wine PDO of Serra da Estrela Subregion",
+                "original_value": "Vinho Regional Dão",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Cordilheira Central",
+                "original_value": "Cordilheira_Central",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Seia",
+                "original_value": "Seia",
+                "Wikidata_ID": "Q76017"
+            },
+            {
+                "originalKey": "Serra da Estrela",
+                "original_value": "Serra_da_Estrela",
+                "Wikidata_ID": "Q738004"
+            },
+            {
+                "originalKey": "Covilhã",
+                "original_value": "Covilhã",
+                "Wikidata_ID": "Q849026"
+            },
+            {
+                "originalKey": "Manteigas",
+                "original_value": "Manteigas",
+                "Wikidata_ID": "Q986093"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Dão Demarcated Region",
+                "original_value": "Douro_wine_region",
+                "Wikidata_ID": "Q1094448"
+            },
+            {
+                "originalKey": "PDO certification",
+                "original_value": "Protected_designation_of_origin",
+                "Wikidata_ID": "Q13439060"
+            },
+            {
+                "originalKey": "e-commerce",
+                "original_value": "E-commerce",
+                "Wikidata_ID": "Q484847"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Serra da Estrela",
+                "original_value": "Serra_da_Estrela",
+                "Wikidata_ID": "Q738004"
+            },
+            {
+                "originalKey": "Dão",
+                "original_value": "Douro_Wine_Region#Dão",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Touriga Nacional",
+                "original_value": "Touriga_Nacional",
+                "Wikidata_ID": "Q1503069"
+            },
+            {
+                "originalKey": "Encruzado",
+                "original_value": "Encruzado",
+                "Wikidata_ID": "Q1340115"
+            },
+            {
+                "originalKey": "Alfrocheiro Preto",
+                "original_value": "Alfrocheiro_Preto",
+                "Wikidata_ID": "Q588556"
+            },
+            {
+                "originalKey": "Jaen",
+                "original_value": "Jaén_(grape)",
+                "Wikidata_ID": "Q230847"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Land abandonment",
+                "original_value": "Land abandonment",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "vineyards",
+                "original_value": "Vineyard",
+                "Wikidata_ID": "Q22715"
+            },
+            {
+                "originalKey": "climate change",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            },
+            {
+                "originalKey": "wine quality",
+                "original_value": "Wine",
+                "Wikidata_ID": "Q282"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "VC",
+                "original_value": "Venture_capital",
+                "Wikidata_ID": "Q219409"
+            },
+            {
+                "originalKey": "Cropland",
+                "original_value": "Cropland",
+                "Wikidata_ID": "Q3395383"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Dão Wine DOP",
+                "original_value": "Douro DOC",
+                "Wikidata_ID": "Q1094448"
+            },
+            {
+                "originalKey": "Serra da Estrela",
+                "original_value": "Serra da Estrela",
+                "Wikidata_ID": "Q738004"
+            },
+            {
+                "originalKey": "Seia",
+                "original_value": "Seia",
+                "Wikidata_ID": "Q76017"
+            },
+            {
+                "originalKey": "Gouveia",
+                "original_value": "Gouveia",
+                "Wikidata_ID": "Q416250"
+            }
+        ]
+    }
+]

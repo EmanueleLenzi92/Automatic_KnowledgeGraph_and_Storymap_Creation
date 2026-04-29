@@ -1,0 +1,282 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "FRANCE INRAE",
+                "original_value": "INRAE",
+                "Wikidata_ID": "Q1665106"
+            },
+            {
+                "originalKey": "Prunelli region",
+                "original_value": "Prunelli-di-Fiumorbo",
+                "Wikidata_ID": "Q1240707"
+            },
+            {
+                "originalKey": "Todda",
+                "original_value": "Todda",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Bastelica",
+                "original_value": "Bastelica",
+                "Wikidata_ID": "Q782506"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Corsican mountains",
+                "original_value": "Corsican Mountains",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Celavu - Prunelli",
+                "original_value": "Celavu-Prunelli",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Monte Renosu",
+                "original_value": "Monte Renosu",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Aiacciu",
+                "original_value": "Ajaccio",
+                "Wikidata_ID": "Q40104"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "Province",
+                "original_value": "Province",
+                "Wikidata_ID": "Q34876"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            },
+            {
+                "originalKey": "employment",
+                "original_value": "Employment",
+                "Wikidata_ID": "Q656365"
+            },
+            {
+                "originalKey": "Province",
+                "original_value": "Province",
+                "Wikidata_ID": "Q34876"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "apple production",
+                "original_value": "Apple production",
+                "Wikidata_ID": "Q89"
+            },
+            {
+                "originalKey": "Prunelli region",
+                "original_value": "Prunelli-di-Fiumorbo",
+                "Wikidata_ID": "Q1240707"
+            },
+            {
+                "originalKey": "South Corsica",
+                "original_value": "Corsica",
+                "Wikidata_ID": "Q14112"
+            },
+            {
+                "originalKey": "market fairs",
+                "original_value": "Farmers' market",
+                "Wikidata_ID": "Q1522620"
+            },
+            {
+                "originalKey": "local varieties",
+                "original_value": "Apple cultivar",
+                "Wikidata_ID": "Q493703"
+            },
+            {
+                "originalKey": "juices and compotes",
+                "original_value": "Fruit juice",
+                "Wikidata_ID": "Q8492"
+            },
+            {
+                "originalKey": "local markets",
+                "original_value": "Farmers' market",
+                "Wikidata_ID": "Q1522620"
+            },
+            {
+                "originalKey": "social innovation",
+                "original_value": "Social innovation",
+                "Wikidata_ID": "Q1399209"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "VC",
+                "original_value": "Venture capital",
+                "Wikidata_ID": "Q219409"
+            },
+            {
+                "originalKey": "common",
+                "original_value": "Common (property)",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Predicted",
+                "original_value": "Predictive modeling",
+                "Wikidata_ID": "Q7239673"
+            },
+            {
+                "originalKey": "Traditional",
+                "original_value": "Traditional medicine",
+                "Wikidata_ID": "Q771035"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "social innovation",
+                "original_value": "Social innovation",
+                "Wikidata_ID": "Q1399209"
+            },
+            {
+                "originalKey": "apple fair",
+                "original_value": "Apple festival",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "New processes",
+                "original_value": "Process innovation",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "New marketing strategies",
+                "original_value": "Marketing strategy",
+                "Wikidata_ID": "Q1363963"
+            },
+            {
+                "originalKey": "New governance systems",
+                "original_value": "Governance",
+                "Wikidata_ID": "Q1553864"
+            },
+            {
+                "originalKey": "paysage villageois de montagne",
+                "original_value": "Mountain village landscape",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "social innovation",
+                "original_value": "Social innovation",
+                "Wikidata_ID": "Q1399209"
+            },
+            {
+                "originalKey": "public policies",
+                "original_value": "Public policy",
+                "Wikidata_ID": "Q546113"
+            }
+        ]
+    }
+]

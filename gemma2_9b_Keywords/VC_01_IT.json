@@ -1,0 +1,261 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "Parmigiano Reggiano DOP",
+                "original_value": "Parmigiano-Reggiano",
+                "Wikidata_ID": "Q155922"
+            },
+            {
+                "originalKey": "Italy",
+                "original_value": "Italy",
+                "Wikidata_ID": "Q38"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Northern Apennines - Tuscan-Emilian Apennines",
+                "original_value": "Tuscan-Emilian Apennines",
+                "Wikidata_ID": "Q1285"
+            },
+            {
+                "originalKey": "Palanzano",
+                "original_value": "Palanzano",
+                "Wikidata_ID": "Q100858"
+            },
+            {
+                "originalKey": "Parma",
+                "original_value": "Parma",
+                "Wikidata_ID": "Q2683"
+            },
+            {
+                "originalKey": "Emilia-Romagna",
+                "original_value": "Emilia-Romagna",
+                "Wikidata_ID": "Q1263"
+            },
+            {
+                "originalKey": "Parma Apennines",
+                "original_value": "Parma Apennines",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Faggeto Mount",
+                "original_value": "Mount Faggeto",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Cedra valley",
+                "original_value": "Cedra Valley",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agricultural holding",
+                "Wikidata_ID": "Q131596"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Parmigiano Reggiano",
+                "original_value": "Parmigiano-Reggiano",
+                "Wikidata_ID": "Q155922"
+            },
+            {
+                "originalKey": "italian production",
+                "original_value": "Italian cuisine",
+                "Wikidata_ID": "Q192786"
+            },
+            {
+                "originalKey": "Mountain Product",
+                "original_value": "Protected Designation of Origin",
+                "Wikidata_ID": "Q13439060"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Parmigiano Reggiano",
+                "original_value": "Parmigiano-Reggiano",
+                "Wikidata_ID": "Q155922"
+            },
+            {
+                "originalKey": "Apennines mountain range",
+                "original_value": "Apennine Mountains",
+                "Wikidata_ID": "Q1285"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Parmigiano Reggiano",
+                "original_value": "Parmigiano-Reggiano",
+                "Wikidata_ID": "Q155922"
+            },
+            {
+                "originalKey": "PDO",
+                "original_value": "Protected designation of origin",
+                "Wikidata_ID": "Q13439060"
+            },
+            {
+                "originalKey": "VC",
+                "original_value": "Venture capital",
+                "Wikidata_ID": "Q219409"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Parmigiano Reggiano",
+                "original_value": "Parmigiano-Reggiano",
+                "Wikidata_ID": "Q155922"
+            },
+            {
+                "originalKey": "Cropland",
+                "original_value": "Cropland",
+                "Wikidata_ID": "Q3395383"
+            },
+            {
+                "originalKey": "Grassland",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            },
+            {
+                "originalKey": "Natural land",
+                "original_value": "Land cover",
+                "Wikidata_ID": "Q3001793"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Parma",
+                "original_value": "Parma",
+                "Wikidata_ID": "Q2683"
+            },
+            {
+                "originalKey": "Reggio Emilia",
+                "original_value": "Reggio_Emilia",
+                "Wikidata_ID": "Q13360"
+            },
+            {
+                "originalKey": "Modena",
+                "original_value": "Modena",
+                "Wikidata_ID": "Q279"
+            },
+            {
+                "originalKey": "Bologna",
+                "original_value": "Bologna",
+                "Wikidata_ID": "Q1891"
+            },
+            {
+                "originalKey": "Reno river",
+                "original_value": "Reno",
+                "Wikidata_ID": "Q49225"
+            },
+            {
+                "originalKey": "Mantua",
+                "original_value": "Mantua",
+                "Wikidata_ID": "Q6247"
+            },
+            {
+                "originalKey": "Po river",
+                "original_value": "Po_River",
+                "Wikidata_ID": "Q643"
+            },
+            {
+                "originalKey": "Apennine areas",
+                "original_value": "Apennines",
+                "Wikidata_ID": "Q1285"
+            }
+        ]
+    }
+]

@@ -1,0 +1,386 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "SPAIN",
+                "original_value": "Spain",
+                "Wikidata_ID": "Q29"
+            },
+            {
+                "originalKey": "Cantabria",
+                "original_value": "Cantabria",
+                "Wikidata_ID": "Q3946"
+            },
+            {
+                "originalKey": "Charolais",
+                "original_value": "Charolais cattle",
+                "Wikidata_ID": "Q4971219"
+            },
+            {
+                "originalKey": "Limousin",
+                "original_value": "Limousin cattle",
+                "Wikidata_ID": "Q586876"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Cantabrian Mountains",
+                "original_value": "Cantabrian Mountains",
+                "Wikidata_ID": "Q208076"
+            },
+            {
+                "originalKey": "Polaciones",
+                "original_value": "Polaciones",
+                "Wikidata_ID": "Q1649404"
+            },
+            {
+                "originalKey": "oak",
+                "original_value": "Oak",
+                "Wikidata_ID": "Q12004"
+            },
+            {
+                "originalKey": "beech",
+                "original_value": "Beech",
+                "Wikidata_ID": "Q25403"
+            },
+            {
+                "originalKey": "holly",
+                "original_value": "Holly",
+                "Wikidata_ID": "Q117085"
+            },
+            {
+                "originalKey": "birch",
+                "original_value": "Birch",
+                "Wikidata_ID": "Q25243"
+            },
+            {
+                "originalKey": "genista",
+                "original_value": "Genista",
+                "Wikidata_ID": "Q156696"
+            },
+            {
+                "originalKey": "broom",
+                "original_value": "Broom",
+                "Wikidata_ID": "Q172833"
+            },
+            {
+                "originalKey": "blueberry",
+                "original_value": "Blueberry",
+                "Wikidata_ID": "Q13178"
+            },
+            {
+                "originalKey": "junipers",
+                "original_value": "Juniper",
+                "Wikidata_ID": "Q25662"
+            },
+            {
+                "originalKey": "rose hips",
+                "original_value": "Rose hip",
+                "Wikidata_ID": "Q46740"
+            },
+            {
+                "originalKey": "griñoleras",
+                "original_value": "Griñolera",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "wolves",
+                "original_value": "Wolf",
+                "Wikidata_ID": "Q18498"
+            },
+            {
+                "originalKey": "chamois",
+                "original_value": "Chamois",
+                "Wikidata_ID": "Q131340"
+            },
+            {
+                "originalKey": "deer",
+                "original_value": "Deer",
+                "Wikidata_ID": "Q23390"
+            },
+            {
+                "originalKey": "roe deer",
+                "original_value": "Roe deer",
+                "Wikidata_ID": "Q122069"
+            },
+            {
+                "originalKey": "brown bears",
+                "original_value": "Brown bear",
+                "Wikidata_ID": "Q36341"
+            },
+            {
+                "originalKey": "wild boars",
+                "original_value": "Wild boar",
+                "Wikidata_ID": "Q58697"
+            },
+            {
+                "originalKey": "griffon vulture",
+                "original_value": "Griffon vulture",
+                "Wikidata_ID": "Q177856"
+            },
+            {
+                "originalKey": "golden eagle",
+                "original_value": "Golden eagle",
+                "Wikidata_ID": "Q41181"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "LAU",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "Province",
+                "original_value": "Province",
+                "Wikidata_ID": "Q34876"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "cattle breeding",
+                "original_value": "Cattle breeding",
+                "Wikidata_ID": "Q80962"
+            },
+            {
+                "originalKey": "Tudanca breed",
+                "original_value": "Tudanca cattle",
+                "Wikidata_ID": "Q690396"
+            },
+            {
+                "originalKey": "Brown-Alpine breed",
+                "original_value": "Brown Alpine cattle",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "veal",
+                "original_value": "Veal",
+                "Wikidata_ID": "Q957434"
+            },
+            {
+                "originalKey": "proximity trade",
+                "original_value": "Local food movement",
+                "Wikidata_ID": "Q2674120"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "grazing",
+                "original_value": "Grazing",
+                "Wikidata_ID": "Q3239189"
+            },
+            {
+                "originalKey": "organic livestock farming",
+                "original_value": "Organic farming",
+                "Wikidata_ID": "Q165647"
+            },
+            {
+                "originalKey": "calves",
+                "original_value": "Calf",
+                "Wikidata_ID": "Q1026646"
+            },
+            {
+                "originalKey": "pasture",
+                "original_value": "Pasture",
+                "Wikidata_ID": "Q30121"
+            },
+            {
+                "originalKey": "organic cereals fodder",
+                "original_value": "Animal feed",
+                "Wikidata_ID": "Q2836947"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "health crisis",
+                "original_value": "COVID-19 pandemic",
+                "Wikidata_ID": "Q81068910"
+            },
+            {
+                "originalKey": "sustainability",
+                "original_value": "Sustainability",
+                "Wikidata_ID": "Q219416"
+            },
+            {
+                "originalKey": "rural territories",
+                "original_value": "Rural development",
+                "Wikidata_ID": "Q3045473"
+            },
+            {
+                "originalKey": "VC",
+                "original_value": "Venture capital",
+                "Wikidata_ID": "Q219409"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "certified organic production",
+                "original_value": "Organic farming",
+                "Wikidata_ID": "Q165647"
+            },
+            {
+                "originalKey": "cooperative structure",
+                "original_value": "Cooperative",
+                "Wikidata_ID": "Q4539"
+            },
+            {
+                "originalKey": "direct marketing channels",
+                "original_value": "Direct marketing",
+                "Wikidata_ID": "Q677073"
+            },
+            {
+                "originalKey": "New processes",
+                "original_value": "Process innovation",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "New marketing strategies",
+                "original_value": "Marketing strategy",
+                "Wikidata_ID": "Q1363963"
+            },
+            {
+                "originalKey": "New governance systems",
+                "original_value": "Corporate governance",
+                "Wikidata_ID": "Q380767"
+            },
+            {
+                "originalKey": "Grassland",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            },
+            {
+                "originalKey": "Natural",
+                "original_value": "Nature",
+                "Wikidata_ID": "Q7860"
+            },
+            {
+                "originalKey": "social",
+                "original_value": "Society",
+                "Wikidata_ID": "Q8425"
+            },
+            {
+                "originalKey": "cultural",
+                "original_value": "Culture",
+                "Wikidata_ID": "Q11042"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "organic meat",
+                "original_value": "Organic farming",
+                "Wikidata_ID": "Q165647"
+            },
+            {
+                "originalKey": "short channels",
+                "original_value": "Direct marketing",
+                "Wikidata_ID": "Q677073"
+            }
+        ]
+    }
+]

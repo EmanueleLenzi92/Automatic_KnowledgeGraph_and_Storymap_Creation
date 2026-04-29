@@ -1,0 +1,411 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "SERBIA",
+                "original_value": "Serbia",
+                "Wikidata_ID": "Q403"
+            },
+            {
+                "originalKey": "Sokobanja",
+                "original_value": "Sokobanja",
+                "Wikidata_ID": "Q772805"
+            },
+            {
+                "originalKey": "Rtanj",
+                "original_value": "Mount Rtanj",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Ozren",
+                "original_value": "Mount Ozren",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "tisanes",
+                "original_value": "Herbal tea",
+                "Wikidata_ID": "Q379932"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Eastern Serbia",
+                "original_value": "Eastern Serbia",
+                "Wikidata_ID": "Q25469408"
+            },
+            {
+                "originalKey": "Carpathian Mountains",
+                "original_value": "Carpathian Mountains",
+                "Wikidata_ID": "Q1288"
+            },
+            {
+                "originalKey": "Rtanj Mountain",
+                "original_value": "Rtanj Mountain",
+                "Wikidata_ID": "Q46047"
+            },
+            {
+                "originalKey": "Sokobanja",
+                "original_value": "Sokobanja",
+                "Wikidata_ID": "Q772805"
+            },
+            {
+                "originalKey": "Ozren",
+                "original_value": "Ozren Mountain",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Devica",
+                "original_value": "Devića Mountain",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Janior",
+                "original_value": "Janj mountain",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Bukovik",
+                "original_value": "Bukovik Mountain",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Moravica River",
+                "original_value": "Morava River",
+                "Wikidata_ID": "Q228912"
+            },
+            {
+                "originalKey": "Sokograd",
+                "original_value": "Sokograd",
+                "Wikidata_ID": "Q7555129"
+            },
+            {
+                "originalKey": "Lake Bovan",
+                "original_value": "Lake Bovan",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Soko Grad",
+                "original_value": "Sokograd",
+                "Wikidata_ID": "Q7555129"
+            },
+            {
+                "originalKey": "Emperor Justinian I",
+                "original_value": "Justinian I",
+                "Wikidata_ID": "Q41866"
+            },
+            {
+                "originalKey": "Pannonian Avars",
+                "original_value": "Avars",
+                "Wikidata_ID": "Q292014"
+            },
+            {
+                "originalKey": "Stefan Nemanja",
+                "original_value": "Stefan Nemanja",
+                "Wikidata_ID": "Q298612"
+            },
+            {
+                "originalKey": "Vrmdza village",
+                "original_value": "Vrmdza",
+                "Wikidata_ID": "Q1009836"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            },
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Rtanj",
+                "original_value": "Rtanj",
+                "Wikidata_ID": "Q46047"
+            },
+            {
+                "originalKey": "Belgrade",
+                "original_value": "Belgrade",
+                "Wikidata_ID": "Q3711"
+            },
+            {
+                "originalKey": "Serbian Carpathians",
+                "original_value": "Serbian Carpathians",
+                "Wikidata_ID": "Q646665"
+            },
+            {
+                "originalKey": "Staphylococcus aureus",
+                "original_value": "Staphylococcus aureus",
+                "Wikidata_ID": "Q188121"
+            },
+            {
+                "originalKey": "Penicillin",
+                "original_value": "Penicillin",
+                "Wikidata_ID": "Q12190"
+            },
+            {
+                "originalKey": "Tetracycline",
+                "original_value": "Tetracycline",
+                "Wikidata_ID": "Q193045"
+            },
+            {
+                "originalKey": "Sokobanja",
+                "original_value": "Sokobanja",
+                "Wikidata_ID": "Q772805"
+            },
+            {
+                "originalKey": "HACCP",
+                "original_value": "Hazard Analysis and Critical Control Points",
+                "Wikidata_ID": "Q279454"
+            },
+            {
+                "originalKey": "GLK (Gütenachweis für Lebensmittel-Kleinbetriebe)",
+                "original_value": "Güteversprechen für Lebensmittel-Kleinbetriebe",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Sokobanja municipality",
+                "original_value": "Sokobanja",
+                "Wikidata_ID": "Q772805"
+            },
+            {
+                "originalKey": "spa",
+                "original_value": "Spa town",
+                "Wikidata_ID": "Q4946461"
+            },
+            {
+                "originalKey": "respiratory problems",
+                "original_value": "Respiratory system disorders",
+                "Wikidata_ID": "Q7891"
+            },
+            {
+                "originalKey": "asthma",
+                "original_value": "Asthma",
+                "Wikidata_ID": "Q35869"
+            },
+            {
+                "originalKey": "children asthma",
+                "original_value": "Asthma in children",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "eyes",
+                "original_value": "Eye",
+                "Wikidata_ID": "Q7364"
+            },
+            {
+                "originalKey": "Rtanj Mountain",
+                "original_value": "Rtanj",
+                "Wikidata_ID": "Q46047"
+            },
+            {
+                "originalKey": "medical herbs",
+                "original_value": "Herbal medicine",
+                "Wikidata_ID": "Q861699"
+            },
+            {
+                "originalKey": "hiking tours",
+                "original_value": "Hiking",
+                "Wikidata_ID": "Q12014035"
+            },
+            {
+                "originalKey": "festival of medical herbs",
+                "original_value": "Festival",
+                "Wikidata_ID": "Q132241"
+            },
+            {
+                "originalKey": "beekeeping",
+                "original_value": "Beekeeping",
+                "Wikidata_ID": "Q176353"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Medical herbs",
+                "original_value": "Herbal medicine",
+                "Wikidata_ID": "Q861699"
+            },
+            {
+                "originalKey": "Rtanja Mountain",
+                "original_value": "Rtanj",
+                "Wikidata_ID": "Q46047"
+            },
+            {
+                "originalKey": "sustainable herb collection",
+                "original_value": "Sustainable harvesting",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "herb byers",
+                "original_value": "Herbalism",
+                "Wikidata_ID": "Q861699"
+            },
+            {
+                "originalKey": "free range grazing",
+                "original_value": "Pasture-based livestock farming",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "environment pollution",
+                "original_value": "Environmental pollution",
+                "Wikidata_ID": "Q58734"
+            },
+            {
+                "originalKey": "illegal construction",
+                "original_value": "Illegal construction",
+                "Wikidata_ID": "Q3603874"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Medical herbs",
+                "original_value": "Herbal medicine",
+                "Wikidata_ID": "Q861699"
+            },
+            {
+                "originalKey": "etheric oils",
+                "original_value": "Essential oil",
+                "Wikidata_ID": "Q170885"
+            },
+            {
+                "originalKey": "Natural cosmetics",
+                "original_value": "Natural cosmetics",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "tisanes",
+                "original_value": "Herbal tea",
+                "Wikidata_ID": "Q379932"
+            },
+            {
+                "originalKey": "Cropland",
+                "original_value": "Cropland",
+                "Wikidata_ID": "Q3395383"
+            },
+            {
+                "originalKey": "Grassland",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            },
+            {
+                "originalKey": "Forestry",
+                "original_value": "Forestry",
+                "Wikidata_ID": "Q38112"
+            },
+            {
+                "originalKey": "Natural land",
+                "original_value": "Land use",
+                "Wikidata_ID": "Q1165944"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "mountain regions",
+                "original_value": "Mountain range",
+                "Wikidata_ID": "Q46831"
+            },
+            {
+                "originalKey": "herbs",
+                "original_value": "Herb",
+                "Wikidata_ID": "Q207123"
+            }
+        ]
+    }
+]

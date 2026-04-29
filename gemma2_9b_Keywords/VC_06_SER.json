@@ -1,0 +1,237 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "SERBIA",
+                "original_value": "Serbia",
+                "Wikidata_ID": "Q403"
+            },
+            {
+                "originalKey": "HACCP standard",
+                "original_value": "Hazard Analysis and Critical Control Points",
+                "Wikidata_ID": "Q279454"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Kopaonik Mountain",
+                "original_value": "Kopaonik",
+                "Wikidata_ID": "Q1266471"
+            },
+            {
+                "originalKey": "National park, Dinaric Alps region",
+                "original_value": "Dinaric Alps",
+                "Wikidata_ID": "Q189915"
+            },
+            {
+                "originalKey": "Dinaric Mountains",
+                "original_value": "Dinaric Alps",
+                "Wikidata_ID": "Q189915"
+            },
+            {
+                "originalKey": "Kopaonik National park",
+                "original_value": "Kopaonik National Park",
+                "Wikidata_ID": "Q1266471"
+            },
+            {
+                "originalKey": "Serbia",
+                "original_value": "Serbia",
+                "Wikidata_ID": "Q403"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            },
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Wild blueberry",
+                "original_value": "Wild blueberry",
+                "Wikidata_ID": "Q885959"
+            },
+            {
+                "originalKey": "Kopaonik mountain",
+                "original_value": "Kopaonik",
+                "Wikidata_ID": "Q1266471"
+            },
+            {
+                "originalKey": "blueberry",
+                "original_value": "Blueberry",
+                "Wikidata_ID": "Q13178"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "wild berries",
+                "original_value": "Wild berry",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "local purchasing stations",
+                "original_value": "Farmers' market",
+                "Wikidata_ID": "Q1522620"
+            },
+            {
+                "originalKey": "processing facilities",
+                "original_value": "Food processing",
+                "Wikidata_ID": "Q627371"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "wild berries",
+                "original_value": "Wild berry",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "blueberries",
+                "original_value": "Blueberry",
+                "Wikidata_ID": "Q13178"
+            },
+            {
+                "originalKey": "climate change",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            },
+            {
+                "originalKey": "drought",
+                "original_value": "Drought",
+                "Wikidata_ID": "Q43059"
+            },
+            {
+                "originalKey": "frost",
+                "original_value": "Frost",
+                "Wikidata_ID": "Q4590598"
+            },
+            {
+                "originalKey": "VC",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Endogenous",
+                "original_value": "Endogenous growth theory",
+                "Wikidata_ID": "Q576355"
+            },
+            {
+                "originalKey": "Exogenous",
+                "original_value": "Exogenous shock",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Grassland",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            },
+            {
+                "originalKey": "Forestry",
+                "original_value": "Forestry",
+                "Wikidata_ID": "Q38112"
+            },
+            {
+                "originalKey": "Natural land",
+                "original_value": "Land use",
+                "Wikidata_ID": "Q1165944"
+            }
+        ]
+    }
+]

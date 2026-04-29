@@ -1,0 +1,376 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "SCOTLAND HUTTON",
+                "original_value": "Scotland",
+                "Wikidata_ID": "Q22"
+            },
+            {
+                "originalKey": "Angus Davidson Ltd",
+                "original_value": "Angus Davidson Ltd",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Organic Farmers and Growers C.I.C.",
+                "original_value": "Organic Farmers and Growers",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Scottish Organic Producers Association",
+                "original_value": "Scottish Organic Producers Association",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "NatureScot",
+                "original_value": "NatureScot",
+                "Wikidata_ID": "Q1537425"
+            },
+            {
+                "originalKey": "Peatland Action Programme",
+                "original_value": "Peatland ACTION",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "UK Peatland Code",
+                "original_value": "UK Peatland Code",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Highlands and Islands",
+                "original_value": "Highlands and Islands (region)",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Ross and Cromarty",
+                "original_value": "Ross and Cromarty",
+                "Wikidata_ID": "Q1586842"
+            },
+            {
+                "originalKey": "Scotland",
+                "original_value": "Scotland",
+                "Wikidata_ID": "Q22"
+            },
+            {
+                "originalKey": "Inverness",
+                "original_value": "Inverness",
+                "Wikidata_ID": "Q160493"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "peatland",
+                "original_value": "Peatland",
+                "Wikidata_ID": "Q36449705"
+            },
+            {
+                "originalKey": "net-zero",
+                "original_value": "Net zero",
+                "Wikidata_ID": "Q121734997"
+            },
+            {
+                "originalKey": "IUCN",
+                "original_value": "International Union for Conservation of Nature",
+                "Wikidata_ID": "Q48268"
+            },
+            {
+                "originalKey": "EU ETS",
+                "original_value": "European Union Emissions Trading System",
+                "Wikidata_ID": "Q1276180"
+            },
+            {
+                "originalKey": "blanket bog",
+                "original_value": "Blanket bog",
+                "Wikidata_ID": "Q4925171"
+            },
+            {
+                "originalKey": "raised bog",
+                "original_value": "Raised bog",
+                "Wikidata_ID": "Q3240227"
+            },
+            {
+                "originalKey": "NatureScot",
+                "original_value": "NatureScot",
+                "Wikidata_ID": "Q1537425"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "natural asset",
+                "original_value": "Natural capital",
+                "Wikidata_ID": "Q1540268"
+            },
+            {
+                "originalKey": "peat bogs",
+                "original_value": "Peat bog",
+                "Wikidata_ID": "Q1681353"
+            },
+            {
+                "originalKey": "hydro-ecology",
+                "original_value": "Hydrology",
+                "Wikidata_ID": "Q42250"
+            },
+            {
+                "originalKey": "land tenure",
+                "original_value": "Land tenure",
+                "Wikidata_ID": "Q66493932"
+            },
+            {
+                "originalKey": "natural capital investment",
+                "original_value": "Natural capital",
+                "Wikidata_ID": "Q1540268"
+            },
+            {
+                "originalKey": "tax havens",
+                "original_value": "Tax haven",
+                "Wikidata_ID": "Q272051"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Peatland ACTION programme",
+                "original_value": "Peatland Action Programme",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "UK Land Carbon Registry",
+                "original_value": "United Kingdom Emissions Trading Scheme",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "GHGs",
+                "original_value": "Greenhouse gas",
+                "Wikidata_ID": "Q167336"
+            },
+            {
+                "originalKey": "VC",
+                "original_value": "Venture capital",
+                "Wikidata_ID": "Q219409"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "peatlands",
+                "original_value": "Peatland",
+                "Wikidata_ID": "Q36449705"
+            },
+            {
+                "originalKey": "UK peatland code",
+                "original_value": "United Kingdom",
+                "Wikidata_ID": "Q145"
+            },
+            {
+                "originalKey": "New processes",
+                "original_value": "Process innovation",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "New governance systems",
+                "original_value": "Governance",
+                "Wikidata_ID": "Q1553864"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Scotland",
+                "original_value": "Scotland",
+                "Wikidata_ID": "Q22"
+            },
+            {
+                "originalKey": "Achnacarry Lochaber LAU1",
+                "original_value": "Lochaber",
+                "Wikidata_ID": "Q3181006"
+            },
+            {
+                "originalKey": "Carrick in Arygyll and bute",
+                "original_value": "Argyll and Bute",
+                "Wikidata_ID": "Q202174"
+            },
+            {
+                "originalKey": "Ceannacroc, Skye and Lochalsh",
+                "original_value": "Skye and Lochalsh",
+                "Wikidata_ID": "Q3486447"
+            },
+            {
+                "originalKey": "Dryhope, Scottish Borders",
+                "original_value": "Scottish Borders",
+                "Wikidata_ID": "Q211113"
+            },
+            {
+                "originalKey": "Glutt, Caithness",
+                "original_value": "Caithness",
+                "Wikidata_ID": "Q864668"
+            },
+            {
+                "originalKey": "Invermark, Angus Glens",
+                "original_value": "Angus",
+                "Wikidata_ID": "Q234103"
+            },
+            {
+                "originalKey": "Rottal Estate, Angus",
+                "original_value": "Angus",
+                "Wikidata_ID": "Q234103"
+            },
+            {
+                "originalKey": "Talla, Gameshope and Carrifran, Scottish Borders",
+                "original_value": "Scottish Borders",
+                "Wikidata_ID": "Q211113"
+            },
+            {
+                "originalKey": "Wales",
+                "original_value": "Wales",
+                "Wikidata_ID": "Q25"
+            },
+            {
+                "originalKey": "Aberdwesyn Hill, Powys",
+                "original_value": "Powys",
+                "Wikidata_ID": "Q156150"
+            },
+            {
+                "originalKey": "Blaen y Coed, Conwy",
+                "original_value": "Conwy",
+                "Wikidata_ID": "Q634054"
+            },
+            {
+                "originalKey": "Bwlech y Groes, Gwynedd",
+                "original_value": "Gwynedd",
+                "Wikidata_ID": "Q109128"
+            },
+            {
+                "originalKey": "Glaslyn, Powys",
+                "original_value": "Powys",
+                "Wikidata_ID": "Q156150"
+            },
+            {
+                "originalKey": "Rhiwargor, Gwynedd",
+                "original_value": "Gwynedd",
+                "Wikidata_ID": "Q109128"
+            },
+            {
+                "originalKey": "England",
+                "original_value": "England",
+                "Wikidata_ID": "Q21"
+            },
+            {
+                "originalKey": "New House, Oughtershaw and Stake Moss in N Yorkshire",
+                "original_value": "Yorkshire",
+                "Wikidata_ID": "Q163"
+            },
+            {
+                "originalKey": "Webster Meadown in Lancashire",
+                "original_value": "Lancashire",
+                "Wikidata_ID": "Q23077"
+            }
+        ]
+    }
+]

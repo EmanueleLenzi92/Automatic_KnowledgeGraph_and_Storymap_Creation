@@ -1,0 +1,237 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "ITALY UNIMOL",
+                "original_value": "University of Molise",
+                "Wikidata_ID": "Q1093340"
+            },
+            {
+                "originalKey": "UNIPI",
+                "original_value": "University of Pisa",
+                "Wikidata_ID": "Q645663"
+            },
+            {
+                "originalKey": "Zappalà",
+                "original_value": "Zappalà (company)",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "SES",
+                "original_value": "Short-chain supply chain",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Ho.re.ca.",
+                "original_value": "Hotel, Restaurant and Catering",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Sicilia mountains",
+                "original_value": "Sicilian Mountains",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Zafferana Etnea",
+                "original_value": "Zafferana Etnea",
+                "Wikidata_ID": "Q140202"
+            },
+            {
+                "originalKey": "Metropolitan City of Catania",
+                "original_value": "Metropolitan City of Catania",
+                "Wikidata_ID": "Q20991246"
+            },
+            {
+                "originalKey": "Sicily",
+                "original_value": "Sicily",
+                "Wikidata_ID": "Q1460"
+            },
+            {
+                "originalKey": "Etna national park",
+                "original_value": "Mount Etna National Park",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Catania",
+                "original_value": "Catania",
+                "Wikidata_ID": "Q1903"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "PDO-certified cheeses",
+                "original_value": "Protected designation of origin",
+                "Wikidata_ID": "Q13439060"
+            },
+            {
+                "originalKey": "mozzarella cheese",
+                "original_value": "Mozzarella",
+                "Wikidata_ID": "Q14088"
+            },
+            {
+                "originalKey": "BRC certificates",
+                "original_value": "British Retail Consortium Global Standards",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "IFS certificates",
+                "original_value": "International Featured Standard",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Provola cheese of Nebrodi",
+                "original_value": "Provola",
+                "Wikidata_ID": "Q86659665"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Sicilian dairy sector",
+                "original_value": "Dairy farming in Sicily",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "PDO cheeses",
+                "original_value": "Protected Designation of Origin",
+                "Wikidata_ID": "Q13439060"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "cheese",
+                "original_value": "Cheese",
+                "Wikidata_ID": "Q10943"
+            },
+            {
+                "originalKey": "Provola cheese",
+                "original_value": "Provola",
+                "Wikidata_ID": "Q86659665"
+            },
+            {
+                "originalKey": "Nabrodi",
+                "original_value": "Nabrodi",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "PDO products",
+                "original_value": "Protected designation of origin",
+                "Wikidata_ID": "Q13439060"
+            },
+            {
+                "originalKey": "Cropland",
+                "original_value": "Cropland",
+                "Wikidata_ID": "Q3395383"
+            }
+        ]
+    }
+]

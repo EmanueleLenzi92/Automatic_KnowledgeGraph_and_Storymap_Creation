@@ -1,0 +1,208 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "SPAIN",
+                "original_value": "Spain",
+                "Wikidata_ID": "Q29"
+            },
+            {
+                "originalKey": "La Troje",
+                "original_value": "La Troje",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Sierra del Guadarrama",
+                "original_value": "Sierra_del_Guadarrama",
+                "Wikidata_ID": "Q53711"
+            },
+            {
+                "originalKey": "El Berrueco",
+                "original_value": "El_Berrueco",
+                "Wikidata_ID": "Q645201"
+            },
+            {
+                "originalKey": "el Atazar",
+                "original_value": "Embalse_de_Atazar",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "seeds",
+                "original_value": "Seed",
+                "Wikidata_ID": "Q40763"
+            },
+            {
+                "originalKey": "vegetables",
+                "original_value": "Vegetable",
+                "Wikidata_ID": "Q11004"
+            },
+            {
+                "originalKey": "fruit trees",
+                "original_value": "Fruit tree",
+                "Wikidata_ID": "Q904653"
+            },
+            {
+                "originalKey": "agroecology",
+                "original_value": "Agroecology",
+                "Wikidata_ID": "Q396338"
+            },
+            {
+                "originalKey": "compost",
+                "original_value": "Compost",
+                "Wikidata_ID": "Q212254"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "endemic varieties",
+                "original_value": "Endemism",
+                "Wikidata_ID": "Q123452"
+            },
+            {
+                "originalKey": "climate change",
+                "original_value": "Climate_change",
+                "Wikidata_ID": "Q125928"
+            },
+            {
+                "originalKey": "seed trade",
+                "original_value": "Seed_trade",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "commercial varieties of seeds",
+                "original_value": "Hybrid_plant",
+                "Wikidata_ID": "Q42621"
+            },
+            {
+                "originalKey": "traditional vegetables",
+                "original_value": "Traditional_food",
+                "Wikidata_ID": "Q19708506"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Plant breeding",
+                "original_value": "Plant breeding",
+                "Wikidata_ID": "Q788558"
+            },
+            {
+                "originalKey": "agroecology",
+                "original_value": "Agroecology",
+                "Wikidata_ID": "Q396338"
+            },
+            {
+                "originalKey": "Cropland",
+                "original_value": "Cropland",
+                "Wikidata_ID": "Q3395383"
+            }
+        ]
+    }
+]

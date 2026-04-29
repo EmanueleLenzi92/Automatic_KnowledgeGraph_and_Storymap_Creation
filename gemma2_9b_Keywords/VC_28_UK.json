@@ -1,0 +1,311 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "SCOTLAND HUTTON",
+                "original_value": "Scotland",
+                "Wikidata_ID": "Q22"
+            },
+            {
+                "originalKey": "VC 28 UK",
+                "original_value": "United Kingdom",
+                "Wikidata_ID": "Q145"
+            },
+            {
+                "originalKey": "haggis",
+                "original_value": "Haggis",
+                "Wikidata_ID": "Q209500"
+            },
+            {
+                "originalKey": "Stornoway black pudding",
+                "original_value": "Black pudding",
+                "Wikidata_ID": "Q15462145"
+            },
+            {
+                "originalKey": "PGI status",
+                "original_value": "Protected geographical indication",
+                "Wikidata_ID": "Q363268"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Highlands and Islands",
+                "original_value": "Highlands and Islands",
+                "Wikidata_ID": "Q729025"
+            },
+            {
+                "originalKey": "Na h-Eileanan Siar",
+                "original_value": "Na h-Eileanan Siar",
+                "Wikidata_ID": "Q80967"
+            },
+            {
+                "originalKey": "Western Isles",
+                "original_value": "Outer Hebrides",
+                "Wikidata_ID": "Q80967"
+            },
+            {
+                "originalKey": "Stornoway",
+                "original_value": "Stornoway",
+                "Wikidata_ID": "Q165845"
+            },
+            {
+                "originalKey": "Gaelic language",
+                "original_value": "Scottish Gaelic",
+                "Wikidata_ID": "Q9314"
+            },
+            {
+                "originalKey": "crofting",
+                "original_value": "Crofting",
+                "Wikidata_ID": "Q15094780"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Scottish breakfasts",
+                "original_value": "Scottish breakfast",
+                "Wikidata_ID": "Q40853306"
+            },
+            {
+                "originalKey": "pudding",
+                "original_value": "Black pudding",
+                "Wikidata_ID": "Q15462145"
+            },
+            {
+                "originalKey": "haggis",
+                "original_value": "Haggis",
+                "Wikidata_ID": "Q209500"
+            },
+            {
+                "originalKey": "Robbie Burns",
+                "original_value": "Robert Burns",
+                "Wikidata_ID": "Q81960"
+            },
+            {
+                "originalKey": "Stornoway Black pudding",
+                "original_value": "Stornoway black pudding",
+                "Wikidata_ID": "Q7620316"
+            },
+            {
+                "originalKey": "Isle of Lewis",
+                "original_value": "Lewis",
+                "Wikidata_ID": "Q1775176"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "livestock farming",
+                "original_value": "Livestock farming",
+                "Wikidata_ID": "Q103459"
+            },
+            {
+                "originalKey": "tourism ventures",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Scottish breakfast puddings",
+                "original_value": "Full Scottish breakfast",
+                "Wikidata_ID": "Q40853306"
+            },
+            {
+                "originalKey": "tourist accomodation",
+                "original_value": "Tourism accommodation",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "crofting",
+                "original_value": "Crofting",
+                "Wikidata_ID": "Q15094780"
+            },
+            {
+                "originalKey": "Haggis",
+                "original_value": "Haggis",
+                "Wikidata_ID": "Q209500"
+            },
+            {
+                "originalKey": "black pudding",
+                "original_value": "Black pudding",
+                "Wikidata_ID": "Q15462145"
+            },
+            {
+                "originalKey": "Scottish food industry",
+                "original_value": "Scottish cuisine",
+                "Wikidata_ID": "Q1897293"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "BREXIT",
+                "original_value": "Brexit",
+                "Wikidata_ID": "Q7888194"
+            },
+            {
+                "originalKey": "COVID",
+                "original_value": "COVID-19 pandemic",
+                "Wikidata_ID": "Q81068910"
+            },
+            {
+                "originalKey": "PGI status",
+                "original_value": "Protected Geographical Indication",
+                "Wikidata_ID": "Q363268"
+            },
+            {
+                "originalKey": "climate change",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "VC (Value Chain)",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Grassland",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            },
+            {
+                "originalKey": "Natural land",
+                "original_value": "Land cover",
+                "Wikidata_ID": "Q3001793"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Haggis",
+                "original_value": "Haggis",
+                "Wikidata_ID": "Q209500"
+            },
+            {
+                "originalKey": "Stornoway Black pudding",
+                "original_value": "Stornoway black pudding",
+                "Wikidata_ID": "Q7620316"
+            },
+            {
+                "originalKey": "Speyside",
+                "original_value": "Speyside",
+                "Wikidata_ID": "Q7576457"
+            },
+            {
+                "originalKey": "Edinburgh",
+                "original_value": "Edinburgh",
+                "Wikidata_ID": "Q23436"
+            },
+            {
+                "originalKey": "England",
+                "original_value": "England",
+                "Wikidata_ID": "Q21"
+            },
+            {
+                "originalKey": "Aldi",
+                "original_value": "Aldi",
+                "Wikidata_ID": "Q125054"
+            }
+        ]
+    }
+]

@@ -1,0 +1,316 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "AUSTRIA",
+                "original_value": "Austria",
+                "Wikidata_ID": "Q40"
+            },
+            {
+                "originalKey": "Agrarmarkt Austria (AMA)",
+                "original_value": "Agrarmarkt Austria",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Murbodner cattle",
+                "original_value": "Murbodner",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Landbeef Österreichisches Rindfleisch für Genießer",
+                "original_value": "Landbeef",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Styria",
+                "original_value": "Styria",
+                "Wikidata_ID": "Q41358"
+            },
+            {
+                "originalKey": "Burgenland",
+                "original_value": "Burgenland",
+                "Wikidata_ID": "Q43210"
+            },
+            {
+                "originalKey": "ALMO",
+                "original_value": "ALMO (meat)",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "RR 11",
+                "original_value": "Rila Mountains",
+                "Wikidata_ID": "Q191795"
+            },
+            {
+                "originalKey": "Austrian Alps",
+                "original_value": "Austrian Alps",
+                "Wikidata_ID": "Q190348"
+            },
+            {
+                "originalKey": "Murtal",
+                "original_value": "Murtal",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Niedere Tauern",
+                "original_value": "Niedere Tauern",
+                "Wikidata_ID": "Q679343"
+            },
+            {
+                "originalKey": "Gurktaler Alps",
+                "original_value": "Gurktal Alps",
+                "Wikidata_ID": "Q701681"
+            },
+            {
+                "originalKey": "Styrian Randgebirge",
+                "original_value": "Styrian Randgebirge",
+                "Wikidata_ID": "Q681161"
+            },
+            {
+                "originalKey": "Seetlaler Alpe",
+                "original_value": "Seetlaler Alpe",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Stubalpe",
+                "original_value": "Stubalpe",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Gleinalpe",
+                "original_value": "Gleinalpe",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Upper Styria",
+                "original_value": "Styria",
+                "Wikidata_ID": "Q41358"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Murbodner",
+                "original_value": "Murbodner",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Austrian Animal Identification and Registration Ordinance 2007",
+                "original_value": "Animal identification",
+                "Wikidata_ID": "Q4764945"
+            },
+            {
+                "originalKey": "Austria",
+                "original_value": "Austria",
+                "Wikidata_ID": "Q40"
+            },
+            {
+                "originalKey": "beef",
+                "original_value": "Beef",
+                "Wikidata_ID": "Q192628"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Murbodener",
+                "original_value": "Murböderer",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "pasture farming",
+                "original_value": "Pasture-based livestock production",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "autochtone cattle breed",
+                "original_value": "Indigenous cattle breeds",
+                "Wikidata_ID": "Q28457197"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "climate",
+                "original_value": "Climate",
+                "Wikidata_ID": "Q7937"
+            },
+            {
+                "originalKey": "extrem weather conditions",
+                "original_value": "Extreme weather",
+                "Wikidata_ID": "Q1277161"
+            },
+            {
+                "originalKey": "drough",
+                "original_value": "Drought",
+                "Wikidata_ID": "Q43059"
+            },
+            {
+                "originalKey": "heavy rain",
+                "original_value": "Heavy rainfall",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "alpine pasture",
+                "original_value": "Alpine meadow",
+                "Wikidata_ID": "Q2149452"
+            },
+            {
+                "originalKey": "forage plant growth",
+                "original_value": "Forage",
+                "Wikidata_ID": "Q13377214"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Murbodner",
+                "original_value": "Murbodner",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Fleckvieh",
+                "original_value": "Fleckvieh",
+                "Wikidata_ID": "Q689155"
+            },
+            {
+                "originalKey": "Eastern Alps",
+                "original_value": "Eastern Alps",
+                "Wikidata_ID": "Q63817"
+            },
+            {
+                "originalKey": "Alpine foothills",
+                "original_value": "Alpine foothills",
+                "Wikidata_ID": "Q64848883"
+            },
+            {
+                "originalKey": "Styria",
+                "original_value": "Styria",
+                "Wikidata_ID": "Q41358"
+            },
+            {
+                "originalKey": "WW2",
+                "original_value": "World War II",
+                "Wikidata_ID": "Q362"
+            },
+            {
+                "originalKey": "pasture farming",
+                "original_value": "Pasture-based livestock farming",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Carinthia",
+                "original_value": "Carinthia",
+                "Wikidata_ID": "Q37985"
+            },
+            {
+                "originalKey": "Lower Austria",
+                "original_value": "Lower Austria",
+                "Wikidata_ID": "Q42497"
+            }
+        ]
+    }
+]

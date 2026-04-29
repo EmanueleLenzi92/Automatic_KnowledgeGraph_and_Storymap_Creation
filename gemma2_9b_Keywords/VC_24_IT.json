@@ -1,0 +1,287 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "ITALY UNIMOL",
+                "original_value": "Università Politecnica delle Marche",
+                "Wikidata_ID": "Q1084409"
+            },
+            {
+                "originalKey": "UNIPI",
+                "original_value": "University of Pisa",
+                "Wikidata_ID": "Q645663"
+            },
+            {
+                "originalKey": "Colli Piacentini PDO",
+                "original_value": "Colli Piacentini",
+                "Wikidata_ID": "Q2983286"
+            },
+            {
+                "originalKey": "Val Nure",
+                "original_value": "Val Nure",
+                "Wikidata_ID": "Q3553441"
+            },
+            {
+                "originalKey": "Val Trebbia",
+                "original_value": "Val Trebbia",
+                "Wikidata_ID": "Q732587"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Appenninian mountain chain",
+                "original_value": "Apennine Mountains",
+                "Wikidata_ID": "Q1285"
+            },
+            {
+                "originalKey": "Emilia-Romagna",
+                "original_value": "Emilia-Romagna",
+                "Wikidata_ID": "Q1263"
+            },
+            {
+                "originalKey": "Denominazione di origine controllata (DOC)",
+                "original_value": "Denominazione di Origine Controllata",
+                "Wikidata_ID": "Q654824"
+            },
+            {
+                "originalKey": "Colli Piacentini Gutturnio",
+                "original_value": "Gutturnio",
+                "Wikidata_ID": "Q2983286"
+            },
+            {
+                "originalKey": "Monterosso Val D'Arda DOC",
+                "original_value": "Monterosso Val d'Arda",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Trebbianino Val Trebbia DOC",
+                "original_value": "Trebbiano di Romagna",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Val Nure del Colli Piacentini DOC",
+                "original_value": "Val Nure",
+                "Wikidata_ID": "Q3553441"
+            },
+            {
+                "originalKey": "Piedmont wine region",
+                "original_value": "Piedmont (wine)",
+                "Wikidata_ID": "Q16590178"
+            },
+            {
+                "originalKey": "Oltrepò Pavese",
+                "original_value": "Oltrepò Pavese",
+                "Wikidata_ID": "Q1248675"
+            },
+            {
+                "originalKey": "Milan",
+                "original_value": "Milan",
+                "Wikidata_ID": "Q490"
+            },
+            {
+                "originalKey": "Vin Santo",
+                "original_value": "Vin Santo",
+                "Wikidata_ID": "Q1547114"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Appenninian chain",
+                "original_value": "Apennine Mountains",
+                "Wikidata_ID": "Q1285"
+            },
+            {
+                "originalKey": "Italian peninsula",
+                "original_value": "Italian Peninsula",
+                "Wikidata_ID": "Q145694"
+            },
+            {
+                "originalKey": "Colli piacentini",
+                "original_value": "Colli Piacentini",
+                "Wikidata_ID": "Q2983286"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Milan",
+                "original_value": "Milan",
+                "Wikidata_ID": "Q490"
+            },
+            {
+                "originalKey": "Europe",
+                "original_value": "Europe",
+                "Wikidata_ID": "Q46"
+            },
+            {
+                "originalKey": "cured meat",
+                "original_value": "Cured meat",
+                "Wikidata_ID": "Q1503716"
+            },
+            {
+                "originalKey": "pasta",
+                "original_value": "Pasta",
+                "Wikidata_ID": "Q178"
+            },
+            {
+                "originalKey": "Wine producers",
+                "original_value": "Winemaking",
+                "Wikidata_ID": "Q213376"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Depopulation",
+                "original_value": "Depopulation",
+                "Wikidata_ID": "Q284137"
+            },
+            {
+                "originalKey": "climate change",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            },
+            {
+                "originalKey": "wine production",
+                "original_value": "Winemaking",
+                "Wikidata_ID": "Q213376"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Malvasia",
+                "original_value": "Malvasia",
+                "Wikidata_ID": "Q1165349"
+            },
+            {
+                "originalKey": "Ortrugo",
+                "original_value": "Ortrugo",
+                "Wikidata_ID": "Q2032093"
+            },
+            {
+                "originalKey": "climate change resilience",
+                "original_value": "Climate change adaptation",
+                "Wikidata_ID": "Q260607"
+            },
+            {
+                "originalKey": "organic standard of production",
+                "original_value": "Organic farming",
+                "Wikidata_ID": "Q165647"
+            },
+            {
+                "originalKey": "Cropland",
+                "original_value": "Cropland",
+                "Wikidata_ID": "Q3395383"
+            },
+            {
+                "originalKey": "Forestry",
+                "original_value": "Forestry",
+                "Wikidata_ID": "Q38112"
+            }
+        ]
+    }
+]

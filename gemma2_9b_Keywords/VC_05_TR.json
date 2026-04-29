@@ -1,0 +1,301 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "TURKEY",
+                "original_value": "Turkey",
+                "Wikidata_ID": "Q43"
+            },
+            {
+                "originalKey": "Elmalı",
+                "original_value": "Elmalı, Antalya",
+                "Wikidata_ID": "Q1013462"
+            },
+            {
+                "originalKey": "wine grape",
+                "original_value": "Wine grape",
+                "Wikidata_ID": "Q10978"
+            },
+            {
+                "originalKey": "dried grape",
+                "original_value": "Raisin",
+                "Wikidata_ID": "Q13186"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Bey mountains",
+                "original_value": "Bey Mountains",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Elmalı",
+                "original_value": "Elmalı",
+                "Wikidata_ID": "Q1013462"
+            },
+            {
+                "originalKey": "Antalya Province",
+                "original_value": "Antalya Province",
+                "Wikidata_ID": "Q40249"
+            },
+            {
+                "originalKey": "Mediterranean region of Turkey",
+                "original_value": "Mediterranean Region, Turkey",
+                "Wikidata_ID": "Q155552"
+            },
+            {
+                "originalKey": "Korkuteli",
+                "original_value": "Korkuteli",
+                "Wikidata_ID": "Q1004462"
+            },
+            {
+                "originalKey": "Antalya",
+                "original_value": "Antalya",
+                "Wikidata_ID": "Q6487"
+            },
+            {
+                "originalKey": "Beydağları range",
+                "original_value": "Bey Mountains",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "western Taurus Mountains",
+                "original_value": "Taurus Mountains",
+                "Wikidata_ID": "Q172556"
+            },
+            {
+                "originalKey": "Lake Avlan",
+                "original_value": "Lake Avlan",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "cedar forest",
+                "original_value": "Cedar forest",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Turkey",
+                "original_value": "Turkey",
+                "Wikidata_ID": "Q43"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Elmalı",
+                "original_value": "Elmalı, Antalya",
+                "Wikidata_ID": "Q1013462"
+            },
+            {
+                "originalKey": "Tilki Kuyruğu grape variety",
+                "original_value": "Tilki Kuyruğu",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Lycian civilization",
+                "original_value": "Lycians",
+                "Wikidata_ID": "Q2334107"
+            },
+            {
+                "originalKey": "wine",
+                "original_value": "Wine",
+                "Wikidata_ID": "Q282"
+            },
+            {
+                "originalKey": "vinegar",
+                "original_value": "Vinegar",
+                "Wikidata_ID": "Q41354"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "grape cultivation",
+                "original_value": "Viticulture",
+                "Wikidata_ID": "Q253140"
+            },
+            {
+                "originalKey": "smallholder farms",
+                "original_value": "Small farm",
+                "Wikidata_ID": "Q2827199"
+            },
+            {
+                "originalKey": "cultural heritage",
+                "original_value": "Cultural heritage",
+                "Wikidata_ID": "Q210272"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "grape growers",
+                "original_value": "Grape growing",
+                "Wikidata_ID": "Q253140"
+            },
+            {
+                "originalKey": "fresh table grapes",
+                "original_value": "Table grape",
+                "Wikidata_ID": "Q361073"
+            },
+            {
+                "originalKey": "climate change",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            },
+            {
+                "originalKey": "diseases",
+                "original_value": "Plant disease",
+                "Wikidata_ID": "Q2662845"
+            },
+            {
+                "originalKey": "government support",
+                "original_value": "Agricultural subsidies",
+                "Wikidata_ID": "Q396268"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "VC (Value Chain)",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Cropland",
+                "original_value": "Cropland",
+                "Wikidata_ID": "Q3395383"
+            },
+            {
+                "originalKey": "Natural",
+                "original_value": "Natural capital",
+                "Wikidata_ID": "Q1540268"
+            },
+            {
+                "originalKey": "social and cultural",
+                "original_value": "Social capital",
+                "Wikidata_ID": "Q214693"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "grapes",
+                "original_value": "Grape",
+                "Wikidata_ID": "Q10978"
+            },
+            {
+                "originalKey": "Switzerland",
+                "original_value": "Switzerland",
+                "Wikidata_ID": "Q39"
+            },
+            {
+                "originalKey": "wine makers",
+                "original_value": "Winemaker",
+                "Wikidata_ID": "Q897317"
+            },
+            {
+                "originalKey": "wine companies",
+                "original_value": "Wine industry",
+                "Wikidata_ID": null
+            }
+        ]
+    }
+]

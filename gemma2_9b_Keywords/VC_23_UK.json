@@ -1,0 +1,341 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "SCOTLAND HUTTON",
+                "original_value": "Scotland",
+                "Wikidata_ID": "Q22"
+            },
+            {
+                "originalKey": "Lecht ski resort",
+                "original_value": "Lecht Ski Centre",
+                "Wikidata_ID": "Q6511661"
+            },
+            {
+                "originalKey": "Tomintoul",
+                "original_value": "Tomintoul",
+                "Wikidata_ID": "Q1236329"
+            },
+            {
+                "originalKey": "Aberdeenshire",
+                "original_value": "Aberdeenshire",
+                "Wikidata_ID": "Q189912"
+            },
+            {
+                "originalKey": "Aberdeen City",
+                "original_value": "Aberdeen",
+                "Wikidata_ID": "Q36405"
+            },
+            {
+                "originalKey": "Tomintoul whisky distillery",
+                "original_value": "Glenfarclas Distillery",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Badendoch",
+                "original_value": "Ballindalloch",
+                "Wikidata_ID": "Q805264"
+            },
+            {
+                "originalKey": "Strathspey",
+                "original_value": "Strathspey",
+                "Wikidata_ID": "Q7622167"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Highlands and Islands",
+                "original_value": "Highlands and Islands (region)",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "North Eastern Scotland",
+                "original_value": "Northeast Scotland",
+                "Wikidata_ID": "Q64854275"
+            },
+            {
+                "originalKey": "Aberdeenshire",
+                "original_value": "Aberdeenshire",
+                "Wikidata_ID": "Q189912"
+            },
+            {
+                "originalKey": "Cairngorms",
+                "original_value": "Cairngorms National Park",
+                "Wikidata_ID": "Q1025953"
+            },
+            {
+                "originalKey": "Aberdeen",
+                "original_value": "Aberdeen",
+                "Wikidata_ID": "Q36405"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "quality scheme",
+                "original_value": "Quality_management_system",
+                "Wikidata_ID": "Q608513"
+            },
+            {
+                "originalKey": "high quality product(s)",
+                "original_value": "Product_quality",
+                "Wikidata_ID": "Q185957"
+            },
+            {
+                "originalKey": "high reputation product(s)",
+                "original_value": "Brand_equity",
+                "Wikidata_ID": "Q513100"
+            },
+            {
+                "originalKey": "connected land use system(s)",
+                "original_value": "Land_use",
+                "Wikidata_ID": "Q1165944"
+            },
+            {
+                "originalKey": "particulary treathen land use system(s) or natural asset(s)",
+                "original_value": "Threatened_species",
+                "Wikidata_ID": "Q16197023"
+            },
+            {
+                "originalKey": "territorial idendity",
+                "original_value": "Sense_of_place",
+                "Wikidata_ID": "Q7450999"
+            },
+            {
+                "originalKey": "e-commerce",
+                "original_value": "E-commerce",
+                "Wikidata_ID": "Q484847"
+            },
+            {
+                "originalKey": "snow factory",
+                "original_value": "Snowmaking",
+                "Wikidata_ID": "Q720493"
+            },
+            {
+                "originalKey": "renewable energy",
+                "original_value": "Renewable_energy",
+                "Wikidata_ID": "Q12705"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Lecht ski resort",
+                "original_value": "Lecht Ski Centre",
+                "Wikidata_ID": "Q6511661"
+            },
+            {
+                "originalKey": "Cairngorms National Park Authortiy",
+                "original_value": "Cairngorms National Park",
+                "Wikidata_ID": "Q1025953"
+            },
+            {
+                "originalKey": "Braemar Mountain Rescue team",
+                "original_value": "Braemar Mountain Rescue Team",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "climate change",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            },
+            {
+                "originalKey": null,
+                "original_value": "COVID-19 pandemic",
+                "Wikidata_ID": "Q81068910"
+            },
+            {
+                "originalKey": "snowsports",
+                "original_value": "Snow sports",
+                "Wikidata_ID": "Q204686"
+            },
+            {
+                "originalKey": "National park",
+                "original_value": "National park",
+                "Wikidata_ID": "Q46169"
+            },
+            {
+                "originalKey": "tourism",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "conservation",
+                "original_value": "Conservation",
+                "Wikidata_ID": "Q342041"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Endogenous",
+                "original_value": "Endogenous growth theory",
+                "Wikidata_ID": "Q576355"
+            },
+            {
+                "originalKey": "renewable energy",
+                "original_value": "Renewable energy",
+                "Wikidata_ID": "Q12705"
+            },
+            {
+                "originalKey": "HVO (hydrotreated vegetable oil)",
+                "original_value": "Hydrotreated vegetable oil",
+                "Wikidata_ID": "Q5897118"
+            },
+            {
+                "originalKey": "diesel",
+                "original_value": "Diesel fuel",
+                "Wikidata_ID": "Q38423"
+            },
+            {
+                "originalKey": "Natural land",
+                "original_value": "Land use",
+                "Wikidata_ID": "Q1165944"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Cairngorms ski resort",
+                "original_value": "Cairngorm Mountain",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Glenshee",
+                "original_value": "Glenshee Ski Centre",
+                "Wikidata_ID": "Q5569328"
+            },
+            {
+                "originalKey": "Cairngorms national park",
+                "original_value": "Cairngorms National Park",
+                "Wikidata_ID": "Q1025953"
+            },
+            {
+                "originalKey": "Nevis range",
+                "original_value": "Nevis Range Ski Centre",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Glencoe",
+                "original_value": "Glencoe",
+                "Wikidata_ID": "Q253965"
+            },
+            {
+                "originalKey": "Helvellyn in Lake District",
+                "original_value": "Helvellyn",
+                "Wikidata_ID": "Q427283"
+            },
+            {
+                "originalKey": "Weardale",
+                "original_value": "Weardale",
+                "Wikidata_ID": "Q7978137"
+            }
+        ]
+    }
+]

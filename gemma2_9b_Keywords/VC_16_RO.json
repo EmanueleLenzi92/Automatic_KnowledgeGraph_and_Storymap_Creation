@@ -1,0 +1,212 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "ROMANIA",
+                "original_value": "Romania",
+                "Wikidata_ID": "Q218"
+            },
+            {
+                "originalKey": "Horezu ivory",
+                "original_value": "Horezu pottery",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Southern Romanian Carpathian Mountains",
+                "original_value": "Southern Carpathians",
+                "Wikidata_ID": "Q217202"
+            },
+            {
+                "originalKey": "Oraş Horezu",
+                "original_value": "Horezu",
+                "Wikidata_ID": "Q899461"
+            },
+            {
+                "originalKey": "Vâlcea County",
+                "original_value": "Vâlcea County",
+                "Wikidata_ID": "Q186838"
+            },
+            {
+                "originalKey": "Făgăraș Mountains",
+                "original_value": "Făgăraș Mountains",
+                "Wikidata_ID": "Q847604"
+            },
+            {
+                "originalKey": "Lotru Mountains",
+                "original_value": "Lotru Mountains",
+                "Wikidata_ID": "Q3506640"
+            },
+            {
+                "originalKey": "Olt River",
+                "original_value": "Olt River",
+                "Wikidata_ID": "Q126822"
+            },
+            {
+                "originalKey": "Cozia Mountains",
+                "original_value": "Cozia Mountains",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Horezu",
+                "original_value": "Horezu",
+                "Wikidata_ID": "Q899461"
+            },
+            {
+                "originalKey": "Vâlcea County",
+                "original_value": "Vâlcea County",
+                "Wikidata_ID": "Q186838"
+            },
+            {
+                "originalKey": "Romania",
+                "original_value": "Romania",
+                "Wikidata_ID": "Q218"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "UNESCO",
+                "original_value": "UNESCO",
+                "Wikidata_ID": "Q7809"
+            },
+            {
+                "originalKey": "Intangible Cultural Heritage",
+                "original_value": "Intangible cultural heritage",
+                "Wikidata_ID": "Q84036549"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "ceramics",
+                "original_value": "Ceramics",
+                "Wikidata_ID": "Q45621"
+            },
+            {
+                "originalKey": "covid crisis",
+                "original_value": "COVID-19 pandemic",
+                "Wikidata_ID": "Q81068910"
+            },
+            {
+                "originalKey": "online sales",
+                "original_value": "E-commerce",
+                "Wikidata_ID": "Q484847"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "ceramics",
+                "original_value": "Ceramics",
+                "Wikidata_ID": "Q45621"
+            }
+        ]
+    }
+]

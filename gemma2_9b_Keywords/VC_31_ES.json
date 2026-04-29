@@ -1,0 +1,286 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "SPAIN",
+                "original_value": "Spain",
+                "Wikidata_ID": "Q29"
+            },
+            {
+                "originalKey": "Malaga goats",
+                "original_value": "Maltese goat",
+                "Wikidata_ID": "Q6744778"
+            },
+            {
+                "originalKey": "province of Malaga",
+                "original_value": "Málaga",
+                "Wikidata_ID": "Q8851"
+            },
+            {
+                "originalKey": "Spanish Association of Malaga Goat Breeders (Cabrama)",
+                "original_value": "Spanish Association of Malaga Goat Breeders",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "'Marca de Garantía Chivo Lechal Malagueño'",
+                "original_value": "Protected designation of origin",
+                "Wikidata_ID": "Q13439060"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Betic Systems",
+                "original_value": "Betic Cordillera",
+                "Wikidata_ID": "Q831469"
+            },
+            {
+                "originalKey": "Canillas de Aceituno",
+                "original_value": "Canillas de Aceituno",
+                "Wikidata_ID": "Q1647722"
+            },
+            {
+                "originalKey": "Sierras Tejeda, Almijara and Alhama",
+                "original_value": "Sierra Tejeda, Almijara y Alhama Natural Park",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Malaga goat",
+                "original_value": "Malaga_goat",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Andalusia",
+                "original_value": "Andalusia",
+                "Wikidata_ID": "Q5783"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Malaga goat",
+                "original_value": "Malaga goat",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "fire prevention",
+                "original_value": "Fire prevention",
+                "Wikidata_ID": "Q5451640"
+            },
+            {
+                "originalKey": "soil and biodiversity maintenance",
+                "original_value": "Soil conservation",
+                "Wikidata_ID": "Q889669"
+            },
+            {
+                "originalKey": "ecosystem conservation",
+                "original_value": "Ecosystem conservation",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Natural Park",
+                "original_value": "National park",
+                "Wikidata_ID": "Q46169"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "generational replacement problems",
+                "original_value": "Succession planning",
+                "Wikidata_ID": "Q1144384"
+            },
+            {
+                "originalKey": "bureaucracy",
+                "original_value": "Bureaucracy",
+                "Wikidata_ID": "Q72468"
+            },
+            {
+                "originalKey": "slaughterhouses",
+                "original_value": "Abattoir",
+                "Wikidata_ID": "Q385557"
+            },
+            {
+                "originalKey": "meat prices",
+                "original_value": "Price of meat",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "VC",
+                "original_value": "Venture capital",
+                "Wikidata_ID": "Q219409"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Grassland",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            },
+            {
+                "originalKey": "New processes",
+                "original_value": "Process innovation",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "New marketing strategies",
+                "original_value": "Marketing strategy",
+                "Wikidata_ID": "Q1363963"
+            },
+            {
+                "originalKey": "New governance systems",
+                "original_value": "Corporate governance",
+                "Wikidata_ID": "Q380767"
+            },
+            {
+                "originalKey": "Natural",
+                "original_value": "Nature",
+                "Wikidata_ID": "Q7860"
+            },
+            {
+                "originalKey": "social",
+                "original_value": "Society",
+                "Wikidata_ID": "Q8425"
+            },
+            {
+                "originalKey": "cultural",
+                "original_value": "Culture",
+                "Wikidata_ID": "Q11042"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Malaga goats",
+                "original_value": "Malagueña goat",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Andalusia",
+                "original_value": "Andalusia",
+                "Wikidata_ID": "Q5783"
+            },
+            {
+                "originalKey": "Spain",
+                "original_value": "Spain",
+                "Wikidata_ID": "Q29"
+            },
+            {
+                "originalKey": "Portugal",
+                "original_value": "Portugal",
+                "Wikidata_ID": "Q45"
+            },
+            {
+                "originalKey": "Morocco",
+                "original_value": "Morocco",
+                "Wikidata_ID": "Q1028"
+            }
+        ]
+    }
+]

@@ -1,0 +1,316 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "AUSTRIA",
+                "original_value": "Austria",
+                "Wikidata_ID": "Q40"
+            },
+            {
+                "originalKey": "Styria beef",
+                "original_value": "Styrian beef",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "BIO-BEEF GmbH",
+                "original_value": "BIO-BEEF GmbH",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Karnerta",
+                "original_value": "Karnerta",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Marcher",
+                "original_value": "Marcher",
+                "Wikidata_ID": "Q29227629"
+            },
+            {
+                "originalKey": "Bio Austria",
+                "original_value": "Bio Austria",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "RR 11",
+                "original_value": "Rila Mountains",
+                "Wikidata_ID": "Q191795"
+            },
+            {
+                "originalKey": "Austrian Alps",
+                "original_value": "Austrian Alps",
+                "Wikidata_ID": "Q190348"
+            },
+            {
+                "originalKey": "NUTS 2: AT 22 Steiermark",
+                "original_value": "Styria",
+                "Wikidata_ID": "Q41358"
+            },
+            {
+                "originalKey": "Upper Styria",
+                "original_value": "Upper Styria",
+                "Wikidata_ID": "Q278042"
+            },
+            {
+                "originalKey": "central Alps",
+                "original_value": "Central Alps",
+                "Wikidata_ID": "Q617164"
+            },
+            {
+                "originalKey": "NUTS3 AT 222, 226",
+                "original_value": "List of NUTS 3 regions in Austria#Styria",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "NUTS3 AT 223",
+                "original_value": "List of NUTS 3 regions in Austria#Styria",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "NUTS3 AT 225",
+                "original_value": "List of NUTS 3 regions in Austria#Styria",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "AT224",
+                "original_value": "List of NUTS 3 regions in Austria#Styria",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Pannonian climate",
+                "original_value": "Pannonian climate",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Mediterranean climate",
+                "original_value": "Mediterranean climate",
+                "Wikidata_ID": "Q13996"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "LAU",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Styria Beef",
+                "original_value": "Styria Beef",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "organic beef products",
+                "original_value": "Organic beef",
+                "Wikidata_ID": "Q3587652"
+            },
+            {
+                "originalKey": "suckler cow husbandry",
+                "original_value": "Suckler cow",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Styria",
+                "original_value": "Styria",
+                "Wikidata_ID": "Q41358"
+            },
+            {
+                "originalKey": "beef",
+                "original_value": "Beef",
+                "Wikidata_ID": "Q192628"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Styria Beef",
+                "original_value": "Styrian beef",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "climate change",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            },
+            {
+                "originalKey": "alpine pastures",
+                "original_value": "Alpine pasture",
+                "Wikidata_ID": "Q14774083"
+            },
+            {
+                "originalKey": "artificial snow",
+                "original_value": "Artificial snow",
+                "Wikidata_ID": "Q720493"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Styria Beef",
+                "original_value": "Styrian beef",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "animal welfare",
+                "original_value": "Animal welfare",
+                "Wikidata_ID": "Q459426"
+            },
+            {
+                "originalKey": "suckler cow husbandry",
+                "original_value": "Suckler cow",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "mountain farming practices",
+                "original_value": "Mountain agriculture",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "New product",
+                "original_value": "Product innovation",
+                "Wikidata_ID": "Q7247768"
+            },
+            {
+                "originalKey": "New marketing strategies",
+                "original_value": "Marketing strategy",
+                "Wikidata_ID": "Q1363963"
+            },
+            {
+                "originalKey": "pasture farming",
+                "original_value": "Pasture-based livestock production",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Natural",
+                "original_value": "Nature",
+                "Wikidata_ID": "Q7860"
+            },
+            {
+                "originalKey": "social",
+                "original_value": "Society",
+                "Wikidata_ID": "Q8425"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Carinthia",
+                "original_value": "Carinthia",
+                "Wikidata_ID": "Q37985"
+            },
+            {
+                "originalKey": "Lower Austria",
+                "original_value": "Lower Austria",
+                "Wikidata_ID": "Q42497"
+            },
+            {
+                "originalKey": "Styria",
+                "original_value": "Styria",
+                "Wikidata_ID": "Q41358"
+            }
+        ]
+    }
+]

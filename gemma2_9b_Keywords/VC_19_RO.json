@@ -1,0 +1,252 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "ROMANIA",
+                "original_value": "Romania",
+                "Wikidata_ID": "Q218"
+            },
+            {
+                "originalKey": "Law 145 / 1994",
+                "original_value": "Law_145_/1994",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "ANTREC",
+                "original_value": "National_Association_for_Rural_Tourism,_Ecology_and_Culture",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Southern Romanian Carpathian Mountains",
+                "original_value": "Southern Carpathians",
+                "Wikidata_ID": "Q217202"
+            },
+            {
+                "originalKey": "Bran commune",
+                "original_value": "Bran, Brașov County",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Braşov county",
+                "original_value": "Brașov County",
+                "Wikidata_ID": "Q182614"
+            },
+            {
+                "originalKey": "Transylvania",
+                "original_value": "Transylvania",
+                "Wikidata_ID": "Q39473"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Carpathians",
+                "original_value": "Carpathian Mountains",
+                "Wikidata_ID": "Q1288"
+            },
+            {
+                "originalKey": "Bran commune",
+                "original_value": "Bran, Brașov County",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Braşov county",
+                "original_value": "Brașov County",
+                "Wikidata_ID": "Q182614"
+            },
+            {
+                "originalKey": "Romania",
+                "original_value": "Romania",
+                "Wikidata_ID": "Q218"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Bran Castle",
+                "original_value": "Bran Castle",
+                "Wikidata_ID": "Q390275"
+            },
+            {
+                "originalKey": "Vlad the Impaler",
+                "original_value": "Vlad the Impaler",
+                "Wikidata_ID": "Q43715"
+            },
+            {
+                "originalKey": "Bram Stoker's Count Dracula",
+                "original_value": "Dracula",
+                "Wikidata_ID": "Q41542"
+            },
+            {
+                "originalKey": "Bucegi Natural Park",
+                "original_value": "Bucegi Mountains",
+                "Wikidata_ID": "Q841691"
+            },
+            {
+                "originalKey": "Piatra Craiului National Park",
+                "original_value": "Piatra Craiului National Park",
+                "Wikidata_ID": "Q3364425"
+            },
+            {
+                "originalKey": "agro-touristic farms (ATFs)",
+                "original_value": "Agritourism",
+                "Wikidata_ID": "Q1956672"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Bran",
+                "original_value": "Bran Castle",
+                "Wikidata_ID": "Q390275"
+            },
+            {
+                "originalKey": "agro-touristic",
+                "original_value": "Agritourism",
+                "Wikidata_ID": "Q1956672"
+            },
+            {
+                "originalKey": "foriegn visitors",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "domestic visitor",
+                "original_value": "Domestic tourism",
+                "Wikidata_ID": "Q12089958"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "VC (Value Chain)",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Grassland",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            },
+            {
+                "originalKey": "Forestry",
+                "original_value": "Forestry",
+                "Wikidata_ID": "Q38112"
+            },
+            {
+                "originalKey": "Natural land",
+                "original_value": "Land use",
+                "Wikidata_ID": "Q1165944"
+            },
+            {
+                "originalKey": "Natural",
+                "original_value": "Nature",
+                "Wikidata_ID": "Q7860"
+            },
+            {
+                "originalKey": "cultural",
+                "original_value": "Culture",
+                "Wikidata_ID": "Q11042"
+            }
+        ]
+    }
+]

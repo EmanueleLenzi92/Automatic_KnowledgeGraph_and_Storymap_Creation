@@ -1,0 +1,232 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "ITALY UNIMOL",
+                "original_value": "University_of_Molise",
+                "Wikidata_ID": "Q1093340"
+            },
+            {
+                "originalKey": "UNIPI",
+                "original_value": "University_of_Pisa",
+                "Wikidata_ID": "Q645663"
+            },
+            {
+                "originalKey": "Duroc",
+                "original_value": "Duroc_(pig_breed)",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "cured meats",
+                "original_value": "Cured_meat",
+                "Wikidata_ID": "Q1503716"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Cottian Alps",
+                "original_value": "Cottian Alps",
+                "Wikidata_ID": "Q1251"
+            },
+            {
+                "originalKey": "Rossana",
+                "original_value": "Rossana",
+                "Wikidata_ID": "Q3941589"
+            },
+            {
+                "originalKey": "Cuneo",
+                "original_value": "Cuneo",
+                "Wikidata_ID": "Q5968"
+            },
+            {
+                "originalKey": "Piemonte",
+                "original_value": "Piedmont",
+                "Wikidata_ID": "Q1216"
+            },
+            {
+                "originalKey": "Turin",
+                "original_value": "Turin",
+                "Wikidata_ID": "Q495"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Reg.(UE) n.1151/2012",
+                "original_value": "Regulation (EU) No 1151/2012",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Reg.(UE) n.665/2014",
+                "original_value": "Regulation (EU) No 665/2014",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Mountain Product",
+                "original_value": "Protected designation of origin",
+                "Wikidata_ID": "Q13439060"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "mountain",
+                "original_value": "Mountain",
+                "Wikidata_ID": "Q8502"
+            },
+            {
+                "originalKey": "city",
+                "original_value": "City",
+                "Wikidata_ID": "Q515"
+            },
+            {
+                "originalKey": "nature",
+                "original_value": "Nature",
+                "Wikidata_ID": "Q7860"
+            },
+            {
+                "originalKey": "private road",
+                "original_value": "Private road",
+                "Wikidata_ID": "Q703941"
+            },
+            {
+                "originalKey": "local market",
+                "original_value": "Farmers' market",
+                "Wikidata_ID": "Q1522620"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Duroc pigs",
+                "original_value": "Duroc",
+                "Wikidata_ID": "Q550690"
+            },
+            {
+                "originalKey": "cured meats",
+                "original_value": "Cured meat",
+                "Wikidata_ID": "Q1503716"
+            },
+            {
+                "originalKey": "Vottignasco",
+                "original_value": "Vottignasco",
+                "Wikidata_ID": "Q20620"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Forestry",
+                "original_value": "Forestry",
+                "Wikidata_ID": "Q38112"
+            },
+            {
+                "originalKey": "Natural",
+                "original_value": "Nature",
+                "Wikidata_ID": "Q7860"
+            }
+        ]
+    }
+]

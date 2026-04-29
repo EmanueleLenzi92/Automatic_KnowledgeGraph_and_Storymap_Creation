@@ -1,0 +1,232 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "HUNGARY",
+                "original_value": "Hungary",
+                "Wikidata_ID": "Q28"
+            },
+            {
+                "originalKey": "cabbages",
+                "original_value": "Cabbage",
+                "Wikidata_ID": "Q35051"
+            },
+            {
+                "originalKey": "SES",
+                "original_value": "Sustainable Ecological Systems",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Transdanubian mountains",
+                "original_value": "Transdanubian Mountains",
+                "Wikidata_ID": "Q911639"
+            },
+            {
+                "originalKey": "Olaszfalu",
+                "original_value": "Olaszfalu",
+                "Wikidata_ID": "Q1185627"
+            },
+            {
+                "originalKey": "Veszprém county",
+                "original_value": "Veszprém County",
+                "Wikidata_ID": "Q188890"
+            },
+            {
+                "originalKey": "Zirc",
+                "original_value": "Zirc",
+                "Wikidata_ID": "Q205607"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "European Territorial Quality Mark",
+                "original_value": "European_Territorial_Quality_Mark",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "cabbage",
+                "original_value": "Cabbage",
+                "Wikidata_ID": "Q35051"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "cabbage",
+                "original_value": "Cabbage",
+                "Wikidata_ID": "Q35051"
+            },
+            {
+                "originalKey": "logistics",
+                "original_value": "Logistics",
+                "Wikidata_ID": "Q177777"
+            },
+            {
+                "originalKey": "storage",
+                "original_value": "Storage",
+                "Wikidata_ID": "Q13108060"
+            },
+            {
+                "originalKey": "LEADER",
+                "original_value": "LEADER (European Union)",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "producers",
+                "original_value": "Producer",
+                "Wikidata_ID": "Q27887"
+            },
+            {
+                "originalKey": "markets",
+                "original_value": "Market",
+                "Wikidata_ID": "Q1277907"
+            },
+            {
+                "originalKey": "climate change",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            },
+            {
+                "originalKey": "draughts",
+                "original_value": "Drought",
+                "Wikidata_ID": "Q43059"
+            },
+            {
+                "originalKey": "extreme weather events",
+                "original_value": "Extreme weather",
+                "Wikidata_ID": "Q1277161"
+            },
+            {
+                "originalKey": "local producers' networks",
+                "original_value": "Farmers market",
+                "Wikidata_ID": "Q1522620"
+            },
+            {
+                "originalKey": "VC",
+                "original_value": "Venture capital",
+                "Wikidata_ID": "Q219409"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Cropland",
+                "original_value": "Cropland",
+                "Wikidata_ID": "Q3395383"
+            },
+            {
+                "originalKey": "ETQM",
+                "original_value": "European Foundation for Quality Management",
+                "Wikidata_ID": "Q1376640"
+            }
+        ]
+    }
+]

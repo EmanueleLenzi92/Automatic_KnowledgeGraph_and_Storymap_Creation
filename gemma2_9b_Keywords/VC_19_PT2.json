@@ -1,0 +1,261 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "PORTUGAL ESTRELA",
+                "original_value": "Serra da Estrela",
+                "Wikidata_ID": "Q738004"
+            },
+            {
+                "originalKey": "Serra da Estrela",
+                "original_value": "Serra da Estrela",
+                "Wikidata_ID": "Q738004"
+            },
+            {
+                "originalKey": "Anthus campestris",
+                "original_value": "Tawny pipit",
+                "Wikidata_ID": "Q27226"
+            },
+            {
+                "originalKey": "Monticola saxatilis",
+                "original_value": "Rock bunting",
+                "Wikidata_ID": "Q205491"
+            },
+            {
+                "originalKey": "Cinclus cinclus",
+                "original_value": "Dipper",
+                "Wikidata_ID": "Q192575"
+            },
+            {
+                "originalKey": "Emberiza hortulana",
+                "original_value": "Corn bunting",
+                "Wikidata_ID": "Q27220"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Cordilheira Central",
+                "original_value": "Serra da Estrela",
+                "Wikidata_ID": "Q738004"
+            },
+            {
+                "originalKey": "Manteigas",
+                "original_value": "Manteigas",
+                "Wikidata_ID": "Q986093"
+            },
+            {
+                "originalKey": "Zêzere Glacier Valley",
+                "original_value": "Zêzere River",
+                "Wikidata_ID": "Q15671"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Serra da Estrela",
+                "original_value": "Serra_da_Estrela",
+                "Wikidata_ID": "Q738004"
+            },
+            {
+                "originalKey": "MRL",
+                "original_value": "Mountain_region",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "glacial valleys",
+                "original_value": "Glacial valley",
+                "Wikidata_ID": "Q649266"
+            },
+            {
+                "originalKey": "springs of important Portuguese rivers",
+                "original_value": "River source",
+                "Wikidata_ID": "Q7376362"
+            },
+            {
+                "originalKey": "fauna and flora biodiversity",
+                "original_value": "Biodiversity",
+                "Wikidata_ID": "Q47041"
+            },
+            {
+                "originalKey": "river beaches",
+                "original_value": "River beach",
+                "Wikidata_ID": "Q40080"
+            },
+            {
+                "originalKey": "lagoons",
+                "original_value": "Lagoon",
+                "Wikidata_ID": "Q187223"
+            },
+            {
+                "originalKey": "waterfalls",
+                "original_value": "Waterfall",
+                "Wikidata_ID": "Q34038"
+            },
+            {
+                "originalKey": "mountain slopes",
+                "original_value": "Mountain slope",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "natural rock formations",
+                "original_value": "Geological formation",
+                "Wikidata_ID": "Q736917"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "climate change",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            },
+            {
+                "originalKey": "Serra da Estrela",
+                "original_value": "Serra da Estrela",
+                "Wikidata_ID": "Q738004"
+            },
+            {
+                "originalKey": "fauna and flora biodiversity",
+                "original_value": "Biodiversity",
+                "Wikidata_ID": "Q47041"
+            },
+            {
+                "originalKey": "land use systems",
+                "original_value": "Land use",
+                "Wikidata_ID": "Q1165944"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "VC",
+                "original_value": "Venture_capital",
+                "Wikidata_ID": "Q219409"
+            },
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value_chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Natural",
+                "original_value": "Nature",
+                "Wikidata_ID": "Q7860"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Nature Tourism",
+                "original_value": "Ecotourism",
+                "Wikidata_ID": "Q187449"
+            },
+            {
+                "originalKey": "Serra da Estrela",
+                "original_value": "Serra_da_Estrela",
+                "Wikidata_ID": "Q738004"
+            }
+        ]
+    }
+]

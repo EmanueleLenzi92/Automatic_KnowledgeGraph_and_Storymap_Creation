@@ -1,0 +1,261 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "BULGARIA",
+                "original_value": "Bulgaria",
+                "Wikidata_ID": "Q219"
+            },
+            {
+                "originalKey": "Western Stara Planina",
+                "original_value": "Stara Planina",
+                "Wikidata_ID": "Q170427"
+            },
+            {
+                "originalKey": "Mountain Milk Association",
+                "original_value": "Mountain Milk Association",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Western Stara Planina",
+                "original_value": "Western_Stara_Planina",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Balkan Mountains",
+                "original_value": "Balkan_Mountains",
+                "Wikidata_ID": "Q170427"
+            },
+            {
+                "originalKey": "Sofia Province",
+                "original_value": "Sofia_Province",
+                "Wikidata_ID": "Q202904"
+            },
+            {
+                "originalKey": "Bulgaria",
+                "original_value": "Bulgaria",
+                "Wikidata_ID": "Q219"
+            },
+            {
+                "originalKey": "Sredna Gora",
+                "original_value": "Sredna_Gora",
+                "Wikidata_ID": "Q525263"
+            },
+            {
+                "originalKey": "Rila mountains",
+                "original_value": "Rila_Mountains",
+                "Wikidata_ID": "Q191795"
+            },
+            {
+                "originalKey": "Plana",
+                "original_value": "Plana_(mountain)",
+                "Wikidata_ID": "Q2199504"
+            },
+            {
+                "originalKey": "Vitosha mountains",
+                "original_value": "Vitosha_Mountain",
+                "Wikidata_ID": "Q378943"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Mogila",
+                "original_value": "Mogila Dairy",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Godech Municipality",
+                "original_value": "Godech",
+                "Wikidata_ID": "Q405420"
+            },
+            {
+                "originalKey": "Sofia Province",
+                "original_value": "Sofia Province",
+                "Wikidata_ID": "Q202904"
+            },
+            {
+                "originalKey": "Western Stara Planina mountains",
+                "original_value": "West Stara Planina",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "semi-natural and natural mountain grasslands",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            },
+            {
+                "originalKey": "common grasslands",
+                "original_value": "Common land",
+                "Wikidata_ID": "Q2259176"
+            },
+            {
+                "originalKey": "CAP Pillar I support payments",
+                "original_value": "Common Agricultural Policy",
+                "Wikidata_ID": "Q220687"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "EU",
+                "original_value": "European Union",
+                "Wikidata_ID": "Q458"
+            },
+            {
+                "originalKey": "milk",
+                "original_value": "Milk",
+                "Wikidata_ID": "Q8495"
+            },
+            {
+                "originalKey": "legislation",
+                "original_value": "Legislation",
+                "Wikidata_ID": "Q49371"
+            },
+            {
+                "originalKey": "hygiene",
+                "original_value": "Hygiene",
+                "Wikidata_ID": "Q162297"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "VC",
+                "original_value": "Venture capital",
+                "Wikidata_ID": "Q219409"
+            },
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Grassland",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            },
+            {
+                "originalKey": "Natural",
+                "original_value": "Nature",
+                "Wikidata_ID": "Q7860"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Mountain Product",
+                "original_value": "Protected designation of origin",
+                "Wikidata_ID": "Q13439060"
+            },
+            {
+                "originalKey": "optional quality term (OQT)",
+                "original_value": "Geographical indication",
+                "Wikidata_ID": "Q325668"
+            }
+        ]
+    }
+]

@@ -1,0 +1,396 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "AUSTRIA",
+                "original_value": "Austria",
+                "Wikidata_ID": "Q40"
+            },
+            {
+                "originalKey": "Federal Forests",
+                "original_value": "Austrian Federal Forests",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "lake Grundl",
+                "original_value": "Lake Grundlsee",
+                "Wikidata_ID": "Q473229"
+            },
+            {
+                "originalKey": "lake Toplitz",
+                "original_value": "Lake Toplitzsee",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "lake Hallstatt",
+                "original_value": "Hallstätter See",
+                "Wikidata_ID": "Q666705"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Austrian Alps",
+                "original_value": "Austrian Alps",
+                "Wikidata_ID": "Q190348"
+            },
+            {
+                "originalKey": "Liezen",
+                "original_value": "Liezen",
+                "Wikidata_ID": "Q698520"
+            },
+            {
+                "originalKey": "Styria",
+                "original_value": "Styria",
+                "Wikidata_ID": "Q41358"
+            },
+            {
+                "originalKey": "Altaussee",
+                "original_value": "Lake Altaussee",
+                "Wikidata_ID": "Q434688"
+            },
+            {
+                "originalKey": "Grundl",
+                "original_value": "Lake Grundlsee",
+                "Wikidata_ID": "Q473229"
+            },
+            {
+                "originalKey": "Toplitz",
+                "original_value": "Lake Toplitzsee",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Kammer",
+                "original_value": "Lake Kammersee",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "LAU",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Neolithic Age",
+                "original_value": "Neolithic",
+                "Wikidata_ID": "Q36422"
+            },
+            {
+                "originalKey": "Bronze Age",
+                "original_value": "Bronze Age",
+                "Wikidata_ID": "Q11761"
+            },
+            {
+                "originalKey": "Hallstadt",
+                "original_value": "Hallstatt culture",
+                "Wikidata_ID": "Q202165"
+            },
+            {
+                "originalKey": "Vienna",
+                "original_value": "Vienna",
+                "Wikidata_ID": "Q1741"
+            },
+            {
+                "originalKey": "Graz",
+                "original_value": "Graz",
+                "Wikidata_ID": "Q13298"
+            },
+            {
+                "originalKey": "lake Altaussee",
+                "original_value": "Lake Altaussee",
+                "Wikidata_ID": "Q434688"
+            },
+            {
+                "originalKey": "lake Grundl",
+                "original_value": "Lake Grundlsee",
+                "Wikidata_ID": "Q473229"
+            },
+            {
+                "originalKey": "Austrian Federal Forests",
+                "original_value": "Austrian Federal Forests",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Aussserland Seesaibling",
+                "original_value": "Arctic char",
+                "Wikidata_ID": "Q421047"
+            },
+            {
+                "originalKey": "Ausserland Forelle",
+                "original_value": "Brown trout",
+                "Wikidata_ID": "Q2857311"
+            },
+            {
+                "originalKey": "Genussregion",
+                "original_value": "Regional cuisine",
+                "Wikidata_ID": "Q94951"
+            },
+            {
+                "originalKey": "AgrarMarkt Austria",
+                "original_value": "Agrarmarkt Austria",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Ausserland Fishery",
+                "original_value": "Fishing industry",
+                "Wikidata_ID": "Q635139"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "fishing",
+                "original_value": "Fishing",
+                "Wikidata_ID": "Q14373"
+            },
+            {
+                "originalKey": "Hallstatt",
+                "original_value": "Hallstatt",
+                "Wikidata_ID": "Q131633"
+            },
+            {
+                "originalKey": "Austria",
+                "original_value": "Austria",
+                "Wikidata_ID": "Q40"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Arctic chars",
+                "original_value": "Arctic char",
+                "Wikidata_ID": "Q421047"
+            },
+            {
+                "originalKey": "climate change",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            },
+            {
+                "originalKey": "river perch",
+                "original_value": "Perch",
+                "Wikidata_ID": "Q600262"
+            },
+            {
+                "originalKey": "pike",
+                "original_value": "Pike",
+                "Wikidata_ID": "Q250238"
+            },
+            {
+                "originalKey": "VC",
+                "original_value": "Venture capital",
+                "Wikidata_ID": "Q219409"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Endogenous",
+                "original_value": "Endogenous growth theory",
+                "Wikidata_ID": "Q576355"
+            },
+            {
+                "originalKey": "sustainable management of fish",
+                "original_value": "Sustainable fisheries",
+                "Wikidata_ID": "Q1485804"
+            },
+            {
+                "originalKey": "New processes",
+                "original_value": "Process innovation",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "New marketing strategies",
+                "original_value": "Marketing strategy",
+                "Wikidata_ID": "Q1363963"
+            },
+            {
+                "originalKey": "lakes",
+                "original_value": "Lake",
+                "Wikidata_ID": "Q23397"
+            },
+            {
+                "originalKey": "Natural, social and cultural",
+                "original_value": "Cultural capital",
+                "Wikidata_ID": "Q918002"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Ausseerland",
+                "original_value": "Ausseerland",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Artic Char",
+                "original_value": "Arctic char",
+                "Wikidata_ID": "Q421047"
+            },
+            {
+                "originalKey": "Genussregion",
+                "original_value": "Genussregion",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Kärntna Låxn",
+                "original_value": "Lake trout",
+                "Wikidata_ID": "Q469946"
+            },
+            {
+                "originalKey": "Ausseerland Seesaiblinge",
+                "original_value": "Arctic char",
+                "Wikidata_ID": "Q421047"
+            },
+            {
+                "originalKey": "Mattigtal Forelle",
+                "original_value": "Trout",
+                "Wikidata_ID": "Q2258881"
+            },
+            {
+                "originalKey": "Salzkammergut Reinanken",
+                "original_value": "Coregonus",
+                "Wikidata_ID": "Q311392"
+            },
+            {
+                "originalKey": "Ybbstal Forelle",
+                "original_value": "Trout",
+                "Wikidata_ID": "Q2258881"
+            },
+            {
+                "originalKey": "Neusiedlersee Fisch",
+                "original_value": "Lake Neusiedl",
+                "Wikidata_ID": "Q6396"
+            },
+            {
+                "originalKey": "Steirisches Teichland - Karpfen",
+                "original_value": "Common carp",
+                "Wikidata_ID": "Q81110"
+            },
+            {
+                "originalKey": "Waldviertler Karpfen",
+                "original_value": "Common carp",
+                "Wikidata_ID": "Q81110"
+            },
+            {
+                "originalKey": "trout",
+                "original_value": "Trout",
+                "Wikidata_ID": "Q2258881"
+            },
+            {
+                "originalKey": "common carp",
+                "original_value": "Common carp",
+                "Wikidata_ID": "Q81110"
+            },
+            {
+                "originalKey": "coregonus",
+                "original_value": "Coregonus",
+                "Wikidata_ID": "Q311392"
+            },
+            {
+                "originalKey": "artic char",
+                "original_value": "Arctic char",
+                "Wikidata_ID": "Q421047"
+            }
+        ]
+    }
+]

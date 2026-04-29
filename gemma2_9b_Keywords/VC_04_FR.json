@@ -1,0 +1,237 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "FRANCE INRAE",
+                "original_value": "INRAE",
+                "Wikidata_ID": "Q1665106"
+            },
+            {
+                "originalKey": "PDO Brocciu",
+                "original_value": "Brocciu",
+                "Wikidata_ID": "Q761524"
+            },
+            {
+                "originalKey": "dairy-Ewe farmers",
+                "original_value": "Sheep farming",
+                "Wikidata_ID": "Q1790941"
+            },
+            {
+                "originalKey": "dairy-Goat farmers",
+                "original_value": "Goat farming",
+                "Wikidata_ID": "Q1977792"
+            },
+            {
+                "originalKey": "French Continent",
+                "original_value": "France",
+                "Wikidata_ID": "Q142"
+            },
+            {
+                "originalKey": "Sardinia",
+                "original_value": "Sardinia",
+                "Wikidata_ID": "Q1462"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Corsican mountains",
+                "original_value": "Corsican Mountains",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Corsica",
+                "original_value": "Corsica",
+                "Wikidata_ID": "Q14112"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "Province",
+                "original_value": "Province",
+                "Wikidata_ID": "Q34876"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "high reputation products",
+                "original_value": "Brand",
+                "Wikidata_ID": "Q431289"
+            },
+            {
+                "originalKey": "coexistence between mountainous area and plains",
+                "original_value": "Rural geography",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "legitimacy to produce between dairies and on-farm cheese makers",
+                "original_value": "Food labeling",
+                "Wikidata_ID": "Q5465491"
+            },
+            {
+                "originalKey": "competing access to milk",
+                "original_value": "Milk supply chain",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "strategy of localisation",
+                "original_value": "Localization (marketing)",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "contribution to villages vividness",
+                "original_value": "Rural development",
+                "Wikidata_ID": "Q3045473"
+            },
+            {
+                "originalKey": "resources linked to pastoral breeding",
+                "original_value": "Pastoralism",
+                "Wikidata_ID": "Q9056738"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "agroecological transition",
+                "original_value": "Agroecology",
+                "Wikidata_ID": "Q396338"
+            },
+            {
+                "originalKey": "VC",
+                "original_value": "Venture capital",
+                "Wikidata_ID": "Q219409"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Dairies",
+                "original_value": "Dairy",
+                "Wikidata_ID": "Q637776"
+            },
+            {
+                "originalKey": "cheese",
+                "original_value": "Cheese",
+                "Wikidata_ID": "Q10943"
+            },
+            {
+                "originalKey": "Corsican plains",
+                "original_value": "Corsica",
+                "Wikidata_ID": "Q14112"
+            },
+            {
+                "originalKey": "Grassland",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            },
+            {
+                "originalKey": "Natural land",
+                "original_value": "Natural land",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "agrosylvopastoral systems",
+                "original_value": "Agrosilvopastoralism",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "oaks - accorns",
+                "original_value": "Oak",
+                "Wikidata_ID": "Q12004"
+            },
+            {
+                "originalKey": "Natural and cultural",
+                "original_value": "Cultural landscape",
+                "Wikidata_ID": "Q1129474"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Dairy husbandry",
+                "original_value": "Dairy farming",
+                "Wikidata_ID": "Q14096331"
+            },
+            {
+                "originalKey": "Cheese",
+                "original_value": "Cheese",
+                "Wikidata_ID": "Q10943"
+            },
+            {
+                "originalKey": "GIs",
+                "original_value": "Geographical indication",
+                "Wikidata_ID": "Q325668"
+            }
+        ]
+    }
+]

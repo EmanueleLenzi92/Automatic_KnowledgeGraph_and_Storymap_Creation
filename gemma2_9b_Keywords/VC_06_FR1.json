@@ -1,0 +1,331 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "FRANCE",
+                "original_value": "France",
+                "Wikidata_ID": "Q142"
+            },
+            {
+                "originalKey": "Drome",
+                "original_value": "Drôme",
+                "Wikidata_ID": "Q3364"
+            },
+            {
+                "originalKey": "peaches",
+                "original_value": "Peach",
+                "Wikidata_ID": "Q13189"
+            },
+            {
+                "originalKey": "abricots",
+                "original_value": "Apricot",
+                "Wikidata_ID": "Q3733836"
+            },
+            {
+                "originalKey": "climate change",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            },
+            {
+                "originalKey": "organic production",
+                "original_value": "Organic farming",
+                "Wikidata_ID": "Q165647"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Drome Valley",
+                "original_value": "Drôme",
+                "Wikidata_ID": "Q3364"
+            },
+            {
+                "originalKey": "Drome departement",
+                "original_value": "Drôme",
+                "Wikidata_ID": "Q3364"
+            },
+            {
+                "originalKey": "Pre Alps",
+                "original_value": "Préalpes",
+                "Wikidata_ID": "Q2064507"
+            },
+            {
+                "originalKey": "Vercors Natural Park",
+                "original_value": "Vercors Regional Nature Park",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Provence",
+                "original_value": "Provence",
+                "Wikidata_ID": "Q101081"
+            },
+            {
+                "originalKey": "Rhône",
+                "original_value": "Rhone",
+                "Wikidata_ID": "Q602"
+            },
+            {
+                "originalKey": "Drôme River",
+                "original_value": "Drôme",
+                "Wikidata_ID": "Q3364"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Stone fruits",
+                "original_value": "Stone fruit",
+                "Wikidata_ID": "Q14712"
+            },
+            {
+                "originalKey": "abricot",
+                "original_value": "Apricot",
+                "Wikidata_ID": "Q3733836"
+            },
+            {
+                "originalKey": "peaches",
+                "original_value": "Peach",
+                "Wikidata_ID": "Q13189"
+            },
+            {
+                "originalKey": "Indication Géographique Protegée",
+                "original_value": "Protected designation of origin",
+                "Wikidata_ID": "Q13439060"
+            },
+            {
+                "originalKey": "grenades",
+                "original_value": "Pomegranate",
+                "Wikidata_ID": "Q13188"
+            },
+            {
+                "originalKey": "almonds",
+                "original_value": "Almond",
+                "Wikidata_ID": "Q15545507"
+            },
+            {
+                "originalKey": "agroforestery",
+                "original_value": "Agroforestry",
+                "Wikidata_ID": "Q397350"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Natural asset",
+                "original_value": "Natural capital",
+                "Wikidata_ID": "Q1540268"
+            },
+            {
+                "originalKey": "easthtetic landscape",
+                "original_value": "Landscape aesthetics",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Social asset",
+                "original_value": "Social capital",
+                "Wikidata_ID": "Q214693"
+            },
+            {
+                "originalKey": "local job",
+                "original_value": "Employment",
+                "Wikidata_ID": "Q656365"
+            },
+            {
+                "originalKey": "Cultural asset",
+                "original_value": "Culture",
+                "Wikidata_ID": "Q11042"
+            },
+            {
+                "originalKey": "Drome territorial identity",
+                "original_value": "Drôme",
+                "Wikidata_ID": "Q3364"
+            },
+            {
+                "originalKey": "gastronomy",
+                "original_value": "Gastronomy",
+                "Wikidata_ID": "Q171141"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Stone fruit",
+                "original_value": "Stone fruit",
+                "Wikidata_ID": "Q14712"
+            },
+            {
+                "originalKey": "freezing episode",
+                "original_value": "Frost",
+                "Wikidata_ID": "Q4590598"
+            },
+            {
+                "originalKey": "disease",
+                "original_value": "Plant disease",
+                "Wikidata_ID": "Q2662845"
+            },
+            {
+                "originalKey": "parasites",
+                "original_value": "Parasite",
+                "Wikidata_ID": "Q186517"
+            },
+            {
+                "originalKey": "climatic crisis",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "stone fruit",
+                "original_value": "Stone fruit",
+                "Wikidata_ID": "Q14712"
+            },
+            {
+                "originalKey": "grenade",
+                "original_value": "Pomegranate",
+                "Wikidata_ID": "Q13188"
+            },
+            {
+                "originalKey": "almonds",
+                "original_value": "Almond",
+                "Wikidata_ID": "Q15545507"
+            },
+            {
+                "originalKey": "climate change",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            },
+            {
+                "originalKey": "Cropland",
+                "original_value": "Cropland",
+                "Wikidata_ID": "Q3395383"
+            },
+            {
+                "originalKey": "Forestry",
+                "original_value": "Forestry",
+                "Wikidata_ID": "Q38112"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Stone fruit",
+                "original_value": "Stone fruit",
+                "Wikidata_ID": "Q14712"
+            },
+            {
+                "originalKey": "Auvergne-Rhône-Alpes",
+                "original_value": "Auvergne-Rhône-Alpes",
+                "Wikidata_ID": "Q18338206"
+            },
+            {
+                "originalKey": "Drôme",
+                "original_value": "Drôme",
+                "Wikidata_ID": "Q3364"
+            }
+        ]
+    }
+]

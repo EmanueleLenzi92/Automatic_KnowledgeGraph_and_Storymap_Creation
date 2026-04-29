@@ -1,0 +1,246 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "Sainna",
+                "original_value": "Sainna",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Stjørdalsøl",
+                "original_value": "Stjørdalsøl",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Scandinavean Mountains - Scandes",
+                "original_value": "Scandinavian Mountains",
+                "Wikidata_ID": "Q186547"
+            },
+            {
+                "originalKey": "Stjørdal",
+                "original_value": "Stjørdal",
+                "Wikidata_ID": "Q217802"
+            },
+            {
+                "originalKey": "Stjørdalselva river",
+                "original_value": "Stjørdalselva",
+                "Wikidata_ID": "Q1515239"
+            },
+            {
+                "originalKey": "Trondheim fiord",
+                "original_value": "Trondheimsfjorden",
+                "Wikidata_ID": "Q279579"
+            },
+            {
+                "originalKey": "Skarvan and Roltdalen National Park",
+                "original_value": "Skarvan and Roltdalen National Park",
+                "Wikidata_ID": "Q185284"
+            },
+            {
+                "originalKey": "Trondheim",
+                "original_value": "Trondheim",
+                "Wikidata_ID": "Q25804"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "LAU",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "VC",
+                "original_value": "Venture_capital",
+                "Wikidata_ID": "Q219409"
+            },
+            {
+                "originalKey": "Growling service",
+                "original_value": "null",
+                "Wikidata_ID": "Q1179138"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "beer brewing tradition",
+                "original_value": "Beer brewing",
+                "Wikidata_ID": "Q869095"
+            },
+            {
+                "originalKey": "smoked beer",
+                "original_value": "Smoked beer",
+                "Wikidata_ID": "Q597787"
+            },
+            {
+                "originalKey": "malt",
+                "original_value": "Malt",
+                "Wikidata_ID": "Q152024"
+            },
+            {
+                "originalKey": "hops",
+                "original_value": "Hops",
+                "Wikidata_ID": "Q3214940"
+            },
+            {
+                "originalKey": "juniper seeds",
+                "original_value": "Juniper",
+                "Wikidata_ID": "Q25662"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "e-commerce",
+                "original_value": "E-commerce",
+                "Wikidata_ID": "Q484847"
+            },
+            {
+                "originalKey": "VC",
+                "original_value": "Venture capital",
+                "Wikidata_ID": "Q219409"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "e-commerce",
+                "original_value": "E-commerce",
+                "Wikidata_ID": "Q484847"
+            },
+            {
+                "originalKey": "New products",
+                "original_value": "Product development",
+                "Wikidata_ID": "Q1395034"
+            },
+            {
+                "originalKey": "New marketing strategies",
+                "original_value": "Marketing strategy",
+                "Wikidata_ID": "Q1363963"
+            },
+            {
+                "originalKey": "Cropland",
+                "original_value": "Cropland",
+                "Wikidata_ID": "Q3395383"
+            },
+            {
+                "originalKey": "Forestry",
+                "original_value": "Forestry",
+                "Wikidata_ID": "Q38112"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "small scale beer brewery",
+                "original_value": "Microbrewery",
+                "Wikidata_ID": "Q5487333"
+            },
+            {
+                "originalKey": "Vinje",
+                "original_value": "Vinje",
+                "Wikidata_ID": "Q2245"
+            }
+        ]
+    }
+]

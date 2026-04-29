@@ -1,0 +1,317 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "ITALY UNIMOL",
+                "original_value": "University of Molise",
+                "Wikidata_ID": "Q1093340"
+            },
+            {
+                "originalKey": "UNIPI",
+                "original_value": "University of Pisa",
+                "Wikidata_ID": "Q645663"
+            },
+            {
+                "originalKey": "Natisone Valley",
+                "original_value": "Natisone Valley",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "cattles breeding",
+                "original_value": "Cattle breeding",
+                "Wikidata_ID": "Q80962"
+            },
+            {
+                "originalKey": "dairy milk production",
+                "original_value": "Dairy farming",
+                "Wikidata_ID": "Q14096331"
+            },
+            {
+                "originalKey": "apple production",
+                "original_value": "Apple production",
+                "Wikidata_ID": "Q89"
+            },
+            {
+                "originalKey": "potatoes",
+                "original_value": "Potato",
+                "Wikidata_ID": "Q10998"
+            },
+            {
+                "originalKey": "onions",
+                "original_value": "Onion",
+                "Wikidata_ID": "Q23485"
+            },
+            {
+                "originalKey": "courgettes",
+                "original_value": "Zucchini",
+                "Wikidata_ID": "Q7533"
+            },
+            {
+                "originalKey": "basil",
+                "original_value": "Basil",
+                "Wikidata_ID": "Q38859"
+            },
+            {
+                "originalKey": "tomatoes",
+                "original_value": "Tomato",
+                "Wikidata_ID": "Q23501"
+            },
+            {
+                "originalKey": "aubergines",
+                "original_value": "Eggplant",
+                "Wikidata_ID": "Q7540"
+            },
+            {
+                "originalKey": "walnuts",
+                "original_value": "Walnut",
+                "Wikidata_ID": "Q208021"
+            },
+            {
+                "originalKey": "peanuts",
+                "original_value": "Peanut",
+                "Wikidata_ID": "Q37383"
+            },
+            {
+                "originalKey": "plums",
+                "original_value": "Plum",
+                "Wikidata_ID": "Q12372598"
+            },
+            {
+                "originalKey": "persimmons",
+                "original_value": "Persimmon",
+                "Wikidata_ID": "Q29526"
+            },
+            {
+                "originalKey": "cereals",
+                "original_value": "Cereals",
+                "Wikidata_ID": "Q12117"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Eastern Alps",
+                "original_value": "Eastern Alps",
+                "Wikidata_ID": "Q63817"
+            },
+            {
+                "originalKey": "Julian Alps",
+                "original_value": "Julian Alps",
+                "Wikidata_ID": "Q119206"
+            },
+            {
+                "originalKey": "Pulfero",
+                "original_value": "Pulfero",
+                "Wikidata_ID": "Q53321"
+            },
+            {
+                "originalKey": "Udine province",
+                "original_value": "Province of Udine",
+                "Wikidata_ID": "Q16294"
+            },
+            {
+                "originalKey": "Slovenia",
+                "original_value": "Slovenia",
+                "Wikidata_ID": "Q215"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "organic farm",
+                "original_value": "Organic farming",
+                "Wikidata_ID": "Q165647"
+            },
+            {
+                "originalKey": "ICEA",
+                "original_value": "Istituto per la Certificazione Etica e Ambientale",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Reg.(UE) n.1151/2012",
+                "original_value": "Regulation (EU) No 1151/2012",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Reg.(UE) n.665/2014",
+                "original_value": "Regulation (EU) No 665/2014",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Mountain Product",
+                "original_value": "Protected designation of origin",
+                "Wikidata_ID": "Q13439060"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "farm",
+                "original_value": "Farm",
+                "Wikidata_ID": "Q131596"
+            },
+            {
+                "originalKey": "family",
+                "original_value": "Family",
+                "Wikidata_ID": "Q8436"
+            },
+            {
+                "originalKey": "value",
+                "original_value": "Value",
+                "Wikidata_ID": "Q5189153"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "VC",
+                "original_value": "Venture_capital",
+                "Wikidata_ID": "Q219409"
+            },
+            {
+                "originalKey": "Traditional",
+                "original_value": "Tradition",
+                "Wikidata_ID": "Q82821"
+            },
+            {
+                "originalKey": "Innovative",
+                "original_value": "Innovation",
+                "Wikidata_ID": "Q174165"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Endogenous and Exogenous",
+                "original_value": "Endogenous growth theory",
+                "Wikidata_ID": "Q576355"
+            },
+            {
+                "originalKey": "ortofruit production",
+                "original_value": "Fruit",
+                "Wikidata_ID": "Q3314483"
+            },
+            {
+                "originalKey": "juice, dried and oiled products, jams and creams",
+                "original_value": "Food processing",
+                "Wikidata_ID": "Q627371"
+            },
+            {
+                "originalKey": "New processes",
+                "original_value": "Process innovation",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Orthofruit",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "Social",
+                "original_value": "Society",
+                "Wikidata_ID": "Q8425"
+            }
+        ]
+    }
+]

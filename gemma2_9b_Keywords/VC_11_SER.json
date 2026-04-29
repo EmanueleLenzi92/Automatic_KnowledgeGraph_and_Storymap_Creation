@@ -1,0 +1,371 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "SERBIA",
+                "original_value": "Serbia",
+                "Wikidata_ID": "Q403"
+            },
+            {
+                "originalKey": "Pirot white cheese in brine",
+                "original_value": "Cheese",
+                "Wikidata_ID": "Q10943"
+            },
+            {
+                "originalKey": "Pirot/Old Mountain area",
+                "original_value": "Pirot",
+                "Wikidata_ID": "Q309343"
+            },
+            {
+                "originalKey": "sheep",
+                "original_value": "Sheep",
+                "Wikidata_ID": "Q7368"
+            },
+            {
+                "originalKey": "cow",
+                "original_value": "Cow",
+                "Wikidata_ID": "Q830"
+            },
+            {
+                "originalKey": "bacija",
+                "original_value": "Pastoralism",
+                "Wikidata_ID": "Q9056738"
+            },
+            {
+                "originalKey": "pasteurised milk",
+                "original_value": "Pasteurization",
+                "Wikidata_ID": "Q58148"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Eastern Serbia - Stara planina (Old mountain) / Rodophy mountains",
+                "original_value": "Stara Planina",
+                "Wikidata_ID": "Q170427"
+            },
+            {
+                "originalKey": "Old Mountain (Stara planina)",
+                "original_value": "Stara Planina",
+                "Wikidata_ID": "Q170427"
+            },
+            {
+                "originalKey": "Balkans",
+                "original_value": "Balkan Peninsula",
+                "Wikidata_ID": "Q23522"
+            },
+            {
+                "originalKey": "red buzzard (Buteo rufinus)",
+                "original_value": "Red-footed Falcon",
+                "Wikidata_ID": "Q179625"
+            },
+            {
+                "originalKey": "field woodpecker (Alauda arvensis)",
+                "original_value": "Wood Lark",
+                "Wikidata_ID": "Q26969"
+            },
+            {
+                "originalKey": "forest snipe (Scolopax rusticola)",
+                "original_value": "Woodcock",
+                "Wikidata_ID": "Q642855"
+            },
+            {
+                "originalKey": "Balkan subspecies of woodpecker (Eremophila alpestris balcanica)",
+                "original_value": "Horned Lark",
+                "Wikidata_ID": "Q207249"
+            },
+            {
+                "originalKey": "Serbian Orthodox churches",
+                "original_value": "Eastern Orthodoxy",
+                "Wikidata_ID": "Q3333484"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Pirot white cheese in brine",
+                "original_value": "Pirot white cheese in brine",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "sheep milk",
+                "original_value": "Sheep's milk",
+                "Wikidata_ID": "Q2736146"
+            },
+            {
+                "originalKey": "cow milk",
+                "original_value": "Cow's milk",
+                "Wikidata_ID": "Q8495"
+            },
+            {
+                "originalKey": "Old mountain",
+                "original_value": "Stara Planina",
+                "Wikidata_ID": "Q170427"
+            },
+            {
+                "originalKey": "Pirot and Karakachan sheep",
+                "original_value": "Pirot sheep",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "rural tourism",
+                "original_value": "Rural tourism",
+                "Wikidata_ID": "Q367125"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "flora and fauna",
+                "original_value": "Flora and fauna",
+                "Wikidata_ID": "Q7239"
+            },
+            {
+                "originalKey": "geological diversity",
+                "original_value": "Geological diversity",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "landforms",
+                "original_value": "Landform",
+                "Wikidata_ID": "Q271669"
+            },
+            {
+                "originalKey": "medieval monasteries",
+                "original_value": "Monastery",
+                "Wikidata_ID": "Q44613"
+            },
+            {
+                "originalKey": "folk architecture",
+                "original_value": "Folk architecture",
+                "Wikidata_ID": "Q930314"
+            },
+            {
+                "originalKey": "cultural and gastronomy heritage",
+                "original_value": "Cultural heritage",
+                "Wikidata_ID": "Q210272"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Bulgaria",
+                "original_value": "Bulgaria",
+                "Wikidata_ID": "Q219"
+            },
+            {
+                "originalKey": "Pirot district",
+                "original_value": "Pirot District",
+                "Wikidata_ID": "Q580069"
+            },
+            {
+                "originalKey": "sheep",
+                "original_value": "Sheep",
+                "Wikidata_ID": "Q7368"
+            },
+            {
+                "originalKey": "cattle",
+                "original_value": "Cattle",
+                "Wikidata_ID": "Q830"
+            },
+            {
+                "originalKey": "shepherds",
+                "original_value": "Shepherd",
+                "Wikidata_ID": "Q81710"
+            },
+            {
+                "originalKey": "cow cheese",
+                "original_value": "Cheese",
+                "Wikidata_ID": "Q10943"
+            },
+            {
+                "originalKey": "Pirot and Karakachan sheep",
+                "original_value": "Karakachan Sheep",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Serbian cities",
+                "original_value": "Serbia",
+                "Wikidata_ID": "Q403"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Dairy school",
+                "original_value": "Agricultural college",
+                "Wikidata_ID": "Q11638004"
+            },
+            {
+                "originalKey": "Online marketing",
+                "original_value": "Online marketing",
+                "Wikidata_ID": "Q624902"
+            },
+            {
+                "originalKey": "Delicatessen stores",
+                "original_value": "Specialty food store",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "CSOs",
+                "original_value": "Civil society organization",
+                "Wikidata_ID": "Q10341430"
+            },
+            {
+                "originalKey": "Restaurants",
+                "original_value": "Restaurant",
+                "Wikidata_ID": "Q11707"
+            },
+            {
+                "originalKey": "Rural tourism",
+                "original_value": "Rural tourism",
+                "Wikidata_ID": "Q367125"
+            },
+            {
+                "originalKey": "Cropland",
+                "original_value": "Cropland",
+                "Wikidata_ID": "Q3395383"
+            },
+            {
+                "originalKey": "Grassland",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            },
+            {
+                "originalKey": "Forestry",
+                "original_value": "Forestry",
+                "Wikidata_ID": "Q38112"
+            },
+            {
+                "originalKey": "Natural land",
+                "original_value": "Land cover",
+                "Wikidata_ID": "Q3001793"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Serbia",
+                "original_value": "Serbia",
+                "Wikidata_ID": "Q403"
+            },
+            {
+                "originalKey": "white cheese in brine",
+                "original_value": "Cheese",
+                "Wikidata_ID": "Q10943"
+            },
+            {
+                "originalKey": "sheep",
+                "original_value": "Sheep",
+                "Wikidata_ID": "Q7368"
+            },
+            {
+                "originalKey": "goat",
+                "original_value": "Goat",
+                "Wikidata_ID": "Q2934"
+            },
+            {
+                "originalKey": "cow",
+                "original_value": "Cow",
+                "Wikidata_ID": "Q830"
+            }
+        ]
+    }
+]

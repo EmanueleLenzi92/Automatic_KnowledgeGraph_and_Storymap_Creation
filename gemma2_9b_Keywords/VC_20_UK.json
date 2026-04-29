@@ -1,0 +1,376 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "SCOTLAND HUTTON",
+                "original_value": "Scotland",
+                "Wikidata_ID": "Q22"
+            },
+            {
+                "originalKey": "Lake District National Park",
+                "original_value": "Lake District National Park",
+                "Wikidata_ID": "Q211778"
+            },
+            {
+                "originalKey": "UNESCO World Heritage Site",
+                "original_value": "World Heritage Sites",
+                "Wikidata_ID": "Q9259"
+            },
+            {
+                "originalKey": "Scafell Pike",
+                "original_value": "Scafell Pike",
+                "Wikidata_ID": "Q1146222"
+            },
+            {
+                "originalKey": "Windermere",
+                "original_value": "Lake Windermere",
+                "Wikidata_ID": "Q390370"
+            },
+            {
+                "originalKey": "Cumbrian economy",
+                "original_value": "Economy of Cumbria",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "North-West England",
+                "original_value": "North West England",
+                "Wikidata_ID": "Q47967"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Cumbria",
+                "original_value": "Cumbria",
+                "Wikidata_ID": "Q23066"
+            },
+            {
+                "originalKey": "South Lakeland",
+                "original_value": "South_Lakeland",
+                "Wikidata_ID": "Q1428514"
+            },
+            {
+                "originalKey": "Lake District National Park",
+                "original_value": "Lake_District_National_Park",
+                "Wikidata_ID": "Q211778"
+            },
+            {
+                "originalKey": "England",
+                "original_value": "England",
+                "Wikidata_ID": "Q21"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "outdoor adventure companies",
+                "original_value": "Adventure tourism",
+                "Wikidata_ID": "Q782762"
+            },
+            {
+                "originalKey": "England's 'outdoor capital'",
+                "original_value": "Lake District National Park",
+                "Wikidata_ID": "Q211778"
+            },
+            {
+                "originalKey": "adrenaline-based experiences",
+                "original_value": "Adventure sports",
+                "Wikidata_ID": "Q309162"
+            },
+            {
+                "originalKey": "mountain areas",
+                "original_value": "Mountain tourism",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "commodification",
+                "original_value": "Commodification",
+                "Wikidata_ID": "Q1780322"
+            },
+            {
+                "originalKey": "tourism",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "corporate team-building",
+                "original_value": "Team building",
+                "Wikidata_ID": "Q1568322"
+            },
+            {
+                "originalKey": "outdoor education",
+                "original_value": "Outdoor education",
+                "Wikidata_ID": "Q1508666"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "peaks",
+                "original_value": "Peak",
+                "Wikidata_ID": "Q1039790"
+            },
+            {
+                "originalKey": "valleys",
+                "original_value": "Valley",
+                "Wikidata_ID": "Q39816"
+            },
+            {
+                "originalKey": "cliffs",
+                "original_value": "Cliff",
+                "Wikidata_ID": "Q107679"
+            },
+            {
+                "originalKey": "gorges",
+                "original_value": "Gorge",
+                "Wikidata_ID": "Q150784"
+            },
+            {
+                "originalKey": "lakes",
+                "original_value": "Lake",
+                "Wikidata_ID": "Q23397"
+            },
+            {
+                "originalKey": "caves",
+                "original_value": "Cave",
+                "Wikidata_ID": "Q35509"
+            },
+            {
+                "originalKey": "scree",
+                "original_value": "Scree",
+                "Wikidata_ID": "Q1133195"
+            },
+            {
+                "originalKey": "scenery",
+                "original_value": "Landscape",
+                "Wikidata_ID": "Q107425"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Carrying capacity",
+                "original_value": "Carrying capacity",
+                "Wikidata_ID": "Q866283"
+            },
+            {
+                "originalKey": "environmental impacts",
+                "original_value": "Environmental impact",
+                "Wikidata_ID": "Q2144359"
+            },
+            {
+                "originalKey": "access",
+                "original_value": "Access control",
+                "Wikidata_ID": "Q228502"
+            },
+            {
+                "originalKey": "private land",
+                "original_value": "Private property",
+                "Wikidata_ID": "Q555911"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "tourism",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "adventure activities",
+                "original_value": "Adventure tourism",
+                "Wikidata_ID": "Q782762"
+            },
+            {
+                "originalKey": "equipment",
+                "original_value": "Equipment",
+                "Wikidata_ID": "Q10273457"
+            },
+            {
+                "originalKey": "knowledge",
+                "original_value": "Knowledge",
+                "Wikidata_ID": "Q9081"
+            },
+            {
+                "originalKey": "New products",
+                "original_value": "Product innovation",
+                "Wikidata_ID": "Q7247768"
+            },
+            {
+                "originalKey": "Forestry",
+                "original_value": "Forestry",
+                "Wikidata_ID": "Q38112"
+            },
+            {
+                "originalKey": "Natural land",
+                "original_value": "Land use",
+                "Wikidata_ID": "Q1165944"
+            },
+            {
+                "originalKey": "Natural",
+                "original_value": "Nature",
+                "Wikidata_ID": "Q7860"
+            },
+            {
+                "originalKey": "cultural",
+                "original_value": "Culture",
+                "Wikidata_ID": "Q11042"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Lochaber",
+                "original_value": "Lochaber",
+                "Wikidata_ID": "Q3181006"
+            },
+            {
+                "originalKey": "Nevis Range",
+                "original_value": "Nevis Range",
+                "Wikidata_ID": "Q2395787"
+            },
+            {
+                "originalKey": "Badenoch and Strathspey",
+                "original_value": "Badenoch and Strathspey",
+                "Wikidata_ID": "Q4840777"
+            },
+            {
+                "originalKey": "Aviemore",
+                "original_value": "Aviemore",
+                "Wikidata_ID": "Q790938"
+            },
+            {
+                "originalKey": "Cairngorm",
+                "original_value": "Cairngorm Mountain",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Perth and Kinross",
+                "original_value": "Perth and Kinross",
+                "Wikidata_ID": "Q207679"
+            },
+            {
+                "originalKey": "Dunkeld",
+                "original_value": "Dunkeld",
+                "Wikidata_ID": "Q1265921"
+            },
+            {
+                "originalKey": "Snowdonia National Park",
+                "original_value": "Snowdonia National Park",
+                "Wikidata_ID": "Q867913"
+            },
+            {
+                "originalKey": "Gwynedd",
+                "original_value": "Gwynedd",
+                "Wikidata_ID": "Q109128"
+            },
+            {
+                "originalKey": "Conwy",
+                "original_value": "Conwy",
+                "Wikidata_ID": "Q634054"
+            }
+        ]
+    }
+]

@@ -1,0 +1,276 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "TURKEY",
+                "original_value": "Turkey",
+                "Wikidata_ID": "Q43"
+            },
+            {
+                "originalKey": "Geographical indications",
+                "original_value": "Geographical indication",
+                "Wikidata_ID": "Q325668"
+            },
+            {
+                "originalKey": "Tariş",
+                "original_value": "Tariş",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Germencik",
+                "original_value": "Germencik",
+                "Wikidata_ID": "Q1004448"
+            },
+            {
+                "originalKey": "Aydın Province",
+                "original_value": "Aydın Province",
+                "Wikidata_ID": "Q79846"
+            },
+            {
+                "originalKey": "Aegean Region",
+                "original_value": "Aegean Region",
+                "Wikidata_ID": "Q155564"
+            },
+            {
+                "originalKey": "Büyük Menderes River",
+                "original_value": "Büyük Menderes River",
+                "Wikidata_ID": "Q211089"
+            },
+            {
+                "originalKey": "Aydın Mountains",
+                "original_value": "Aydın Mountains",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Menteşe Mountains",
+                "original_value": "Menteşe Mountains",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "figs",
+                "original_value": "Fig",
+                "Wikidata_ID": "Q36146"
+            },
+            {
+                "originalKey": "chestnuts",
+                "original_value": "Chestnut",
+                "Wikidata_ID": "Q129324"
+            },
+            {
+                "originalKey": "olives",
+                "original_value": "Olive",
+                "Wikidata_ID": "Q37083"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Aydın fig",
+                "original_value": "Aydın fig",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Sarılop fig",
+                "original_value": "Sarılop fig",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "fig",
+                "original_value": "Fig",
+                "Wikidata_ID": "Q36146"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Aydın/Sarılop fig",
+                "original_value": "Sarılop fig",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "fig cultivation",
+                "original_value": "Fig cultivation",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "North East Aegean region",
+                "original_value": "Aegean Region",
+                "Wikidata_ID": "Q155564"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "High production cost",
+                "original_value": "Production costs",
+                "Wikidata_ID": "Q12154181"
+            },
+            {
+                "originalKey": "disease and pests",
+                "original_value": "Plant disease",
+                "Wikidata_ID": "Q2662845"
+            },
+            {
+                "originalKey": "drought",
+                "original_value": "Drought",
+                "Wikidata_ID": "Q43059"
+            },
+            {
+                "originalKey": "geothermal energy waste",
+                "original_value": "Geothermal power",
+                "Wikidata_ID": "Q3215493"
+            },
+            {
+                "originalKey": "aflatoxin risk",
+                "original_value": "Aflatoxins",
+                "Wikidata_ID": "Q212936"
+            },
+            {
+                "originalKey": "climate change",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "VC (Value Chain)",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Cropland",
+                "original_value": "Cropland",
+                "Wikidata_ID": "Q3395383"
+            },
+            {
+                "originalKey": "Natural land",
+                "original_value": "Land use",
+                "Wikidata_ID": "Q1165944"
+            },
+            {
+                "originalKey": "Natural",
+                "original_value": "Nature",
+                "Wikidata_ID": "Q7860"
+            },
+            {
+                "originalKey": "social",
+                "original_value": "Society",
+                "Wikidata_ID": "Q8425"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "fig",
+                "original_value": "Fig",
+                "Wikidata_ID": "Q36146"
+            },
+            {
+                "originalKey": "Turkey",
+                "original_value": "Turkey",
+                "Wikidata_ID": "Q43"
+            }
+        ]
+    }
+]

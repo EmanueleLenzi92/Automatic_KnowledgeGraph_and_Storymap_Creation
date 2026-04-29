@@ -1,0 +1,276 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "SPAIN ADEGUA",
+                "original_value": "Spain",
+                "Wikidata_ID": "Q29"
+            },
+            {
+                "originalKey": "Basque Country",
+                "original_value": "Basque Country",
+                "Wikidata_ID": "Q3373413"
+            },
+            {
+                "originalKey": "aurochs",
+                "original_value": "Aurochs",
+                "Wikidata_ID": "Q168903"
+            },
+            {
+                "originalKey": "Navarra",
+                "original_value": "Navarre",
+                "Wikidata_ID": "Q4018"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Pyrenees",
+                "original_value": "Pyrénées",
+                "Wikidata_ID": "Q12431"
+            },
+            {
+                "originalKey": "Goizueta",
+                "original_value": "Goizueta",
+                "Wikidata_ID": "Q5577932"
+            },
+            {
+                "originalKey": "Euskalherria",
+                "original_value": "Basque Country",
+                "Wikidata_ID": "Q3373413"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "Province",
+                "original_value": "Province",
+                "Wikidata_ID": "Q34876"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Basque Country",
+                "original_value": "Basque Country",
+                "Wikidata_ID": "Q3373413"
+            },
+            {
+                "originalKey": "France",
+                "original_value": "France",
+                "Wikidata_ID": "Q142"
+            },
+            {
+                "originalKey": "Spain",
+                "original_value": "Spain",
+                "Wikidata_ID": "Q29"
+            },
+            {
+                "originalKey": "FAO Catalog of the United Nations (DAD-IS)",
+                "original_value": "FAO Animal Genetic Resources Database",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Ark of Taste Slow Food",
+                "original_value": "Ark of Taste",
+                "Wikidata_ID": "Q1111382"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "pastures",
+                "original_value": "Pasture",
+                "Wikidata_ID": "Q30121"
+            },
+            {
+                "originalKey": "forests",
+                "original_value": "Forest",
+                "Wikidata_ID": "Q4421"
+            },
+            {
+                "originalKey": "fire prevention",
+                "original_value": "Fire prevention",
+                "Wikidata_ID": "Q5451640"
+            },
+            {
+                "originalKey": "sustainable management of ecosystems",
+                "original_value": "Sustainable ecosystem management",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "breed",
+                "original_value": "Breed",
+                "Wikidata_ID": "Q38829"
+            },
+            {
+                "originalKey": "extinction",
+                "original_value": "Extinction",
+                "Wikidata_ID": "Q123509"
+            },
+            {
+                "originalKey": "agroforestry",
+                "original_value": "Agroforestry",
+                "Wikidata_ID": "Q397350"
+            },
+            {
+                "originalKey": "Asociación de Criadores de Betizu de Navarra- ASBENA",
+                "original_value": "Asociación de Criadores de Betizu de Navarra- ASBENA",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "VC",
+                "original_value": "Venture capital",
+                "Wikidata_ID": "Q219409"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Slow Food movement",
+                "original_value": "Slow Food",
+                "Wikidata_ID": "Q335823"
+            },
+            {
+                "originalKey": "Grassland",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "semi-feral cattle",
+                "original_value": "Semi-feral cattle",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Albera of the Pyrenees",
+                "original_value": "Albera (cattle)",
+                "Wikidata_ID": "Q11954162"
+            },
+            {
+                "originalKey": "Monchina of Cantabria",
+                "original_value": "Monchina",
+                "Wikidata_ID": "Q3320458"
+            },
+            {
+                "originalKey": "Raço di Biòu of the Camargue",
+                "original_value": "Raço di Biòu",
+                "Wikidata_ID": "Q2934636"
+            },
+            {
+                "originalKey": "autochthonous breed",
+                "original_value": "Autochthonous breed",
+                "Wikidata_ID": null
+            }
+        ]
+    }
+]

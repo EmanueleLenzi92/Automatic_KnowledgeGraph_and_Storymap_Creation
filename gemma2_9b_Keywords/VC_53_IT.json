@@ -1,0 +1,257 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "ITALY UNIMOL",
+                "original_value": "University of Molise",
+                "Wikidata_ID": "Q1093340"
+            },
+            {
+                "originalKey": "UNIPI",
+                "original_value": "University of Pisa",
+                "Wikidata_ID": "Q645663"
+            },
+            {
+                "originalKey": "honey from dandelion",
+                "original_value": "Dandelion honey",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "acacia",
+                "original_value": "Acacia",
+                "Wikidata_ID": "Q81666"
+            },
+            {
+                "originalKey": "lime",
+                "original_value": "Lime (fruit)",
+                "Wikidata_ID": "Q13195"
+            },
+            {
+                "originalKey": "chestnut trees",
+                "original_value": "Chestnut",
+                "Wikidata_ID": "Q129324"
+            },
+            {
+                "originalKey": "wildflower honey",
+                "original_value": "Wildflower honey",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "alpine flora",
+                "original_value": "Alpine flora",
+                "Wikidata_ID": "Q4735534"
+            },
+            {
+                "originalKey": "propolis",
+                "original_value": "Propolis",
+                "Wikidata_ID": "Q184398"
+            },
+            {
+                "originalKey": "royal jelly",
+                "original_value": "Royal jelly",
+                "Wikidata_ID": "Q202501"
+            },
+            {
+                "originalKey": "jams",
+                "original_value": "Jam",
+                "Wikidata_ID": "Q74048276"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Southern Alps",
+                "original_value": "Southern Alps",
+                "Wikidata_ID": "Q206650"
+            },
+            {
+                "originalKey": "Brescia Prealps",
+                "original_value": "Brescian Alps",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Muscoline",
+                "original_value": "Muscoline",
+                "Wikidata_ID": "Q105295"
+            },
+            {
+                "originalKey": "Brescia",
+                "original_value": "Brescia",
+                "Wikidata_ID": "Q6221"
+            },
+            {
+                "originalKey": "Lombardy",
+                "original_value": "Lombardy",
+                "Wikidata_ID": "Q1210"
+            },
+            {
+                "originalKey": "Garda lake",
+                "original_value": "Lake Garda",
+                "Wikidata_ID": "Q6414"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Maniva pass",
+                "original_value": "Passo Maniva",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Grandi mieli d Italia",
+                "original_value": "Grandi Miele d'Italia",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "chestnut tree",
+                "original_value": "Chestnut",
+                "Wikidata_ID": "Q129324"
+            },
+            {
+                "originalKey": "wildflowers",
+                "original_value": "Wildflower",
+                "Wikidata_ID": "Q3585615"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "honeys",
+                "original_value": "Honey",
+                "Wikidata_ID": "Q10987"
+            },
+            {
+                "originalKey": "jams",
+                "original_value": "Jam",
+                "Wikidata_ID": "Q74048276"
+            },
+            {
+                "originalKey": "VC",
+                "original_value": "Venture capital",
+                "Wikidata_ID": "Q219409"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "VC (Value Chain)",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Grassland",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            },
+            {
+                "originalKey": "Natural land",
+                "original_value": "Natural environment",
+                "Wikidata_ID": "Q43619"
+            },
+            {
+                "originalKey": "Natural",
+                "original_value": "Nature",
+                "Wikidata_ID": "Q7860"
+            }
+        ]
+    }
+]

@@ -1,0 +1,281 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "TURKEY",
+                "original_value": "Turkey",
+                "Wikidata_ID": "Q43"
+            },
+            {
+                "originalKey": "Geographical indications",
+                "original_value": "Geographical indication",
+                "Wikidata_ID": "Q325668"
+            },
+            {
+                "originalKey": "Köşk",
+                "original_value": "Köşk, Aydın",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Aydın",
+                "original_value": "Aydın Province",
+                "Wikidata_ID": "Q79846"
+            },
+            {
+                "originalKey": "Bozdoğan",
+                "original_value": "Bozdoğan",
+                "Wikidata_ID": "Q896138"
+            },
+            {
+                "originalKey": "Aegean Region",
+                "original_value": "Aegean Region",
+                "Wikidata_ID": "Q155564"
+            },
+            {
+                "originalKey": "Büyük Menderes River",
+                "original_value": "Büyük Menderes River",
+                "Wikidata_ID": "Q211089"
+            },
+            {
+                "originalKey": "Aydın Mountains",
+                "original_value": "Aydın Mountains",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Menteşe Mountains",
+                "original_value": "Menteşe Mountains",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "figs",
+                "original_value": "Fig",
+                "Wikidata_ID": "Q36146"
+            },
+            {
+                "originalKey": "chestnuts",
+                "original_value": "Chestnut",
+                "Wikidata_ID": "Q129324"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "LAU",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Chestnut trees",
+                "original_value": "Chestnut",
+                "Wikidata_ID": "Q129324"
+            },
+            {
+                "originalKey": "Aydın",
+                "original_value": "Aydın Province",
+                "Wikidata_ID": "Q79846"
+            },
+            {
+                "originalKey": "geographical indications",
+                "original_value": "Geographical indication",
+                "Wikidata_ID": "Q325668"
+            },
+            {
+                "originalKey": "pesticide",
+                "original_value": "Pesticide",
+                "Wikidata_ID": "Q131656"
+            },
+            {
+                "originalKey": "artificial fertilizers",
+                "original_value": "Fertilizer",
+                "Wikidata_ID": "Q83323"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "chestnuts",
+                "original_value": "Chestnut",
+                "Wikidata_ID": "Q129324"
+            },
+            {
+                "originalKey": "Aydın Province",
+                "original_value": "Aydın Province",
+                "Wikidata_ID": "Q79846"
+            },
+            {
+                "originalKey": "ferns",
+                "original_value": "Fern",
+                "Wikidata_ID": "Q80005"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Chestnut",
+                "original_value": "Chestnut",
+                "Wikidata_ID": "Q129324"
+            },
+            {
+                "originalKey": "Aydın",
+                "original_value": "Aydın Province",
+                "Wikidata_ID": "Q79846"
+            },
+            {
+                "originalKey": "chestnut blight",
+                "original_value": "Chestnut blight",
+                "Wikidata_ID": "Q1010057"
+            },
+            {
+                "originalKey": "Cryphonectria parasitica",
+                "original_value": "Cryphonectria parasitica",
+                "Wikidata_ID": "Q1010057"
+            },
+            {
+                "originalKey": "Phytophthora cambivora",
+                "original_value": "Phytophthora cambivora",
+                "Wikidata_ID": "Q1152570"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "VC (Value Chain)",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Cropland",
+                "original_value": "Cropland",
+                "Wikidata_ID": "Q3395383"
+            },
+            {
+                "originalKey": "Forestry",
+                "original_value": "Forestry",
+                "Wikidata_ID": "Q38112"
+            },
+            {
+                "originalKey": "Natural and cultural",
+                "original_value": "Cultural heritage",
+                "Wikidata_ID": "Q210272"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Chestnuts",
+                "original_value": "Chestnut",
+                "Wikidata_ID": "Q129324"
+            },
+            {
+                "originalKey": "Castanea sativa",
+                "original_value": "Castanea_sativa",
+                "Wikidata_ID": "Q22699"
+            },
+            {
+                "originalKey": "Turkey",
+                "original_value": "Turkey",
+                "Wikidata_ID": "Q43"
+            },
+            {
+                "originalKey": "FAO",
+                "original_value": "Food_and_Agriculture_Organization_of_the_United_Nations",
+                "Wikidata_ID": "Q82151"
+            }
+        ]
+    }
+]

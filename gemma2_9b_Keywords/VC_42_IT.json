@@ -1,0 +1,336 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "ITALY VINIDEA",
+                "original_value": "Italy",
+                "Wikidata_ID": "Q38"
+            },
+            {
+                "originalKey": "organic vegetables",
+                "original_value": "Organic farming",
+                "Wikidata_ID": "Q165647"
+            },
+            {
+                "originalKey": "blueberry",
+                "original_value": "Blueberry",
+                "Wikidata_ID": "Q13178"
+            },
+            {
+                "originalKey": "strawberry",
+                "original_value": "Strawberry",
+                "Wikidata_ID": "Q13158"
+            },
+            {
+                "originalKey": "raspberry",
+                "original_value": "Raspberry",
+                "Wikidata_ID": "Q13179"
+            },
+            {
+                "originalKey": "hazelnuts",
+                "original_value": "Hazelnut",
+                "Wikidata_ID": "Q578307"
+            },
+            {
+                "originalKey": "organic jams company",
+                "original_value": "Jam",
+                "Wikidata_ID": "Q74048276"
+            },
+            {
+                "originalKey": "beer production",
+                "original_value": "Beer brewing",
+                "Wikidata_ID": "Q869095"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Central Alps",
+                "original_value": "Central Alps",
+                "Wikidata_ID": "Q617164"
+            },
+            {
+                "originalKey": "Roana",
+                "original_value": "Roana",
+                "Wikidata_ID": "Q46844"
+            },
+            {
+                "originalKey": "Asiago plateau",
+                "original_value": "Asiago Plateau",
+                "Wikidata_ID": "Q223019"
+            },
+            {
+                "originalKey": "Pre-Alp",
+                "original_value": "Prealps",
+                "Wikidata_ID": "Q64848883"
+            },
+            {
+                "originalKey": "Vicenza Province",
+                "original_value": "Province of Vicenza",
+                "Wikidata_ID": "Q16316"
+            },
+            {
+                "originalKey": "Brenta",
+                "original_value": "Brenta River",
+                "Wikidata_ID": "Q214551"
+            },
+            {
+                "originalKey": "Astico",
+                "original_value": "Astico River",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Reggenza dei sette Comuni",
+                "original_value": "Seven Municipalities of Asiago",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Private-public partnership",
+                "original_value": "Public–private partnership",
+                "Wikidata_ID": "Q221096"
+            },
+            {
+                "originalKey": "Biodistretto",
+                "original_value": "Biodistrict",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "commons",
+                "original_value": "Commons",
+                "Wikidata_ID": "Q9828451"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "cooperation",
+                "original_value": "Cooperation",
+                "Wikidata_ID": "Q380962"
+            },
+            {
+                "originalKey": "education",
+                "original_value": "Education",
+                "Wikidata_ID": "Q8434"
+            },
+            {
+                "originalKey": "public-private partnership",
+                "original_value": "Public–private partnership",
+                "Wikidata_ID": "Q221096"
+            },
+            {
+                "originalKey": "landscape",
+                "original_value": "Landscape",
+                "Wikidata_ID": "Q107425"
+            },
+            {
+                "originalKey": "pre-alps plateau",
+                "original_value": "Pre-Alps",
+                "Wikidata_ID": "Q64848883"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "social cohesion",
+                "original_value": "Social capital",
+                "Wikidata_ID": "Q214693"
+            },
+            {
+                "originalKey": "depopulation",
+                "original_value": "Depopulation",
+                "Wikidata_ID": "Q284137"
+            },
+            {
+                "originalKey": "agriculture",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Asiago plateau",
+                "original_value": "Asiago Plateau",
+                "Wikidata_ID": "Q223019"
+            },
+            {
+                "originalKey": "commons",
+                "original_value": "Commons",
+                "Wikidata_ID": "Q9828451"
+            },
+            {
+                "originalKey": "organic vegetables",
+                "original_value": "Organic farming",
+                "Wikidata_ID": "Q165647"
+            },
+            {
+                "originalKey": "organic berries",
+                "original_value": "Berry",
+                "Wikidata_ID": "Q16128920"
+            },
+            {
+                "originalKey": "nuts",
+                "original_value": "Nut",
+                "Wikidata_ID": "Q1265417"
+            },
+            {
+                "originalKey": "beer production",
+                "original_value": "Brewing",
+                "Wikidata_ID": "Q869095"
+            },
+            {
+                "originalKey": "climate change",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            },
+            {
+                "originalKey": "skying",
+                "original_value": "Skiing",
+                "Wikidata_ID": "Q130949"
+            },
+            {
+                "originalKey": "Cropland",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "education and care farm",
+                "original_value": "Agritourism",
+                "Wikidata_ID": "Q1956672"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Climate change",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            },
+            {
+                "originalKey": "Organic farming",
+                "original_value": "Organic farming",
+                "Wikidata_ID": "Q165647"
+            },
+            {
+                "originalKey": "Local value chain",
+                "original_value": "Local food system",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Biodistretto altipiano",
+                "original_value": "Biodistretto altipiano",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "AIAB organic district network",
+                "original_value": "Associazione Italiana Agricoltura Biologica",
+                "Wikidata_ID": null
+            }
+        ]
+    }
+]

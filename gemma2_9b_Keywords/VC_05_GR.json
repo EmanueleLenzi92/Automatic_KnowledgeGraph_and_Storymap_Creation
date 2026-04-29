@@ -1,0 +1,266 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "GREECE",
+                "original_value": "Greece",
+                "Wikidata_ID": "Q41"
+            },
+            {
+                "originalKey": "wine cellar",
+                "original_value": "Wine cellar",
+                "Wikidata_ID": "Q22995"
+            },
+            {
+                "originalKey": "sustainable traditional approach",
+                "original_value": "Sustainable agriculture",
+                "Wikidata_ID": "Q2751054"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "GIOUCHTAS",
+                "original_value": "Mount Giouchtas",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "PEZA",
+                "original_value": "Peza Plateau",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Idi or Psiloritis range",
+                "original_value": "Psiloritis",
+                "Wikidata_ID": "Q83659"
+            },
+            {
+                "originalKey": "Lefka Ori range",
+                "original_value": "White Mountains",
+                "Wikidata_ID": "Q16119733"
+            },
+            {
+                "originalKey": "Heraklion",
+                "original_value": "Heraklion",
+                "Wikidata_ID": "Q160544"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "PDO Peza zone",
+                "original_value": "PDO Peza",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Kotsifali",
+                "original_value": "Kotsifali",
+                "Wikidata_ID": "Q1785444"
+            },
+            {
+                "originalKey": "Mandilaria",
+                "original_value": "Mandilaria",
+                "Wikidata_ID": "Q384968"
+            },
+            {
+                "originalKey": "Vilana",
+                "original_value": "Vilana",
+                "Wikidata_ID": "Q7930068"
+            },
+            {
+                "originalKey": "Crete",
+                "original_value": "Crete",
+                "Wikidata_ID": "Q34374"
+            },
+            {
+                "originalKey": "Heraklion district",
+                "original_value": "Heraklion Prefecture",
+                "Wikidata_ID": "Q19896769"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "stremmas",
+                "original_value": "Vineyard",
+                "Wikidata_ID": "Q22715"
+            },
+            {
+                "originalKey": "VQPRD",
+                "original_value": "Vin de Qualité Produite dans une Région Déterminée",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "table wines",
+                "original_value": "Table wine",
+                "Wikidata_ID": "Q1513599"
+            },
+            {
+                "originalKey": "raisins and table grapes",
+                "original_value": "Grape",
+                "Wikidata_ID": "Q10978"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "farmers' co-operative",
+                "original_value": "Farmers' cooperative",
+                "Wikidata_ID": "Q2996615"
+            },
+            {
+                "originalKey": "wine production",
+                "original_value": "Winemaking",
+                "Wikidata_ID": "Q213376"
+            },
+            {
+                "originalKey": "climate change",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "natural products",
+                "original_value": "Natural product",
+                "Wikidata_ID": "Q901227"
+            },
+            {
+                "originalKey": "aseptic package",
+                "original_value": "Aseptic packaging",
+                "Wikidata_ID": "Q4071230"
+            },
+            {
+                "originalKey": "Tetra Pak",
+                "original_value": "Tetra Pak",
+                "Wikidata_ID": "Q659200"
+            },
+            {
+                "originalKey": "bag-in-box",
+                "original_value": "Bag-in-box",
+                "Wikidata_ID": "Q799810"
+            },
+            {
+                "originalKey": "Cropland",
+                "original_value": "Cropland",
+                "Wikidata_ID": "Q3395383"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Crete",
+                "original_value": "Crete",
+                "Wikidata_ID": "Q34374"
+            },
+            {
+                "originalKey": "MRL - NUTS3",
+                "original_value": "Nomenclature of territorial units for statistics",
+                "Wikidata_ID": "Q193083"
+            }
+        ]
+    }
+]

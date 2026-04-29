@@ -1,0 +1,321 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "SERBIA",
+                "original_value": "Serbia",
+                "Wikidata_ID": "Q403"
+            },
+            {
+                "originalKey": "Mountain trout",
+                "original_value": "Trout",
+                "Wikidata_ID": "Q2258881"
+            },
+            {
+                "originalKey": "HORECA sector",
+                "original_value": "HoReCa",
+                "Wikidata_ID": "Q1495452"
+            },
+            {
+                "originalKey": "Bajina Basta",
+                "original_value": "Bajina Bašta",
+                "Wikidata_ID": "Q804149"
+            },
+            {
+                "originalKey": "Drina river watershead",
+                "original_value": "Drina River",
+                "Wikidata_ID": "Q186901"
+            },
+            {
+                "originalKey": "Bosnia and Hercegovina",
+                "original_value": "Bosnia and Herzegovina",
+                "Wikidata_ID": "Q225"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Western Serbia",
+                "original_value": "Western Serbia",
+                "Wikidata_ID": "Q25469402"
+            },
+            {
+                "originalKey": "Dinaric Alps",
+                "original_value": "Dinaric Alps",
+                "Wikidata_ID": "Q189915"
+            },
+            {
+                "originalKey": "mountain Tara",
+                "original_value": "Tara National Park",
+                "Wikidata_ID": "Q12759913"
+            },
+            {
+                "originalKey": "Rainbow trout",
+                "original_value": "Rainbow trout",
+                "Wikidata_ID": "Q187986"
+            },
+            {
+                "originalKey": "California trout",
+                "original_value": "California golden trout",
+                "Wikidata_ID": "Q1535697"
+            },
+            {
+                "originalKey": "Western Balkans",
+                "original_value": "Western Balkans",
+                "Wikidata_ID": "Q23522"
+            },
+            {
+                "originalKey": "HORECA",
+                "original_value": "HoReCa",
+                "Wikidata_ID": "Q1495452"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            },
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "fresh water trout",
+                "original_value": "Trout",
+                "Wikidata_ID": "Q2258881"
+            },
+            {
+                "originalKey": "HORECA",
+                "original_value": "HoReCa",
+                "Wikidata_ID": "Q1495452"
+            },
+            {
+                "originalKey": "fish consumption",
+                "original_value": "Fish consumption",
+                "Wikidata_ID": "Q600396"
+            },
+            {
+                "originalKey": "mountain trout",
+                "original_value": "Trout",
+                "Wikidata_ID": "Q2258881"
+            },
+            {
+                "originalKey": "organic",
+                "original_value": "Organic farming",
+                "Wikidata_ID": "Q165647"
+            },
+            {
+                "originalKey": "tourism",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "sport trout fishery",
+                "original_value": "Trout fishing",
+                "Wikidata_ID": "Q2258881"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "mountain water systems",
+                "original_value": "Watershed",
+                "Wikidata_ID": "Q4018542"
+            },
+            {
+                "originalKey": "small hydro power plants",
+                "original_value": "Run-of-river hydropower",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "fish ponds",
+                "original_value": "Fish farming",
+                "Wikidata_ID": "Q209894"
+            },
+            {
+                "originalKey": "cross border water management",
+                "original_value": "Transboundary water resources",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "mountain streams",
+                "original_value": "Mountain stream",
+                "Wikidata_ID": "Q2570370"
+            },
+            {
+                "originalKey": "small hydro power plants",
+                "original_value": "Run-of-river hydroelectric power station",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "fish production",
+                "original_value": "Aquaculture",
+                "Wikidata_ID": "Q188989"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "trout production",
+                "original_value": "Trout farming",
+                "Wikidata_ID": "Q626242"
+            },
+            {
+                "originalKey": "invasive trout species",
+                "original_value": "Invasive species",
+                "Wikidata_ID": "Q183368"
+            },
+            {
+                "originalKey": "organic production",
+                "original_value": "Organic farming",
+                "Wikidata_ID": "Q165647"
+            },
+            {
+                "originalKey": "tourism",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "water management",
+                "original_value": "Water management",
+                "Wikidata_ID": "Q1049799"
+            },
+            {
+                "originalKey": "agroecological production",
+                "original_value": "Agroecology",
+                "Wikidata_ID": "Q396338"
+            },
+            {
+                "originalKey": "GI protection",
+                "original_value": "Geographical indication",
+                "Wikidata_ID": "Q325668"
+            },
+            {
+                "originalKey": "e-commerce",
+                "original_value": "E-commerce",
+                "Wikidata_ID": "Q484847"
+            },
+            {
+                "originalKey": "forestry",
+                "original_value": "Forestry",
+                "Wikidata_ID": "Q38112"
+            },
+            {
+                "originalKey": "Natural land",
+                "original_value": "Land use",
+                "Wikidata_ID": "Q1165944"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Montenegro",
+                "original_value": "Montenegro",
+                "Wikidata_ID": "Q236"
+            },
+            {
+                "originalKey": "Bosnia and Hercegovina",
+                "original_value": "Bosnia and Herzegovina",
+                "Wikidata_ID": "Q225"
+            },
+            {
+                "originalKey": "Western Balkans",
+                "original_value": "Western Balkans",
+                "Wikidata_ID": "Q23522"
+            }
+        ]
+    }
+]

@@ -1,0 +1,267 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "HUNGARY",
+                "original_value": "Hungary",
+                "Wikidata_ID": "Q28"
+            },
+            {
+                "originalKey": "VC (Value Chain)",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Internet",
+                "original_value": "Internet",
+                "Wikidata_ID": "Q75"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Transdanubian mountains",
+                "original_value": "Transdanubian Mountains",
+                "Wikidata_ID": "Q911639"
+            },
+            {
+                "originalKey": "Szentantalfa",
+                "original_value": "Szentantalfa",
+                "Wikidata_ID": "Q1089644"
+            },
+            {
+                "originalKey": "Veszprém county",
+                "original_value": "Veszprém County",
+                "Wikidata_ID": "Q188890"
+            },
+            {
+                "originalKey": "Balatonfüred district",
+                "original_value": "Balatonfüred District",
+                "Wikidata_ID": "Q3030968"
+            },
+            {
+                "originalKey": "Veszprém",
+                "original_value": "Veszprém",
+                "Wikidata_ID": "Q146317"
+            },
+            {
+                "originalKey": "Nazarene",
+                "original_value": "Nazarenes",
+                "Wikidata_ID": "Q415166"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Small family wineries",
+                "original_value": "Family winery",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "organic",
+                "original_value": "Organic wine",
+                "Wikidata_ID": "Q176393"
+            },
+            {
+                "originalKey": "wine route",
+                "original_value": "Wine tourism",
+                "Wikidata_ID": "Q2180552"
+            },
+            {
+                "originalKey": "wine tastings/dinners",
+                "original_value": "Wine tasting",
+                "Wikidata_ID": "Q2166448"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "wine tours",
+                "original_value": "Wine tourism",
+                "Wikidata_ID": "Q2180552"
+            },
+            {
+                "originalKey": "wine tastings",
+                "original_value": "Wine tasting",
+                "Wikidata_ID": "Q2166448"
+            },
+            {
+                "originalKey": "viticulture",
+                "original_value": "Viticulture",
+                "Wikidata_ID": "Q253140"
+            },
+            {
+                "originalKey": "winemaking",
+                "original_value": "Winemaking",
+                "Wikidata_ID": "Q213376"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Climate change",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            },
+            {
+                "originalKey": "COVID",
+                "original_value": "COVID-19 pandemic",
+                "Wikidata_ID": "Q81068910"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "viticulture",
+                "original_value": "Viticulture",
+                "Wikidata_ID": "Q253140"
+            },
+            {
+                "originalKey": "winemaking",
+                "original_value": "Winemaking",
+                "Wikidata_ID": "Q213376"
+            },
+            {
+                "originalKey": "Internet",
+                "original_value": "Internet",
+                "Wikidata_ID": "Q75"
+            },
+            {
+                "originalKey": "Co-opeation",
+                "original_value": "Cooperation",
+                "Wikidata_ID": "Q380962"
+            },
+            {
+                "originalKey": "New marketing strategies",
+                "original_value": "Marketing strategy",
+                "Wikidata_ID": "Q1363963"
+            },
+            {
+                "originalKey": "New governance systems",
+                "original_value": "Governance",
+                "Wikidata_ID": "Q1553864"
+            },
+            {
+                "originalKey": "Cropland",
+                "original_value": "Cropland",
+                "Wikidata_ID": "Q3395383"
+            },
+            {
+                "originalKey": "Natural",
+                "original_value": "Nature",
+                "Wikidata_ID": "Q7860"
+            },
+            {
+                "originalKey": "social",
+                "original_value": "Society",
+                "Wikidata_ID": "Q8425"
+            },
+            {
+                "originalKey": "cultural",
+                "original_value": "Culture",
+                "Wikidata_ID": "Q11042"
+            }
+        ]
+    }
+]

@@ -1,0 +1,271 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "SPAIN",
+                "original_value": "Spain",
+                "Wikidata_ID": "Q29"
+            },
+            {
+                "originalKey": "Grazalema",
+                "original_value": "Grazalema",
+                "Wikidata_ID": "Q832949"
+            },
+            {
+                "originalKey": "synthetic materials",
+                "original_value": "Synthetic fiber",
+                "Wikidata_ID": "Q5856"
+            },
+            {
+                "originalKey": "USA",
+                "original_value": "United States",
+                "Wikidata_ID": "Q30"
+            },
+            {
+                "originalKey": "Japan",
+                "original_value": "Japan",
+                "Wikidata_ID": "Q17"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Betic Systems",
+                "original_value": "Betic Cordillera",
+                "Wikidata_ID": "Q831469"
+            },
+            {
+                "originalKey": "Grazalema",
+                "original_value": "Grazalema",
+                "Wikidata_ID": "Q832949"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Merino sheep wool",
+                "original_value": "Merino wool",
+                "Wikidata_ID": "Q651765"
+            },
+            {
+                "originalKey": "blankets",
+                "original_value": "Blanket",
+                "Wikidata_ID": "Q5852"
+            },
+            {
+                "originalKey": "scarves",
+                "original_value": "Scarf",
+                "Wikidata_ID": "Q191022"
+            },
+            {
+                "originalKey": "textile garments",
+                "original_value": "Textile",
+                "Wikidata_ID": "Q28823"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "virgin merino sheep's wool",
+                "original_value": "Merino wool",
+                "Wikidata_ID": "Q651765"
+            },
+            {
+                "originalKey": "washing and spinning",
+                "original_value": "Wool processing",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "weaving",
+                "original_value": "Weaving",
+                "Wikidata_ID": "Q192296"
+            },
+            {
+                "originalKey": "finishing phase activity",
+                "original_value": "Textile finishing",
+                "Wikidata_ID": "Q1584291"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "textile industry",
+                "original_value": "Textile industry",
+                "Wikidata_ID": "Q607081"
+            },
+            {
+                "originalKey": "economic crisis of 2008",
+                "original_value": "Global Financial Crisis",
+                "Wikidata_ID": "Q896666"
+            },
+            {
+                "originalKey": "craftsmanship",
+                "original_value": "Craftsmanship",
+                "Wikidata_ID": "Q8035029"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "innovation",
+                "original_value": "Innovation",
+                "Wikidata_ID": "Q174165"
+            },
+            {
+                "originalKey": "products",
+                "original_value": "Product",
+                "Wikidata_ID": "Q1796457"
+            },
+            {
+                "originalKey": "customization",
+                "original_value": "Customization",
+                "Wikidata_ID": "Q1146269"
+            },
+            {
+                "originalKey": "designs",
+                "original_value": "Design",
+                "Wikidata_ID": "Q82604"
+            },
+            {
+                "originalKey": "online sales platform",
+                "original_value": "E-commerce",
+                "Wikidata_ID": "Q484847"
+            },
+            {
+                "originalKey": "New products",
+                "original_value": "Product development",
+                "Wikidata_ID": "Q1395034"
+            },
+            {
+                "originalKey": "New marketing strategies",
+                "original_value": "Marketing strategy",
+                "Wikidata_ID": "Q1363963"
+            },
+            {
+                "originalKey": "Sheep wool",
+                "original_value": "Wool",
+                "Wikidata_ID": "Q42329"
+            },
+            {
+                "originalKey": "Social and cultural",
+                "original_value": "Culture",
+                "Wikidata_ID": "Q11042"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Serra da Estrela",
+                "original_value": "Serra_da_Estrela",
+                "Wikidata_ID": "Q738004"
+            },
+            {
+                "originalKey": "Ötztal",
+                "original_value": "Ötztal",
+                "Wikidata_ID": "Q307456"
+            }
+        ]
+    }
+]

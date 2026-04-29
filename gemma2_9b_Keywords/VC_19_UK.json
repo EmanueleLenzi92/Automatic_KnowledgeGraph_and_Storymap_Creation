@@ -1,0 +1,361 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "SCOTLAND HUTTON",
+                "original_value": "Scotland",
+                "Wikidata_ID": "Q22"
+            },
+            {
+                "originalKey": "Scotch Whisky",
+                "original_value": "Scotch whisky",
+                "Wikidata_ID": "Q382947"
+            },
+            {
+                "originalKey": "Badenoch and Strathspey",
+                "original_value": "Badenoch and Strathspey",
+                "Wikidata_ID": "Q4840777"
+            },
+            {
+                "originalKey": "Malt Whisky Trail",
+                "original_value": "Speyside whisky region",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Speyside",
+                "original_value": "Speyside whisky region",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Highlands and Islands",
+                "original_value": "Highlands and Islands",
+                "Wikidata_ID": "Q729025"
+            },
+            {
+                "originalKey": "Badenoch and Strathspey",
+                "original_value": "Badenoch and Strathspey",
+                "Wikidata_ID": "Q4840777"
+            },
+            {
+                "originalKey": "Cairngorm mountains",
+                "original_value": "Cairngorms",
+                "Wikidata_ID": "Q747064"
+            },
+            {
+                "originalKey": "A9 road",
+                "original_value": "A9 road",
+                "Wikidata_ID": "Q2872941"
+            },
+            {
+                "originalKey": "Cairngorms National Park",
+                "original_value": "Cairngorms National Park",
+                "Wikidata_ID": "Q1025953"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Scotch Whisky",
+                "original_value": "Scotch whisky",
+                "Wikidata_ID": "Q382947"
+            },
+            {
+                "originalKey": "PDO status",
+                "original_value": "Protected designation of origin",
+                "Wikidata_ID": "Q13439060"
+            },
+            {
+                "originalKey": "GVA",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "net-zero emmissions",
+                "original_value": "Net zero",
+                "Wikidata_ID": "Q121734997"
+            },
+            {
+                "originalKey": "whisky distilleries",
+                "original_value": "Whisky distillery",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "whisky trail",
+                "original_value": "Whiskey trail",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "food and drink tourism",
+                "original_value": "Food tourism",
+                "Wikidata_ID": "Q4134126"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "clean water",
+                "original_value": "Water",
+                "Wikidata_ID": "Q283"
+            },
+            {
+                "originalKey": "peat",
+                "original_value": "Peat",
+                "Wikidata_ID": "Q184624"
+            },
+            {
+                "originalKey": "barley",
+                "original_value": "Barley",
+                "Wikidata_ID": "Q11577"
+            },
+            {
+                "originalKey": "whisky distilleries",
+                "original_value": "Whisky distillery",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "tourism",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "whisky",
+                "original_value": "Whiskey",
+                "Wikidata_ID": "Q281"
+            },
+            {
+                "originalKey": "Scotland",
+                "original_value": "Scotland",
+                "Wikidata_ID": "Q22"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "climate change",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            },
+            {
+                "originalKey": "BREXIT",
+                "original_value": "Brexit",
+                "Wikidata_ID": "Q7888194"
+            },
+            {
+                "originalKey": "COVID",
+                "original_value": "COVID-19 pandemic",
+                "Wikidata_ID": "Q81068910"
+            },
+            {
+                "originalKey": "whisky industry",
+                "original_value": "Whisky",
+                "Wikidata_ID": "Q281"
+            },
+            {
+                "originalKey": "net-zero",
+                "original_value": "Net-zero emissions",
+                "Wikidata_ID": "Q121734997"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "tourism",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "New products",
+                "original_value": "Product development",
+                "Wikidata_ID": "Q1395034"
+            },
+            {
+                "originalKey": "Cropland",
+                "original_value": "Cropland",
+                "Wikidata_ID": "Q3395383"
+            },
+            {
+                "originalKey": "Natural land",
+                "original_value": "Land use",
+                "Wikidata_ID": "Q1165944"
+            },
+            {
+                "originalKey": "clean water",
+                "original_value": "Water resources",
+                "Wikidata_ID": "Q1049799"
+            },
+            {
+                "originalKey": "Natural",
+                "original_value": "Nature",
+                "Wikidata_ID": "Q7860"
+            },
+            {
+                "originalKey": "social",
+                "original_value": "Society",
+                "Wikidata_ID": "Q8425"
+            },
+            {
+                "originalKey": "cultural",
+                "original_value": "Culture",
+                "Wikidata_ID": "Q11042"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Whisky VCs",
+                "original_value": "Whisky",
+                "Wikidata_ID": "Q281"
+            },
+            {
+                "originalKey": "tourism/ experience VCs",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "highland cattle",
+                "original_value": "Highland cattle",
+                "Wikidata_ID": "Q58903"
+            },
+            {
+                "originalKey": "hillwalking",
+                "original_value": "Hillwalking",
+                "Wikidata_ID": "Q11347618"
+            },
+            {
+                "originalKey": "agritousim",
+                "original_value": "Agritourism",
+                "Wikidata_ID": "Q1956672"
+            },
+            {
+                "originalKey": "Scotch Whisky",
+                "original_value": "Scotch whisky",
+                "Wikidata_ID": "Q382947"
+            },
+            {
+                "originalKey": "Skye and Lochalsh",
+                "original_value": "Isle of Skye",
+                "Wikidata_ID": "Q107393"
+            },
+            {
+                "originalKey": "West Moray",
+                "original_value": "Moray",
+                "Wikidata_ID": "Q211106"
+            },
+            {
+                "originalKey": "Argyll and Bute Islands LAU1 areas",
+                "original_value": "Argyll and Bute",
+                "Wikidata_ID": "Q202174"
+            },
+            {
+                "originalKey": "Bushmills Whiskey",
+                "original_value": "Bushmills Irish Whiskey",
+                "Wikidata_ID": null
+            }
+        ]
+    }
+]

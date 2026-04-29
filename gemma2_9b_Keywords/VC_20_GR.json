@@ -1,0 +1,246 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "GREECE",
+                "original_value": "Greece",
+                "Wikidata_ID": "Q41"
+            },
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "cooperative",
+                "original_value": "Cooperative",
+                "Wikidata_ID": "Q4539"
+            },
+            {
+                "originalKey": "potatoes",
+                "original_value": "Potato",
+                "Wikidata_ID": "Q10998"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Mountains Orvilos",
+                "original_value": "Orvilos Mountains",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Vrontou",
+                "original_value": "Mount Vrontou",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Falakro",
+                "original_value": "Mount Falakro",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "KATO NEVROKOPI",
+                "original_value": "Kato Nevrokopi",
+                "Wikidata_ID": "Q1810375"
+            },
+            {
+                "originalKey": "Drama",
+                "original_value": "Drama, Greece",
+                "Wikidata_ID": "Q212841"
+            },
+            {
+                "originalKey": "Salonika",
+                "original_value": "Thessaloniki",
+                "Wikidata_ID": "Q17151"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Kato Nevrokopi",
+                "original_value": "Kato Nevrokopi",
+                "Wikidata_ID": "Q1810375"
+            },
+            {
+                "originalKey": "Prefecture of Drama",
+                "original_value": "Prefecture of Drama",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Eastern Macedonia",
+                "original_value": "East Macedonia and Thrace",
+                "Wikidata_ID": "Q171314"
+            },
+            {
+                "originalKey": "PGI",
+                "original_value": "Protected Geographical Indication",
+                "Wikidata_ID": "Q363268"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "potato",
+                "original_value": "Potato",
+                "Wikidata_ID": "Q10998"
+            },
+            {
+                "originalKey": "climate",
+                "original_value": "Climate",
+                "Wikidata_ID": "Q7937"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "continental climate",
+                "original_value": "Continental climate",
+                "Wikidata_ID": "Q185005"
+            },
+            {
+                "originalKey": null,
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            },
+            {
+                "originalKey": "potatoes",
+                "original_value": "Potato",
+                "Wikidata_ID": "Q10998"
+            },
+            {
+                "originalKey": "Greece",
+                "original_value": "Greece",
+                "Wikidata_ID": "Q41"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "New marketing strategies",
+                "original_value": "Marketing strategy",
+                "Wikidata_ID": "Q1363963"
+            },
+            {
+                "originalKey": "Cropland",
+                "original_value": "Cropland",
+                "Wikidata_ID": "Q3395383"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Lassithi plateau",
+                "original_value": "Lasithi Plateau",
+                "Wikidata_ID": "Q1806607"
+            },
+            {
+                "originalKey": "Crete",
+                "original_value": "Crete",
+                "Wikidata_ID": "Q34374"
+            }
+        ]
+    }
+]

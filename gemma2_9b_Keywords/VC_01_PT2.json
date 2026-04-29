@@ -1,0 +1,241 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "PORTUGAL ESTRELA",
+                "original_value": "Portugal",
+                "Wikidata_ID": "Q45"
+            },
+            {
+                "originalKey": "Mineral Water",
+                "original_value": "Mineral water",
+                "Wikidata_ID": "Q178921"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Cordilheira Central",
+                "original_value": "Serra da Estrela",
+                "Wikidata_ID": "Q738004"
+            },
+            {
+                "originalKey": "Manteigas",
+                "original_value": "Manteigas",
+                "Wikidata_ID": "Q986093"
+            },
+            {
+                "originalKey": "Zêzere Glacier Valley",
+                "original_value": "Zêzere River",
+                "Wikidata_ID": "Q15671"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "mineral water",
+                "original_value": "Mineral water",
+                "Wikidata_ID": "Q178921"
+            },
+            {
+                "originalKey": "recycled plastic",
+                "original_value": "Recycled plastic",
+                "Wikidata_ID": "Q1194111"
+            },
+            {
+                "originalKey": "Mountain areas",
+                "original_value": "Mountains",
+                "Wikidata_ID": "Q8502"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Mineral Water",
+                "original_value": "Mineral water",
+                "Wikidata_ID": "Q178921"
+            },
+            {
+                "originalKey": "silica",
+                "original_value": "Silica",
+                "Wikidata_ID": "Q116269"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Mineral Water",
+                "original_value": "Mineral water",
+                "Wikidata_ID": "Q178921"
+            },
+            {
+                "originalKey": "VC",
+                "original_value": "Venture capital",
+                "Wikidata_ID": "Q219409"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Mineral water",
+                "original_value": "Mineral water",
+                "Wikidata_ID": "Q178921"
+            },
+            {
+                "originalKey": "RPET",
+                "original_value": "Polyethylene terephthalate",
+                "Wikidata_ID": "Q145863"
+            },
+            {
+                "originalKey": "Package material",
+                "original_value": "Packaging",
+                "Wikidata_ID": "Q207822"
+            },
+            {
+                "originalKey": "Natural",
+                "original_value": "Nature",
+                "Wikidata_ID": "Q7860"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Serra da Estrela",
+                "original_value": "Serra_da_Estrela",
+                "Wikidata_ID": "Q738004"
+            },
+            {
+                "originalKey": "Rio Mondego",
+                "original_value": "Rio_Mondego",
+                "Wikidata_ID": "Q15656"
+            },
+            {
+                "originalKey": "Rio Zêzere",
+                "original_value": "Rio_Zêzere",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Rio Alva",
+                "original_value": "Rio_Alva",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Rio Alvôco",
+                "original_value": "Rio_Alvôco",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Tagus",
+                "original_value": "Tagus",
+                "Wikidata_ID": "Q14294"
+            },
+            {
+                "originalKey": "Mondego",
+                "original_value": "Mondego",
+                "Wikidata_ID": "Q1178460"
+            }
+        ]
+    }
+]

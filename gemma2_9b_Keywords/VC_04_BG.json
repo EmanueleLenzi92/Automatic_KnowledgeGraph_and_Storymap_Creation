@@ -1,0 +1,272 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "BULGARIA",
+                "original_value": "Bulgaria",
+                "Wikidata_ID": "Q219"
+            },
+            {
+                "originalKey": "EU-funded rural development policy",
+                "original_value": "Common Agricultural Policy",
+                "Wikidata_ID": "Q220687"
+            },
+            {
+                "originalKey": "HNV grasslands",
+                "original_value": "High Nature Value farmland",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Bulgarian Rural Development Programmes",
+                "original_value": "Rural development in Bulgaria",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Western Stara Planina",
+                "original_value": "Stara Planina",
+                "Wikidata_ID": "Q170427"
+            },
+            {
+                "originalKey": "Chiprovtsi Municipality",
+                "original_value": "Chiprovtsi",
+                "Wikidata_ID": "Q405361"
+            },
+            {
+                "originalKey": "Montana Province",
+                "original_value": "Montana Province, Bulgaria",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Danube River",
+                "original_value": "Danube",
+                "Wikidata_ID": "Q1653"
+            },
+            {
+                "originalKey": "Western Planina Stara mountain range",
+                "original_value": "Stara Planina",
+                "Wikidata_ID": "Q170427"
+            },
+            {
+                "originalKey": "Bulgarian border with Serbia",
+                "original_value": "Bulgaria–Serbia border",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "semi-natural grasslands",
+                "original_value": "Semi-natural grassland",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "pastures and meadows",
+                "original_value": "Pasture",
+                "Wikidata_ID": "Q30121"
+            },
+            {
+                "originalKey": "mixed cropping systems",
+                "original_value": "Mixed cropping",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "high biodiversity",
+                "original_value": "Biodiversity",
+                "Wikidata_ID": "Q47041"
+            },
+            {
+                "originalKey": "landscape value",
+                "original_value": "Landscape ecology",
+                "Wikidata_ID": "Q738011"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Utilised Agricultural Area (UAA)",
+                "original_value": "Agricultural land",
+                "Wikidata_ID": "Q3395383"
+            },
+            {
+                "originalKey": "pastures and meadows",
+                "original_value": "Pasture",
+                "Wikidata_ID": "Q30121"
+            },
+            {
+                "originalKey": "common grasslands",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            },
+            {
+                "originalKey": "High Nature Value",
+                "original_value": "High Nature Value farmland",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Natura 2000",
+                "original_value": "Natura 2000",
+                "Wikidata_ID": "Q503021"
+            },
+            {
+                "originalKey": "SPAs",
+                "original_value": "Special Protection Area",
+                "Wikidata_ID": "Q2463705"
+            },
+            {
+                "originalKey": "pSCI",
+                "original_value": "Protected Site of Community Importance",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Depopulation",
+                "original_value": "Depopulation",
+                "Wikidata_ID": "Q284137"
+            },
+            {
+                "originalKey": "livestock breeding",
+                "original_value": "Livestock breeding",
+                "Wikidata_ID": "Q80962"
+            },
+            {
+                "originalKey": "grasslands",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            },
+            {
+                "originalKey": "scrub encroachment",
+                "original_value": "Scrubland",
+                "Wikidata_ID": "Q879641"
+            },
+            {
+                "originalKey": "habitats",
+                "original_value": "Habitat",
+                "Wikidata_ID": "Q52105"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "VC",
+                "original_value": "Venture capital",
+                "Wikidata_ID": "Q219409"
+            },
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Grassland",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            },
+            {
+                "originalKey": "Natural",
+                "original_value": "Nature",
+                "Wikidata_ID": "Q7860"
+            }
+        ]
+    }
+]

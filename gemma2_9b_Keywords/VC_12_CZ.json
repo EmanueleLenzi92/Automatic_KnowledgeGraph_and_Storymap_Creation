@@ -1,0 +1,321 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "CZECH REPUBLIC",
+                "original_value": "Czech Republic",
+                "Wikidata_ID": "Q213"
+            },
+            {
+                "originalKey": "France",
+                "original_value": "France",
+                "Wikidata_ID": "Q142"
+            },
+            {
+                "originalKey": "Spain",
+                "original_value": "Spain",
+                "Wikidata_ID": "Q29"
+            },
+            {
+                "originalKey": "Scotlad",
+                "original_value": "Scotland",
+                "Wikidata_ID": "Q22"
+            },
+            {
+                "originalKey": "Ireland",
+                "original_value": "Ireland",
+                "Wikidata_ID": "Q22890"
+            },
+            {
+                "originalKey": "Jeseniky mountain",
+                "original_value": "Jeseníky Mountains",
+                "Wikidata_ID": "Q280987"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Jeseniky mountains",
+                "original_value": "Jeseníky Mountains",
+                "Wikidata_ID": "Q280987"
+            },
+            {
+                "originalKey": "LAU 1 Šumperk",
+                "original_value": "Šumperk District",
+                "Wikidata_ID": "Q838335"
+            },
+            {
+                "originalKey": "Mountain Reference Landscape (LAU 1 - Vsetín)",
+                "original_value": "Vsetín District",
+                "Wikidata_ID": "Q852541"
+            },
+            {
+                "originalKey": "Czech Republic",
+                "original_value": "Czech Republic",
+                "Wikidata_ID": "Q213"
+            },
+            {
+                "originalKey": "perennial grassland",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            },
+            {
+                "originalKey": "sheep",
+                "original_value": "Sheep",
+                "Wikidata_ID": "Q7368"
+            },
+            {
+                "originalKey": "cattle",
+                "original_value": "Cattle",
+                "Wikidata_ID": "Q830"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Jeseniky mountains",
+                "original_value": "Jeseníky Mountains",
+                "Wikidata_ID": "Q280987"
+            },
+            {
+                "originalKey": "French",
+                "original_value": "France",
+                "Wikidata_ID": "Q142"
+            },
+            {
+                "originalKey": "Spain",
+                "original_value": "Spain",
+                "Wikidata_ID": "Q29"
+            },
+            {
+                "originalKey": "Scotish",
+                "original_value": "Scotland",
+                "Wikidata_ID": "Q22"
+            },
+            {
+                "originalKey": "Destillery Ullersdorf",
+                "original_value": "Ullersdorf",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Velké Losiny",
+                "original_value": "Velké Losiny",
+                "Wikidata_ID": "Q780911"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Jeseniky mountains",
+                "original_value": "Jeseníky Mountains",
+                "Wikidata_ID": "Q280987"
+            },
+            {
+                "originalKey": "plumbs",
+                "original_value": "Plum",
+                "Wikidata_ID": "Q12372598"
+            },
+            {
+                "originalKey": "apples",
+                "original_value": "Apple",
+                "Wikidata_ID": "Q89"
+            },
+            {
+                "originalKey": "pears",
+                "original_value": "Pear",
+                "Wikidata_ID": "Q434"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "VC",
+                "original_value": "Venture capital",
+                "Wikidata_ID": "Q219409"
+            },
+            {
+                "originalKey": "rowanberry",
+                "original_value": "Rowan",
+                "Wikidata_ID": "Q12646464"
+            },
+            {
+                "originalKey": "Jeseniky mountains",
+                "original_value": "Jeseníky Mountains",
+                "Wikidata_ID": "Q280987"
+            },
+            {
+                "originalKey": "distillery",
+                "original_value": "Distillery",
+                "Wikidata_ID": "Q101017"
+            },
+            {
+                "originalKey": "spirits",
+                "original_value": "Spirits",
+                "Wikidata_ID": "Q226161"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Endogenous",
+                "original_value": "Endogenous growth theory",
+                "Wikidata_ID": "Q576355"
+            },
+            {
+                "originalKey": "spirit",
+                "original_value": "Spirit (alcoholic beverage)",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "brandies",
+                "original_value": "Brandy",
+                "Wikidata_ID": "Q146470"
+            },
+            {
+                "originalKey": "rowanberry",
+                "original_value": "Rowanberry",
+                "Wikidata_ID": "Q146198"
+            },
+            {
+                "originalKey": "apple spirits",
+                "original_value": "Applejack",
+                "Wikidata_ID": "Q4781347"
+            },
+            {
+                "originalKey": "orchards",
+                "original_value": "Orchard",
+                "Wikidata_ID": "Q236371"
+            },
+            {
+                "originalKey": "fruit trees",
+                "original_value": "Fruit tree",
+                "Wikidata_ID": "Q904653"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "cattering",
+                "original_value": "Catering",
+                "Wikidata_ID": "Q777754"
+            },
+            {
+                "originalKey": "festive events",
+                "original_value": "Holiday",
+                "Wikidata_ID": "Q1445650"
+            },
+            {
+                "originalKey": "producst",
+                "original_value": "Product",
+                "Wikidata_ID": "Q1796457"
+            },
+            {
+                "originalKey": "local farms",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            }
+        ]
+    }
+]

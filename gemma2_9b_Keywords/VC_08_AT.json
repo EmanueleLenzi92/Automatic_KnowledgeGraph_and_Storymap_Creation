@@ -1,0 +1,376 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "AUSTRIA",
+                "original_value": "Austria",
+                "Wikidata_ID": "Q40"
+            },
+            {
+                "originalKey": "Styria",
+                "original_value": "Styria",
+                "Wikidata_ID": "Q41358"
+            },
+            {
+                "originalKey": "Austrian Umweltzeichen",
+                "original_value": "Umweltzeichen",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "EMAS",
+                "original_value": "EMAS (regulation)",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Klimabündnis",
+                "original_value": "Klimabündnis",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Austrian Alps",
+                "original_value": "Austrian Alps",
+                "Wikidata_ID": "Q190348"
+            },
+            {
+                "originalKey": "Murau",
+                "original_value": "Murau",
+                "Wikidata_ID": "Q605054"
+            },
+            {
+                "originalKey": "Carinthia",
+                "original_value": "Carinthia",
+                "Wikidata_ID": "Q37985"
+            },
+            {
+                "originalKey": "Lungau",
+                "original_value": "Lungau",
+                "Wikidata_ID": "Q268090"
+            },
+            {
+                "originalKey": "Salzburg",
+                "original_value": "Salzburg",
+                "Wikidata_ID": "Q34713"
+            },
+            {
+                "originalKey": "Mur",
+                "original_value": "Mur (river)",
+                "Wikidata_ID": "Q204040"
+            },
+            {
+                "originalKey": "Niedere Tauern",
+                "original_value": "Niedere Tauern",
+                "Wikidata_ID": "Q679343"
+            },
+            {
+                "originalKey": "Seetaler Alps",
+                "original_value": "Seetal Alps",
+                "Wikidata_ID": "Q1731665"
+            },
+            {
+                "originalKey": "Gurktaler Alps",
+                "original_value": "Gurktal Alps",
+                "Wikidata_ID": "Q701681"
+            },
+            {
+                "originalKey": "Styria",
+                "original_value": "Styria",
+                "Wikidata_ID": "Q41358"
+            },
+            {
+                "originalKey": "Swiss stone pines",
+                "original_value": "Stone pine",
+                "Wikidata_ID": "Q106094"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Murauer",
+                "original_value": "Murauer",
+                "Wikidata_ID": "Q40234817"
+            },
+            {
+                "originalKey": "Austria",
+                "original_value": "Austria",
+                "Wikidata_ID": "Q40"
+            },
+            {
+                "originalKey": "Styria",
+                "original_value": "Styria",
+                "Wikidata_ID": "Q41358"
+            },
+            {
+                "originalKey": "Märzen",
+                "original_value": "Märzen",
+                "Wikidata_ID": "Q1760222"
+            },
+            {
+                "originalKey": "wheat beer",
+                "original_value": "Wheat beer",
+                "Wikidata_ID": "Q131413"
+            },
+            {
+                "originalKey": "Coca Cola",
+                "original_value": "Coca-Cola",
+                "Wikidata_ID": "Q2813"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Murauer",
+                "original_value": "Murauer",
+                "Wikidata_ID": "Q40234817"
+            },
+            {
+                "originalKey": "traditional brewing art",
+                "original_value": "Brewing",
+                "Wikidata_ID": "Q869095"
+            },
+            {
+                "originalKey": "regional sourcing",
+                "original_value": "Local food",
+                "Wikidata_ID": "Q2674120"
+            },
+            {
+                "originalKey": "peripheral",
+                "original_value": "Periphery",
+                "Wikidata_ID": "Q2622670"
+            },
+            {
+                "originalKey": "fresh water",
+                "original_value": "Water",
+                "Wikidata_ID": "Q283"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Murau",
+                "original_value": "Murau",
+                "Wikidata_ID": "Q605054"
+            },
+            {
+                "originalKey": "Brauerei Union Österreich AG",
+                "original_value": "Brau Union Österreich AG",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Heineken",
+                "original_value": "Heineken",
+                "Wikidata_ID": "Q854383"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Endogenous and Exogenous",
+                "original_value": "Endogenous growth theory",
+                "Wikidata_ID": "Q576355"
+            },
+            {
+                "originalKey": "brewery",
+                "original_value": "Brewery",
+                "Wikidata_ID": "Q131734"
+            },
+            {
+                "originalKey": "sustainability",
+                "original_value": "Sustainability",
+                "Wikidata_ID": "Q219416"
+            },
+            {
+                "originalKey": "regional",
+                "original_value": "Regionalism",
+                "Wikidata_ID": "Q811302"
+            },
+            {
+                "originalKey": "products",
+                "original_value": "Product development",
+                "Wikidata_ID": "Q1395034"
+            },
+            {
+                "originalKey": "events and festivals",
+                "original_value": "Festival",
+                "Wikidata_ID": "Q132241"
+            },
+            {
+                "originalKey": "lemonade",
+                "original_value": "Lemonade",
+                "Wikidata_ID": "Q893"
+            },
+            {
+                "originalKey": "Bierapotheke",
+                "original_value": "Apothecary",
+                "Wikidata_ID": "Q1131236"
+            },
+            {
+                "originalKey": "New products",
+                "original_value": "Product innovation",
+                "Wikidata_ID": "Q7247768"
+            },
+            {
+                "originalKey": "New processes",
+                "original_value": "Process innovation",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Cropland",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "Natural land",
+                "original_value": "Land use",
+                "Wikidata_ID": "Q1165944"
+            },
+            {
+                "originalKey": "Natural water",
+                "original_value": "Water resources",
+                "Wikidata_ID": "Q1049799"
+            },
+            {
+                "originalKey": "Natural",
+                "original_value": "Nature",
+                "Wikidata_ID": "Q7860"
+            },
+            {
+                "originalKey": "social",
+                "original_value": "Society",
+                "Wikidata_ID": "Q8425"
+            },
+            {
+                "originalKey": "cultural",
+                "original_value": "Culture",
+                "Wikidata_ID": "Q11042"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Beer",
+                "original_value": "Beer",
+                "Wikidata_ID": "Q44"
+            },
+            {
+                "originalKey": "Austria",
+                "original_value": "Austria",
+                "Wikidata_ID": "Q40"
+            },
+            {
+                "originalKey": "Styria",
+                "original_value": "Styria",
+                "Wikidata_ID": "Q41358"
+            },
+            {
+                "originalKey": "Murauer",
+                "original_value": "Murauer Brewery",
+                "Wikidata_ID": null
+            }
+        ]
+    }
+]

@@ -1,0 +1,286 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "TURKEY",
+                "original_value": "Turkey",
+                "Wikidata_ID": "Q43"
+            },
+            {
+                "originalKey": "goat and sheep breeding",
+                "original_value": "Goat farming",
+                "Wikidata_ID": "Q1977792"
+            },
+            {
+                "originalKey": "feed suppliers",
+                "original_value": "Feed industry",
+                "Wikidata_ID": "Q2836947"
+            },
+            {
+                "originalKey": "retailers",
+                "original_value": "Retail",
+                "Wikidata_ID": "Q126793"
+            },
+            {
+                "originalKey": "Sheep and Goat Breeders Association in Antalya",
+                "original_value": "Antalya",
+                "Wikidata_ID": "Q6487"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Bey mountains",
+                "original_value": "Bey Mountains",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Korkuteli",
+                "original_value": "Korkuteli",
+                "Wikidata_ID": "Q1004462"
+            },
+            {
+                "originalKey": "Antalya Province",
+                "original_value": "Antalya Province",
+                "Wikidata_ID": "Q40249"
+            },
+            {
+                "originalKey": "Taurus Mountains",
+                "original_value": "Taurus Mountains",
+                "Wikidata_ID": "Q172556"
+            },
+            {
+                "originalKey": "Mediterranean sea",
+                "original_value": "Mediterranean Sea",
+                "Wikidata_ID": "Q4918"
+            },
+            {
+                "originalKey": "Korkuteli reservoir",
+                "original_value": "Korkuteli Reservoir",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Korkuteli",
+                "original_value": "Korkuteli",
+                "Wikidata_ID": "Q1004462"
+            },
+            {
+                "originalKey": "Turkey",
+                "original_value": "Turkey",
+                "Wikidata_ID": "Q43"
+            },
+            {
+                "originalKey": "goat's milk",
+                "original_value": "Goat's milk",
+                "Wikidata_ID": "Q1418287"
+            },
+            {
+                "originalKey": "ice cream",
+                "original_value": "Ice cream",
+                "Wikidata_ID": "Q13233"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "endemic plant species",
+                "original_value": "Endemism",
+                "Wikidata_ID": "Q123452"
+            },
+            {
+                "originalKey": "goat breeding",
+                "original_value": "Goat farming",
+                "Wikidata_ID": "Q1977792"
+            },
+            {
+                "originalKey": "cultural heritage",
+                "original_value": "Cultural heritage",
+                "Wikidata_ID": "Q210272"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "sheep",
+                "original_value": "Sheep",
+                "Wikidata_ID": "Q7368"
+            },
+            {
+                "originalKey": "goat",
+                "original_value": "Goat",
+                "Wikidata_ID": "Q2934"
+            },
+            {
+                "originalKey": "animal diseases",
+                "original_value": "Animal disease",
+                "Wikidata_ID": "Q105962165"
+            },
+            {
+                "originalKey": "agricultural cooperative",
+                "original_value": "Agricultural cooperative",
+                "Wikidata_ID": "Q2996615"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Greenhouse tomato cultivation",
+                "original_value": "Greenhouse horticulture",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Grassland",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            },
+            {
+                "originalKey": "Natural land",
+                "original_value": "Land use",
+                "Wikidata_ID": "Q1165944"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Czech Republic",
+                "original_value": "Czech Republic",
+                "Wikidata_ID": "Q213"
+            },
+            {
+                "originalKey": "France",
+                "original_value": "France",
+                "Wikidata_ID": "Q142"
+            },
+            {
+                "originalKey": "Hungary",
+                "original_value": "Hungary",
+                "Wikidata_ID": "Q28"
+            },
+            {
+                "originalKey": "Serbia",
+                "original_value": "Serbia",
+                "Wikidata_ID": "Q403"
+            },
+            {
+                "originalKey": "Switzerland",
+                "original_value": "Switzerland",
+                "Wikidata_ID": "Q39"
+            },
+            {
+                "originalKey": "Spain",
+                "original_value": "Spain",
+                "Wikidata_ID": "Q29"
+            },
+            {
+                "originalKey": "Austria",
+                "original_value": "Austria",
+                "Wikidata_ID": "Q40"
+            }
+        ]
+    }
+]

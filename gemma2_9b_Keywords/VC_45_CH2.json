@@ -1,0 +1,941 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "SWITZERLAND",
+                "original_value": "Switzerland",
+                "Wikidata_ID": "Q39"
+            },
+            {
+                "originalKey": "VC (Value Chain)",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "raw milk",
+                "original_value": "Raw milk",
+                "Wikidata_ID": "Q513631"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Jura",
+                "original_value": "Jura Mountains",
+                "Wikidata_ID": "Q178611"
+            },
+            {
+                "originalKey": "Corgémont",
+                "original_value": "Corgémont",
+                "Wikidata_ID": "Q66917"
+            },
+            {
+                "originalKey": "Cormoret",
+                "original_value": "Cormoret",
+                "Wikidata_ID": "Q66425"
+            },
+            {
+                "originalKey": "Cortébert",
+                "original_value": "Cortébert",
+                "Wikidata_ID": "Q69974"
+            },
+            {
+                "originalKey": "Courtelary",
+                "original_value": "Courtelary",
+                "Wikidata_ID": "Q65649"
+            },
+            {
+                "originalKey": "La Ferrière",
+                "original_value": "La Ferrière",
+                "Wikidata_ID": "Q292129"
+            },
+            {
+                "originalKey": "Mont-Tramelan",
+                "original_value": "Mont-Tramelan",
+                "Wikidata_ID": "Q66431"
+            },
+            {
+                "originalKey": "Orvin",
+                "original_value": "Orvin",
+                "Wikidata_ID": "Q67016"
+            },
+            {
+                "originalKey": "Renan (BE)",
+                "original_value": "Renan",
+                "Wikidata_ID": "Q297211"
+            },
+            {
+                "originalKey": "Romont (BE)",
+                "original_value": "Romont",
+                "Wikidata_ID": "Q67103"
+            },
+            {
+                "originalKey": "Saint-Imier",
+                "original_value": "Saint-Imier",
+                "Wikidata_ID": "Q66390"
+            },
+            {
+                "originalKey": "Sonceboz-Sombeval",
+                "original_value": "Sonceboz-Sombeval",
+                "Wikidata_ID": "Q67292"
+            },
+            {
+                "originalKey": "Sonvilier",
+                "original_value": "Sonvilier",
+                "Wikidata_ID": "Q66471"
+            },
+            {
+                "originalKey": "Tramelan",
+                "original_value": "Tramelan",
+                "Wikidata_ID": "Q66384"
+            },
+            {
+                "originalKey": "Villeret",
+                "original_value": "Villeret",
+                "Wikidata_ID": "Q245915"
+            },
+            {
+                "originalKey": "Sauge",
+                "original_value": "Sauge",
+                "Wikidata_ID": "Q15059724"
+            },
+            {
+                "originalKey": "Péry-La Heutte",
+                "original_value": "Péry-La Heutte",
+                "Wikidata_ID": "Q16269754"
+            },
+            {
+                "originalKey": "Belprahon",
+                "original_value": "Belprahon",
+                "Wikidata_ID": "Q67296"
+            },
+            {
+                "originalKey": "Champoz",
+                "original_value": "Champoz",
+                "Wikidata_ID": "Q66938"
+            },
+            {
+                "originalKey": "Corcelles (BE)",
+                "original_value": "Corcelles-Cormondrèche",
+                "Wikidata_ID": "Q70420"
+            },
+            {
+                "originalKey": "Court",
+                "original_value": "Court",
+                "Wikidata_ID": "Q41487"
+            },
+            {
+                "originalKey": "Crémines",
+                "original_value": "Crémines",
+                "Wikidata_ID": "Q68599"
+            },
+            {
+                "originalKey": "Eschert",
+                "original_value": "Eschert",
+                "Wikidata_ID": "Q67574"
+            },
+            {
+                "originalKey": "Grandval",
+                "original_value": "Grandval",
+                "Wikidata_ID": "Q423241"
+            },
+            {
+                "originalKey": "Loveresse",
+                "original_value": "Loveresse",
+                "Wikidata_ID": "Q67591"
+            },
+            {
+                "originalKey": "Moutier",
+                "original_value": "Moutier",
+                "Wikidata_ID": "Q67157"
+            },
+            {
+                "originalKey": "Perrefitte",
+                "original_value": "Perrefitte",
+                "Wikidata_ID": "Q66455"
+            },
+            {
+                "originalKey": "Reconvilier",
+                "original_value": "Reconvilier",
+                "Wikidata_ID": "Q67249"
+            },
+            {
+                "originalKey": "Roches (BE)",
+                "original_value": "Roches",
+                "Wikidata_ID": "Q12955115"
+            },
+            {
+                "originalKey": "Saicourt",
+                "original_value": "Saicourt",
+                "Wikidata_ID": "Q67384"
+            },
+            {
+                "originalKey": "Saules (BE)",
+                "original_value": "Saules",
+                "Wikidata_ID": "Q292370"
+            },
+            {
+                "originalKey": "Schelten",
+                "original_value": "Schelten",
+                "Wikidata_ID": "Q67369"
+            },
+            {
+                "originalKey": "Seehof",
+                "original_value": "Seehof",
+                "Wikidata_ID": "Q411042"
+            },
+            {
+                "originalKey": "Sorvilier",
+                "original_value": "Sorvilier",
+                "Wikidata_ID": "Q67458"
+            },
+            {
+                "originalKey": "Tavannes",
+                "original_value": "Tavannes",
+                "Wikidata_ID": "Q67203"
+            },
+            {
+                "originalKey": "Rebévelier",
+                "original_value": "Rebévelier",
+                "Wikidata_ID": "Q68570"
+            },
+            {
+                "originalKey": "Petit-Val",
+                "original_value": "Petit-Val",
+                "Wikidata_ID": "Q17325677"
+            },
+            {
+                "originalKey": "Valbirse",
+                "original_value": "Valbirse",
+                "Wikidata_ID": "Q17326749"
+            },
+            {
+                "originalKey": "La Neuveville",
+                "original_value": "La Neuveville",
+                "Wikidata_ID": "Q69476"
+            },
+            {
+                "originalKey": "Nods",
+                "original_value": "Nods",
+                "Wikidata_ID": "Q267396"
+            },
+            {
+                "originalKey": "Plateau de Diesse",
+                "original_value": "Plateau de Diesse",
+                "Wikidata_ID": "Q15124921"
+            },
+            {
+                "originalKey": "Hauenstein-Ifenthal",
+                "original_value": "Hauenstein-Ifenthal",
+                "Wikidata_ID": "Q66060"
+            },
+            {
+                "originalKey": "Kienberg",
+                "original_value": "Kienberg",
+                "Wikidata_ID": "Q405786"
+            },
+            {
+                "originalKey": "Lostorf",
+                "original_value": "Lostorf",
+                "Wikidata_ID": "Q65421"
+            },
+            {
+                "originalKey": "Rohr (SO)",
+                "original_value": "Rohr",
+                "Wikidata_ID": "Q572025"
+            },
+            {
+                "originalKey": "Trimbach",
+                "original_value": "Trimbach",
+                "Wikidata_ID": "Q424690"
+            },
+            {
+                "originalKey": "Wisen (SO)",
+                "original_value": "Wisen",
+                "Wikidata_ID": "Q65134"
+            },
+            {
+                "originalKey": "Oberhof",
+                "original_value": "Oberhof",
+                "Wikidata_ID": "Q297213"
+            },
+            {
+                "originalKey": "Bullet",
+                "original_value": "Bullet",
+                "Wikidata_ID": "Q174583"
+            },
+            {
+                "originalKey": "Concise",
+                "original_value": "Concise",
+                "Wikidata_ID": "Q5158717"
+            },
+            {
+                "originalKey": "Fiez",
+                "original_value": "Fiez",
+                "Wikidata_ID": "Q68861"
+            },
+            {
+                "originalKey": "Fontaines-sur-Grandson",
+                "original_value": "Fontaines-sur-Grandson",
+                "Wikidata_ID": "Q70551"
+            },
+            {
+                "originalKey": "Grandevent",
+                "original_value": "Grandevent",
+                "Wikidata_ID": "Q70687"
+            },
+            {
+                "originalKey": "Mauborget",
+                "original_value": "Mauborget",
+                "Wikidata_ID": "Q70580"
+            },
+            {
+                "originalKey": "Mutrux",
+                "original_value": "Mutrux",
+                "Wikidata_ID": "Q68925"
+            },
+            {
+                "originalKey": "Novalles",
+                "original_value": "Novalles",
+                "Wikidata_ID": "Q70649"
+            },
+            {
+                "originalKey": "Provence",
+                "original_value": "Provence",
+                "Wikidata_ID": "Q101081"
+            },
+            {
+                "originalKey": "Sainte-Croix",
+                "original_value": "Sainte-Croix",
+                "Wikidata_ID": "Q6506371"
+            },
+            {
+                "originalKey": "Tévenon",
+                "original_value": "Tévenon",
+                "Wikidata_ID": "Q70726"
+            },
+            {
+                "originalKey": "L'Abergement",
+                "original_value": "L'Abergement-de-Clerval",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Ballaigues",
+                "original_value": "Ballaigues",
+                "Wikidata_ID": "Q43239"
+            },
+            {
+                "originalKey": "Baulmes",
+                "original_value": "Baulmes",
+                "Wikidata_ID": "Q43245"
+            },
+            {
+                "originalKey": "Juriens",
+                "original_value": "Juriens",
+                "Wikidata_ID": "Q70490"
+            },
+            {
+                "originalKey": "Lignerolle",
+                "original_value": "Lignerolle",
+                "Wikidata_ID": "Q70503"
+            },
+            {
+                "originalKey": "La Praz",
+                "original_value": "La Praz-sur-Arly",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Premier",
+                "original_value": "Premier",
+                "Wikidata_ID": "Q959664"
+            },
+            {
+                "originalKey": "Vallorbe",
+                "original_value": "Vallorbe",
+                "Wikidata_ID": "Q68587"
+            },
+            {
+                "originalKey": "Vaulion",
+                "original_value": "Vaulion",
+                "Wikidata_ID": "Q70665"
+            },
+            {
+                "originalKey": "L'Abbaye",
+                "original_value": "L'Abbaye-de-Joux",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Le Chenit",
+                "original_value": "Le Chenit",
+                "Wikidata_ID": "Q52743"
+            },
+            {
+                "originalKey": "Le Lieu",
+                "original_value": "Le Lieu",
+                "Wikidata_ID": "Q69546"
+            },
+            {
+                "originalKey": "Vugelles-La Mothe",
+                "original_value": "Vugelles-La Mothe",
+                "Wikidata_ID": "Q70627"
+            },
+            {
+                "originalKey": "Boudry",
+                "original_value": "Boudry",
+                "Wikidata_ID": "Q69507"
+            },
+            {
+                "originalKey": "Cortaillod",
+                "original_value": "Cortaillod",
+                "Wikidata_ID": "Q70308"
+            },
+            {
+                "originalKey": "Rochefort",
+                "original_value": "Rochefort",
+                "Wikidata_ID": "Q224579"
+            },
+            {
+                "originalKey": "La Grande Béroche",
+                "original_value": "La Grande Béroche",
+                "Wikidata_ID": "Q30743849"
+            },
+            {
+                "originalKey": "La Chaux-de-Fonds",
+                "original_value": "La Chaux-de-Fonds",
+                "Wikidata_ID": "Q68124"
+            },
+            {
+                "originalKey": "Les Planchettes",
+                "original_value": "Les Planchettes",
+                "Wikidata_ID": "Q68540"
+            },
+            {
+                "originalKey": "La Sagne",
+                "original_value": "La Sagne",
+                "Wikidata_ID": "Q68532"
+            },
+            {
+                "originalKey": "Les Brenets",
+                "original_value": "Les Brenets",
+                "Wikidata_ID": "Q68703"
+            },
+            {
+                "originalKey": "La Brévine",
+                "original_value": "La Brévine",
+                "Wikidata_ID": "Q68838"
+            },
+            {
+                "originalKey": "Brot-Plamboz",
+                "original_value": "Brot-Plamboz",
+                "Wikidata_ID": "Q70519"
+            },
+            {
+                "originalKey": "Le Cerneux-Péquignot",
+                "original_value": "Le Cerneux-Péquignot",
+                "Wikidata_ID": "Q70456"
+            },
+            {
+                "originalKey": "La Chaux-du-Milieu",
+                "original_value": "La Chaux-du-Milieu",
+                "Wikidata_ID": "Q70436"
+            },
+            {
+                "originalKey": "Le Locle",
+                "original_value": "Le Locle",
+                "Wikidata_ID": "Q64093"
+            },
+            {
+                "originalKey": "Les Ponts-de-Martel",
+                "original_value": "Les Ponts-de-Martel",
+                "Wikidata_ID": "Q68617"
+            },
+            {
+                "originalKey": "Cressier (NE)",
+                "original_value": "Cressier",
+                "Wikidata_ID": "Q406401"
+            },
+            {
+                "originalKey": "Enges",
+                "original_value": "Enges",
+                "Wikidata_ID": "Q68546"
+            },
+            {
+                "originalKey": "Lignières",
+                "original_value": "Lignières",
+                "Wikidata_ID": "Q232513"
+            },
+            {
+                "originalKey": "Val-de-Ruz",
+                "original_value": "Val-de-Ruz",
+                "Wikidata_ID": "Q2507659"
+            },
+            {
+                "originalKey": "La Côte-aux-Fées",
+                "original_value": "La Côte-aux-Fées",
+                "Wikidata_ID": "Q68526"
+            },
+            {
+                "originalKey": "Les Verrières",
+                "original_value": "Les Verrières",
+                "Wikidata_ID": "Q69807"
+            },
+            {
+                "originalKey": "Val-de-Travers",
+                "original_value": "Val-de-Travers",
+                "Wikidata_ID": "Q70526"
+            },
+            {
+                "originalKey": "Boécourt",
+                "original_value": "Boécourt",
+                "Wikidata_ID": "Q69942"
+            },
+            {
+                "originalKey": "Bourrignon",
+                "original_value": "Bourrignon",
+                "Wikidata_ID": "Q70063"
+            },
+            {
+                "originalKey": "Châtillon-sur-Saint-Maurice",
+                "original_value": "Châtillon-sur-Saint-Maurice",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Clos du Doubs",
+                "original_value": "Clos du Doubs",
+                "Wikidata_ID": "Q68869"
+            },
+            {
+                "originalKey": "Clos Vougeot",
+                "original_value": "Clos Vougeot",
+                "Wikidata_ID": "Q15071132"
+            },
+            {
+                "originalKey": "Combe-de-la-Croix",
+                "original_value": "Combe-de-la-Croix",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Courtetelle",
+                "original_value": "Courtetelle",
+                "Wikidata_ID": "Q67463"
+            },
+            {
+                "originalKey": "Dardagny",
+                "original_value": "Dardagny",
+                "Wikidata_ID": "Q69471"
+            },
+            {
+                "originalKey": "Delémont",
+                "original_value": "Delémont",
+                "Wikidata_ID": "Q63896"
+            },
+            {
+                "originalKey": "Echallens",
+                "original_value": "Echallens",
+                "Wikidata_ID": "Q70714"
+            },
+            {
+                "originalKey": "Écublens",
+                "original_value": "Écublens",
+                "Wikidata_ID": "Q441798"
+            },
+            {
+                "originalKey": "Estavayer-le-Lac",
+                "original_value": "Estavayer-le-Lac",
+                "Wikidata_ID": "Q67516"
+            },
+            {
+                "originalKey": "Feyt",
+                "original_value": "Feyt",
+                "Wikidata_ID": "Q468302"
+            },
+            {
+                "originalKey": "Fribourg",
+                "original_value": "Fribourg",
+                "Wikidata_ID": "Q36378"
+            },
+            {
+                "originalKey": "Grolley",
+                "original_value": "Grolley",
+                "Wikidata_ID": "Q67037"
+            },
+            {
+                "originalKey": "Grandson",
+                "original_value": "Grandson",
+                "Wikidata_ID": "Q8436"
+            },
+            {
+                "originalKey": "Gruyères",
+                "original_value": "Gruyères",
+                "Wikidata_ID": "Q69600"
+            },
+            {
+                "originalKey": "Hauterive",
+                "original_value": "Hauterive",
+                "Wikidata_ID": "Q226786"
+            },
+            {
+                "originalKey": "La Chaux-de-Fonds",
+                "original_value": "La Chaux-de-Fonds",
+                "Wikidata_ID": "Q68124"
+            },
+            {
+                "originalKey": "La Sarraz",
+                "original_value": "La Sarraz",
+                "Wikidata_ID": "Q70210"
+            },
+            {
+                "originalKey": "Le Locle",
+                "original_value": "Le Locle",
+                "Wikidata_ID": "Q64093"
+            },
+            {
+                "originalKey": "Les Brenets",
+                "original_value": "Les Brenets",
+                "Wikidata_ID": "Q68703"
+            },
+            {
+                "originalKey": "Les Ponts-de-Martel",
+                "original_value": "Les Ponts-de-Martel",
+                "Wikidata_ID": "Q68617"
+            },
+            {
+                "originalKey": "Lignières",
+                "original_value": "Lignières",
+                "Wikidata_ID": "Q232513"
+            },
+            {
+                "originalKey": "Malley",
+                "original_value": "Malley",
+                "Wikidata_ID": "Q21491923"
+            },
+            {
+                "originalKey": "Martigny-le-Comte",
+                "original_value": "Martigny-le-Comte",
+                "Wikidata_ID": "Q900643"
+            },
+            {
+                "originalKey": "Montagny-près-Yverdon",
+                "original_value": "Montagny-près-Yverdon",
+                "Wikidata_ID": "Q68669"
+            },
+            {
+                "originalKey": "Moudon",
+                "original_value": "Moudon",
+                "Wikidata_ID": "Q70202"
+            },
+            {
+                "originalKey": "Montreux",
+                "original_value": "Montreux",
+                "Wikidata_ID": "Q69354"
+            },
+            {
+                "originalKey": "Morges",
+                "original_value": "Morges",
+                "Wikidata_ID": "Q69401"
+            },
+            {
+                "originalKey": "Neuchâtel",
+                "original_value": "Neuchâtel",
+                "Wikidata_ID": "Q69345"
+            },
+            {
+                "originalKey": "Nyon",
+                "original_value": "Nyon",
+                "Wikidata_ID": "Q64027"
+            },
+            {
+                "originalKey": "Payerne",
+                "original_value": "Payerne",
+                "Wikidata_ID": "Q69525"
+            },
+            {
+                "originalKey": "Pérolles",
+                "original_value": "Pérolles",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Porrentruy",
+                "original_value": "Porrentruy",
+                "Wikidata_ID": "Q68256"
+            },
+            {
+                "originalKey": "Préverenges",
+                "original_value": "Préverenges",
+                "Wikidata_ID": "Q68711"
+            },
+            {
+                "originalKey": "Renens",
+                "original_value": "Renens",
+                "Wikidata_ID": "Q69745"
+            },
+            {
+                "originalKey": "Rolle",
+                "original_value": "Rolle",
+                "Wikidata_ID": "Q69570"
+            },
+            {
+                "originalKey": "Saint-Blaise",
+                "original_value": "Saint-Blaise",
+                "Wikidata_ID": "Q1636492"
+            },
+            {
+                "originalKey": "Sion",
+                "original_value": "Sion",
+                "Wikidata_ID": "Q225146"
+            },
+            {
+                "originalKey": "Sorens",
+                "original_value": "Sorens",
+                "Wikidata_ID": "Q66498"
+            },
+            {
+                "originalKey": "St-Ursanne",
+                "original_value": "Saint-Ursanne",
+                "Wikidata_ID": "Q661799"
+            },
+            {
+                "originalKey": "Tabelette",
+                "original_value": "Tabelette",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Thun",
+                "original_value": "Thun",
+                "Wikidata_ID": "Q68978"
+            },
+            {
+                "originalKey": "Tramelan",
+                "original_value": "Tramelan",
+                "Wikidata_ID": "Q66384"
+            },
+            {
+                "originalKey": "Treyvaux",
+                "original_value": "Treyvaux",
+                "Wikidata_ID": "Q67448"
+            },
+            {
+                "originalKey": "Troistorrents",
+                "original_value": "Troistorrents",
+                "Wikidata_ID": "Q68823"
+            },
+            {
+                "originalKey": "Val-de-Ruz",
+                "original_value": "Val-de-Ruz",
+                "Wikidata_ID": "Q2507659"
+            },
+            {
+                "originalKey": "Vevey",
+                "original_value": "Vevey",
+                "Wikidata_ID": "Q68160"
+            },
+            {
+                "originalKey": "Villars-sur-Glâne",
+                "original_value": "Villars-sur-Glâne",
+                "Wikidata_ID": "Q69760"
+            },
+            {
+                "originalKey": "Vuiteboeuf",
+                "original_value": "Vuiteboeuf",
+                "Wikidata_ID": "Q70498"
+            },
+            {
+                "originalKey": "Yverdon-les-Bains",
+                "original_value": "Yverdon-les-Bains",
+                "Wikidata_ID": "Q63946"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Raw milk",
+                "original_value": "Raw milk",
+                "Wikidata_ID": "Q513631"
+            },
+            {
+                "originalKey": "cattle grazing",
+                "original_value": "Pasture (agriculture)",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Swiss mountains",
+                "original_value": "Swiss Alps",
+                "Wikidata_ID": "Q25220"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "pastures",
+                "original_value": "Pasture",
+                "Wikidata_ID": "Q30121"
+            },
+            {
+                "originalKey": "Swiss cultural landscape",
+                "original_value": "Cultural landscape",
+                "Wikidata_ID": "Q1129474"
+            },
+            {
+                "originalKey": "forest",
+                "original_value": "Forest",
+                "Wikidata_ID": "Q4421"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "raw milk",
+                "original_value": "Raw milk",
+                "Wikidata_ID": "Q513631"
+            },
+            {
+                "originalKey": "climate change",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            },
+            {
+                "originalKey": "grassland production",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Endogenous",
+                "original_value": "Endogenous growth theory",
+                "Wikidata_ID": "Q576355"
+            },
+            {
+                "originalKey": "Grassland",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            },
+            {
+                "originalKey": "Natural",
+                "original_value": "Nature",
+                "Wikidata_ID": "Q7860"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "raw milk",
+                "original_value": "Raw milk",
+                "Wikidata_ID": "Q513631"
+            },
+            {
+                "originalKey": "Switzerland",
+                "original_value": "Switzerland",
+                "Wikidata_ID": "Q39"
+            },
+            {
+                "originalKey": "mountain regions",
+                "original_value": "Mountains of Switzerland",
+                "Wikidata_ID": "Q689449"
+            }
+        ]
+    }
+]

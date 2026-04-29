@@ -1,0 +1,311 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "SCOTLAND HUTTON",
+                "original_value": "Scotland",
+                "Wikidata_ID": "Q22"
+            },
+            {
+                "originalKey": "Scotch beef",
+                "original_value": "Scotch beef",
+                "Wikidata_ID": "Q7268750"
+            },
+            {
+                "originalKey": "PGI",
+                "original_value": "Protected geographical indication",
+                "Wikidata_ID": "Q363268"
+            },
+            {
+                "originalKey": "Skye and Lochalsh",
+                "original_value": "Skye and Lochalsh",
+                "Wikidata_ID": "Q3486447"
+            },
+            {
+                "originalKey": "Shetland beef",
+                "original_value": "Shetland sheep",
+                "Wikidata_ID": "Q7495655"
+            },
+            {
+                "originalKey": "Aberdeen Angus",
+                "original_value": "Aberdeen Angus",
+                "Wikidata_ID": "Q212348"
+            },
+            {
+                "originalKey": "micro-abbatoir",
+                "original_value": "Abattoir",
+                "Wikidata_ID": "Q385557"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Highlands and Islands",
+                "original_value": "Highlands and Islands",
+                "Wikidata_ID": "Q729025"
+            },
+            {
+                "originalKey": "Skye and Lochalsh",
+                "original_value": "Skye and Lochalsh",
+                "Wikidata_ID": "Q3486447"
+            },
+            {
+                "originalKey": "Skye",
+                "original_value": "Isle of Skye",
+                "Wikidata_ID": "Q107393"
+            },
+            {
+                "originalKey": "Scotland",
+                "original_value": "Scotland",
+                "Wikidata_ID": "Q22"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "PGI scheme",
+                "original_value": "Protected geographical indication",
+                "Wikidata_ID": "Q363268"
+            },
+            {
+                "originalKey": "scotch beef",
+                "original_value": "Scotch Beef",
+                "Wikidata_ID": "Q7268750"
+            },
+            {
+                "originalKey": "Highlands and Islands region",
+                "original_value": "Highlands and Islands",
+                "Wikidata_ID": "Q729025"
+            },
+            {
+                "originalKey": "common grazing",
+                "original_value": "Common land",
+                "Wikidata_ID": "Q2259176"
+            },
+            {
+                "originalKey": "local abbatoir",
+                "original_value": "Abattoir",
+                "Wikidata_ID": "Q385557"
+            },
+            {
+                "originalKey": "supply chains",
+                "original_value": "Supply chain",
+                "Wikidata_ID": "Q1824206"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "scotch beef",
+                "original_value": "Scotch Beef",
+                "Wikidata_ID": "Q7268750"
+            },
+            {
+                "originalKey": "PGI status",
+                "original_value": "Protected geographical indication",
+                "Wikidata_ID": "Q363268"
+            },
+            {
+                "originalKey": "upland common grazing",
+                "original_value": "Common land",
+                "Wikidata_ID": "Q2259176"
+            },
+            {
+                "originalKey": "Skye and Lochalsh",
+                "original_value": "Skye and Lochalsh",
+                "Wikidata_ID": "Q3486447"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Scotch beef",
+                "original_value": "Scotch beef",
+                "Wikidata_ID": "Q7268750"
+            },
+            {
+                "originalKey": "Bovine TB",
+                "original_value": "Bovine tuberculosis",
+                "Wikidata_ID": "Q133447"
+            },
+            {
+                "originalKey": "foot and mouth",
+                "original_value": "Foot-and-mouth disease",
+                "Wikidata_ID": "Q152401"
+            },
+            {
+                "originalKey": "climate change",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            },
+            {
+                "originalKey": "Skye",
+                "original_value": "Isle of Skye",
+                "Wikidata_ID": "Q107393"
+            },
+            {
+                "originalKey": "Lochalsh",
+                "original_value": "Kyle of Lochalsh",
+                "Wikidata_ID": "Q939913"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Scotch beef",
+                "original_value": "Scotch beef",
+                "Wikidata_ID": "Q7268750"
+            },
+            {
+                "originalKey": "Grassland",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            },
+            {
+                "originalKey": "Natural land",
+                "original_value": "Land use",
+                "Wikidata_ID": "Q1165944"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Scotch beef",
+                "original_value": "Scotch Beef",
+                "Wikidata_ID": "Q7268750"
+            },
+            {
+                "originalKey": "Highlands and Islands",
+                "original_value": "Highlands and Islands",
+                "Wikidata_ID": "Q729025"
+            },
+            {
+                "originalKey": "Lochaber",
+                "original_value": "Lochaber",
+                "Wikidata_ID": "Q3181006"
+            },
+            {
+                "originalKey": "Aberdeenshire",
+                "original_value": "Aberdeenshire",
+                "Wikidata_ID": "Q189912"
+            },
+            {
+                "originalKey": "Perth and Kinross",
+                "original_value": "Perth and Kinross",
+                "Wikidata_ID": "Q207679"
+            },
+            {
+                "originalKey": "Scotland",
+                "original_value": "Scotland",
+                "Wikidata_ID": "Q22"
+            },
+            {
+                "originalKey": "UK",
+                "original_value": "United Kingdom",
+                "Wikidata_ID": "Q145"
+            }
+        ]
+    }
+]

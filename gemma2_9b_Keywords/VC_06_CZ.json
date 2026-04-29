@@ -1,0 +1,262 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "CZECH REPUBLIC",
+                "original_value": "Czech Republic",
+                "Wikidata_ID": "Q213"
+            },
+            {
+                "originalKey": "Chicken husbandry",
+                "original_value": "Poultry farming",
+                "Wikidata_ID": "Q861182"
+            },
+            {
+                "originalKey": "eshops",
+                "original_value": "E-commerce",
+                "Wikidata_ID": "Q484847"
+            },
+            {
+                "originalKey": "farmers markets",
+                "original_value": "Farmers market",
+                "Wikidata_ID": "Q1522620"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Sumava - Cesky les",
+                "original_value": "Šumava",
+                "Wikidata_ID": "Q157290"
+            },
+            {
+                "originalKey": "LAU 1 Klatovy",
+                "original_value": "Klatovy District",
+                "Wikidata_ID": "Q838341"
+            },
+            {
+                "originalKey": "Germany",
+                "original_value": "Germany",
+                "Wikidata_ID": "Q183"
+            },
+            {
+                "originalKey": "Sumava mountains",
+                "original_value": "Šumava",
+                "Wikidata_ID": "Q157290"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "Province",
+                "original_value": "Province",
+                "Wikidata_ID": "Q34876"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Chicken production",
+                "original_value": "Poultry farming",
+                "Wikidata_ID": "Q861182"
+            },
+            {
+                "originalKey": "Sumava",
+                "original_value": "Šumava",
+                "Wikidata_ID": "Q157290"
+            },
+            {
+                "originalKey": "chicken meat production",
+                "original_value": "Poultry farming",
+                "Wikidata_ID": "Q861182"
+            },
+            {
+                "originalKey": "industrial large-scale farms",
+                "original_value": "Factory farming",
+                "Wikidata_ID": "Q912362"
+            },
+            {
+                "originalKey": "alternative food networks",
+                "original_value": "Alternative food network",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Sumava Mountains",
+                "original_value": "Šumava",
+                "Wikidata_ID": "Q157290"
+            },
+            {
+                "originalKey": "socialist-era",
+                "original_value": "Socialism in Eastern Europe",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "WII",
+                "original_value": "World War II",
+                "Wikidata_ID": "Q362"
+            },
+            {
+                "originalKey": "chicken producers",
+                "original_value": "Poultry farming",
+                "Wikidata_ID": "Q861182"
+            },
+            {
+                "originalKey": "chicken husbandry",
+                "original_value": "Poultry farming",
+                "Wikidata_ID": "Q861182"
+            },
+            {
+                "originalKey": "rural traditions",
+                "original_value": "Rural life",
+                "Wikidata_ID": "Q175185"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Chicken production",
+                "original_value": "Poultry farming",
+                "Wikidata_ID": "Q861182"
+            },
+            {
+                "originalKey": "small-scale farms",
+                "original_value": "Small farm",
+                "Wikidata_ID": "Q2827199"
+            },
+            {
+                "originalKey": "animal welfare",
+                "original_value": "Animal welfare",
+                "Wikidata_ID": "Q459426"
+            },
+            {
+                "originalKey": "local food production and consumption",
+                "original_value": "Local food systems",
+                "Wikidata_ID": "Q5465532"
+            },
+            {
+                "originalKey": "mountain regions",
+                "original_value": "Mountain farming",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "chicken husbandry",
+                "original_value": "Poultry farming",
+                "Wikidata_ID": "Q861182"
+            },
+            {
+                "originalKey": "Cultural",
+                "original_value": "Culture",
+                "Wikidata_ID": "Q11042"
+            }
+        ]
+    }
+]

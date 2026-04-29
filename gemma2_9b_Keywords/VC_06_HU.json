@@ -1,0 +1,307 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "HUNGARY",
+                "original_value": "Hungary",
+                "Wikidata_ID": "Q28"
+            },
+            {
+                "originalKey": "rural museum",
+                "original_value": "Rural museum",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "grain grinder",
+                "original_value": "Grain mill",
+                "Wikidata_ID": "Q623605"
+            },
+            {
+                "originalKey": "paper mill",
+                "original_value": "Paper mill",
+                "Wikidata_ID": "Q918088"
+            },
+            {
+                "originalKey": "oil mill",
+                "original_value": "Oil mill",
+                "Wikidata_ID": "Q297163"
+            },
+            {
+                "originalKey": "water-powered",
+                "original_value": "Watermill",
+                "Wikidata_ID": "Q185187"
+            },
+            {
+                "originalKey": "horsepower dry mill",
+                "original_value": "Windmill",
+                "Wikidata_ID": "Q38720"
+            },
+            {
+                "originalKey": "graphic workshop",
+                "original_value": "Printmaking",
+                "Wikidata_ID": "Q271588"
+            },
+            {
+                "originalKey": "T-shirts",
+                "original_value": "T-shirt",
+                "Wikidata_ID": "Q131151"
+            },
+            {
+                "originalKey": "canvas bags",
+                "original_value": "Canvas bag",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "bread",
+                "original_value": "Bread",
+                "Wikidata_ID": "Q7802"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Mecsek Mountain",
+                "original_value": "Mecsek Mountains",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Orfű",
+                "original_value": "Orfű",
+                "Wikidata_ID": "Q1008169"
+            },
+            {
+                "originalKey": "Baranya county",
+                "original_value": "Baranya County",
+                "Wikidata_ID": "Q186195"
+            },
+            {
+                "originalKey": "Pécs district",
+                "original_value": "Pécs District",
+                "Wikidata_ID": "Q594019"
+            },
+            {
+                "originalKey": "Pécs",
+                "original_value": "Pécs",
+                "Wikidata_ID": "Q45779"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "grain grinder",
+                "original_value": "Grain mill",
+                "Wikidata_ID": "Q623605"
+            },
+            {
+                "originalKey": "paper mill",
+                "original_value": "Papermaking",
+                "Wikidata_ID": "Q335415"
+            },
+            {
+                "originalKey": "oil mill",
+                "original_value": "Oil mill",
+                "Wikidata_ID": "Q297163"
+            },
+            {
+                "originalKey": "bakery",
+                "original_value": "Bakery",
+                "Wikidata_ID": "Q274393"
+            },
+            {
+                "originalKey": "T-shirts",
+                "original_value": "T-shirt",
+                "Wikidata_ID": "Q131151"
+            },
+            {
+                "originalKey": "canvas bags",
+                "original_value": "Canvas bag",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "working museum",
+                "original_value": "Living history museum",
+                "Wikidata_ID": "Q6659501"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Mill museum",
+                "original_value": "Mill Museum",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "tourism destination",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "agri-industrial buildings",
+                "original_value": "Industrial building",
+                "Wikidata_ID": "Q1477476"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "millers",
+                "original_value": "Miller",
+                "Wikidata_ID": "Q694116"
+            },
+            {
+                "originalKey": "bakers",
+                "original_value": "Baker",
+                "Wikidata_ID": "Q160131"
+            },
+            {
+                "originalKey": "wooden mill equipment",
+                "original_value": "Watermill",
+                "Wikidata_ID": "Q185187"
+            },
+            {
+                "originalKey": "grains",
+                "original_value": "Grain",
+                "Wikidata_ID": "Q2995529"
+            },
+            {
+                "originalKey": "social media",
+                "original_value": "Social media",
+                "Wikidata_ID": "Q202833"
+            },
+            {
+                "originalKey": "electronic marketing platforms",
+                "original_value": "Digital marketing",
+                "Wikidata_ID": "Q1323528"
+            },
+            {
+                "originalKey": "pandemic",
+                "original_value": "COVID-19 pandemic",
+                "Wikidata_ID": "Q81068910"
+            },
+            {
+                "originalKey": "EU sources",
+                "original_value": "European Union",
+                "Wikidata_ID": "Q458"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "mill museum",
+                "original_value": "Mill museum",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "agro-knowledge",
+                "original_value": "Agricultural knowledge",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "hidroenergy",
+                "original_value": "Hydropower",
+                "Wikidata_ID": "Q170196"
+            }
+        ]
+    }
+]

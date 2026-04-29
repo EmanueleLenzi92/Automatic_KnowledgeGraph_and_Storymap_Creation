@@ -1,0 +1,262 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "HUNGARY",
+                "original_value": "Hungary",
+                "Wikidata_ID": "Q28"
+            },
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "national park",
+                "original_value": "National park",
+                "Wikidata_ID": "Q46169"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Northern Medium Mountains",
+                "original_value": "Northern Hungarian Mountains",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Trizs",
+                "original_value": "Trizs",
+                "Wikidata_ID": "Q641277"
+            },
+            {
+                "originalKey": "Borsod-Abaúj-Zemplén County",
+                "original_value": "Borsod-Abaúj-Zemplén County",
+                "Wikidata_ID": "Q188895"
+            },
+            {
+                "originalKey": "Putnok District",
+                "original_value": "Putnok District",
+                "Wikidata_ID": "Q14371286"
+            },
+            {
+                "originalKey": "Aggtelek National Park",
+                "original_value": "Aggtelek Karst and Slovak Karst National Parks",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Miskolc",
+                "original_value": "Miskolc",
+                "Wikidata_ID": "Q102397"
+            },
+            {
+                "originalKey": "Budapest",
+                "original_value": "Budapest",
+                "Wikidata_ID": "Q1781"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "public employment program",
+                "original_value": "Public employment service",
+                "Wikidata_ID": "Q1690950"
+            },
+            {
+                "originalKey": "social economy",
+                "original_value": "Social economy",
+                "Wikidata_ID": "Q568301"
+            },
+            {
+                "originalKey": "fruit and vegetable processing",
+                "original_value": "Food processing",
+                "Wikidata_ID": "Q627371"
+            },
+            {
+                "originalKey": "short chains",
+                "original_value": "Short supply chain",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "sustainable production",
+                "original_value": "Sustainable agriculture",
+                "Wikidata_ID": "Q2751054"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "fruit trees",
+                "original_value": "Fruit tree",
+                "Wikidata_ID": "Q904653"
+            },
+            {
+                "originalKey": "berry plantation",
+                "original_value": "Berry",
+                "Wikidata_ID": "Q16128920"
+            },
+            {
+                "originalKey": "local human resources",
+                "original_value": "Human capital",
+                "Wikidata_ID": "Q165687"
+            },
+            {
+                "originalKey": "local traditions",
+                "original_value": "Tradition",
+                "Wikidata_ID": "Q82821"
+            },
+            {
+                "originalKey": "territorial quality assurance system",
+                "original_value": "Food safety",
+                "Wikidata_ID": "Q909821"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "social enterprise",
+                "original_value": "Social enterprise",
+                "Wikidata_ID": "Q1071015"
+            },
+            {
+                "originalKey": "tourism",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "VC",
+                "original_value": "Venture capital",
+                "Wikidata_ID": "Q219409"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "ICT",
+                "original_value": "Information and communications technology",
+                "Wikidata_ID": "Q5268834"
+            },
+            {
+                "originalKey": "CSA groups",
+                "original_value": "Community-supported agriculture",
+                "Wikidata_ID": "Q427249"
+            },
+            {
+                "originalKey": "New marketing strategies",
+                "original_value": "Marketing strategy",
+                "Wikidata_ID": "Q1363963"
+            },
+            {
+                "originalKey": "New governance systems",
+                "original_value": "Governance",
+                "Wikidata_ID": "Q1553864"
+            },
+            {
+                "originalKey": "Natural, social and cultural",
+                "original_value": "Social capital",
+                "Wikidata_ID": "Q214693"
+            }
+        ]
+    }
+]

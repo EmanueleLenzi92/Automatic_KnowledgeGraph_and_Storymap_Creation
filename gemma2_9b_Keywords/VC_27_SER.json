@@ -1,0 +1,257 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "SERBIA",
+                "original_value": "Serbia",
+                "Wikidata_ID": "Q403"
+            },
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "HORECA sector",
+                "original_value": "HoReCa",
+                "Wikidata_ID": "Q1495452"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Eastern Serbia",
+                "original_value": "Eastern Serbia",
+                "Wikidata_ID": "Q25469408"
+            },
+            {
+                "originalKey": "Balkan mountains",
+                "original_value": "Balkan Mountains",
+                "Wikidata_ID": "Q170427"
+            },
+            {
+                "originalKey": "Stara planina Nature reserve",
+                "original_value": "Stara Planina National Park",
+                "Wikidata_ID": "Q170427"
+            },
+            {
+                "originalKey": "Pirotska pramenka",
+                "original_value": "Pirotska Pramenka",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Stara Planina (Old Mountain)",
+                "original_value": "Stara Planina",
+                "Wikidata_ID": "Q170427"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Pirot pressed sausages",
+                "original_value": "Pirotska kobasica",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Ottoman empire",
+                "original_value": "Ottoman Empire",
+                "Wikidata_ID": "Q12560"
+            },
+            {
+                "originalKey": "Serbian part of Balkan mountains",
+                "original_value": "Balkan Mountains",
+                "Wikidata_ID": "Q170427"
+            },
+            {
+                "originalKey": "Stara planina Mt",
+                "original_value": "Stara Planina",
+                "Wikidata_ID": "Q170427"
+            },
+            {
+                "originalKey": "Balkan mountains Natural park Stara planina",
+                "original_value": "Stara Planina National Park",
+                "Wikidata_ID": "Q170427"
+            },
+            {
+                "originalKey": "South Eastrn Serbia",
+                "original_value": "Serbia",
+                "Wikidata_ID": "Q403"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "meat",
+                "original_value": "Meat",
+                "Wikidata_ID": "Q10990"
+            },
+            {
+                "originalKey": "pastures",
+                "original_value": "Pasture",
+                "Wikidata_ID": "Q30121"
+            },
+            {
+                "originalKey": "pressing and drying",
+                "original_value": "Drying",
+                "Wikidata_ID": "Q278061"
+            },
+            {
+                "originalKey": "protein content product",
+                "original_value": "Protein",
+                "Wikidata_ID": "Q8054"
+            },
+            {
+                "originalKey": "super food",
+                "original_value": "Superfood",
+                "Wikidata_ID": "Q3772675"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "sheep",
+                "original_value": "Sheep",
+                "Wikidata_ID": "Q7368"
+            },
+            {
+                "originalKey": "milk shortage",
+                "original_value": "Milk shortage",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "small hydro power plants",
+                "original_value": "Run-of-river hydroelectric power station",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "watershed",
+                "original_value": "Watershed",
+                "Wikidata_ID": "Q4018542"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Endogenous and Exogenous",
+                "original_value": "Endogenous growth theory",
+                "Wikidata_ID": "Q576355"
+            },
+            {
+                "originalKey": "Geographical name",
+                "original_value": "Protected designation of origin",
+                "Wikidata_ID": "Q13439060"
+            },
+            {
+                "originalKey": "Grassland",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            },
+            {
+                "originalKey": "Forestry",
+                "original_value": "Forestry",
+                "Wikidata_ID": "Q38112"
+            },
+            {
+                "originalKey": "Natural land",
+                "original_value": "Land use",
+                "Wikidata_ID": "Q1165944"
+            }
+        ]
+    }
+]

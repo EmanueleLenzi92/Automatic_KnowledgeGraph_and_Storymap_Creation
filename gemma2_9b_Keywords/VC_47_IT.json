@@ -1,0 +1,252 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "ITALY",
+                "original_value": "Italy",
+                "Wikidata_ID": "Q38"
+            },
+            {
+                "originalKey": "UNIMOL",
+                "original_value": "University of Molise",
+                "Wikidata_ID": "Q1093340"
+            },
+            {
+                "originalKey": "UNIPI",
+                "original_value": "University of Pisa",
+                "Wikidata_ID": "Q645663"
+            },
+            {
+                "originalKey": "BIO",
+                "original_value": "Organic farming",
+                "Wikidata_ID": "Q165647"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Cottian Alps",
+                "original_value": "Cottian Alps",
+                "Wikidata_ID": "Q1251"
+            },
+            {
+                "originalKey": "Dronero",
+                "original_value": "Dronero",
+                "Wikidata_ID": "Q20025"
+            },
+            {
+                "originalKey": "Cuneo",
+                "original_value": "Cuneo",
+                "Wikidata_ID": "Q5968"
+            },
+            {
+                "originalKey": "Piemonte",
+                "original_value": "Piedmont",
+                "Wikidata_ID": "Q1216"
+            },
+            {
+                "originalKey": "Turin",
+                "original_value": "Turin",
+                "Wikidata_ID": "Q495"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "organic eggs",
+                "original_value": "Organic farming",
+                "Wikidata_ID": "Q165647"
+            },
+            {
+                "originalKey": "Reg.(UE) n.1151/2012",
+                "original_value": "Protected Designation of Origin",
+                "Wikidata_ID": "Q13439060"
+            },
+            {
+                "originalKey": "Reg.(UE) n.665/2014",
+                "original_value": "Protected Geographical Indication",
+                "Wikidata_ID": "Q363268"
+            },
+            {
+                "originalKey": "Mountain Product",
+                "original_value": "Mountain product",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "egges",
+                "original_value": "Egg",
+                "Wikidata_ID": "Q17147"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "eggs production",
+                "original_value": "Poultry farming",
+                "Wikidata_ID": "Q861182"
+            },
+            {
+                "originalKey": "local asset",
+                "original_value": "Local economy",
+                "Wikidata_ID": "Q159810"
+            },
+            {
+                "originalKey": "local economies",
+                "original_value": "Local economy",
+                "Wikidata_ID": "Q159810"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "eggs",
+                "original_value": "Egg",
+                "Wikidata_ID": "Q17147"
+            },
+            {
+                "originalKey": "market demand",
+                "original_value": "Demand",
+                "Wikidata_ID": "Q4402708"
+            },
+            {
+                "originalKey": "innovation technologies",
+                "original_value": "Innovation",
+                "Wikidata_ID": "Q174165"
+            },
+            {
+                "originalKey": "VC",
+                "original_value": "Venture capital",
+                "Wikidata_ID": "Q219409"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "eggs",
+                "original_value": "Egg",
+                "Wikidata_ID": "Q17147"
+            },
+            {
+                "originalKey": "New processes",
+                "original_value": "Process innovation",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "cropland",
+                "original_value": "Cropland",
+                "Wikidata_ID": "Q3395383"
+            },
+            {
+                "originalKey": "feed mill",
+                "original_value": "Feed mill",
+                "Wikidata_ID": "Q623605"
+            },
+            {
+                "originalKey": "Cultural",
+                "original_value": "Culture",
+                "Wikidata_ID": "Q11042"
+            }
+        ]
+    }
+]

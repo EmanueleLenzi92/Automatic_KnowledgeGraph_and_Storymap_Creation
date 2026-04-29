@@ -1,0 +1,406 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "SCOTLAND HUTTON",
+                "original_value": "Scotland",
+                "Wikidata_ID": "Q22"
+            },
+            {
+                "originalKey": "Scottish Highlands",
+                "original_value": "Scottish Highlands",
+                "Wikidata_ID": "Q106652"
+            },
+            {
+                "originalKey": "wildlife tourism",
+                "original_value": "Wildlife tourism",
+                "Wikidata_ID": "Q8001469"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Highlands and Islands",
+                "original_value": "Highlands and Islands",
+                "Wikidata_ID": "Q729025"
+            },
+            {
+                "originalKey": "Caithness and Sutherland",
+                "original_value": "Caithness and Sutherland",
+                "Wikidata_ID": "Q5017872"
+            },
+            {
+                "originalKey": "Orkney Islands",
+                "original_value": "Orkney Islands",
+                "Wikidata_ID": "Q100166"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "wildlife tourism",
+                "original_value": "Wildlife tourism",
+                "Wikidata_ID": "Q8001469"
+            },
+            {
+                "originalKey": "red deer",
+                "original_value": "Red deer",
+                "Wikidata_ID": "Q79794"
+            },
+            {
+                "originalKey": "ptarmigan",
+                "original_value": "Ptarmigan",
+                "Wikidata_ID": "Q162029"
+            },
+            {
+                "originalKey": "mountain hare",
+                "original_value": "Mountain hare",
+                "Wikidata_ID": "Q180035"
+            },
+            {
+                "originalKey": "golden eagle",
+                "original_value": "Golden eagle",
+                "Wikidata_ID": "Q41181"
+            },
+            {
+                "originalKey": "peregrine",
+                "original_value": "Peregrine falcon",
+                "Wikidata_ID": "Q30535"
+            },
+            {
+                "originalKey": "alpine habitats",
+                "original_value": "Alpine habitat",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "sub-alpine habitats",
+                "original_value": "Subalpine",
+                "Wikidata_ID": "Q1141462"
+            },
+            {
+                "originalKey": "IT",
+                "original_value": "Information technology",
+                "Wikidata_ID": "Q11661"
+            },
+            {
+                "originalKey": "social media",
+                "original_value": "Social media",
+                "Wikidata_ID": "Q202833"
+            },
+            {
+                "originalKey": "climate and biodiversity crises",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "red deer",
+                "original_value": "Red deer",
+                "Wikidata_ID": "Q79794"
+            },
+            {
+                "originalKey": "ptarmigan",
+                "original_value": "Ptarmigan",
+                "Wikidata_ID": "Q162029"
+            },
+            {
+                "originalKey": "mountain hare",
+                "original_value": "Mountain hare",
+                "Wikidata_ID": "Q180035"
+            },
+            {
+                "originalKey": "golden eagle",
+                "original_value": "Golden eagle",
+                "Wikidata_ID": "Q41181"
+            },
+            {
+                "originalKey": "peregrine",
+                "original_value": "Peregrine falcon",
+                "Wikidata_ID": "Q30535"
+            },
+            {
+                "originalKey": "mosses",
+                "original_value": "Moss",
+                "Wikidata_ID": "Q25347"
+            },
+            {
+                "originalKey": "lichens",
+                "original_value": "Lichen",
+                "Wikidata_ID": "Q43142"
+            },
+            {
+                "originalKey": "liverworts",
+                "original_value": "Liverwort",
+                "Wikidata_ID": "Q189808"
+            },
+            {
+                "originalKey": "alpine bearberry",
+                "original_value": "Alpine bearberry",
+                "Wikidata_ID": "Q10903109"
+            },
+            {
+                "originalKey": "juniper",
+                "original_value": "Juniper",
+                "Wikidata_ID": "Q25662"
+            },
+            {
+                "originalKey": "crowberry",
+                "original_value": "Crowberry",
+                "Wikidata_ID": "Q202305"
+            },
+            {
+                "originalKey": "cowberry",
+                "original_value": "Cowberry",
+                "Wikidata_ID": "Q93235"
+            },
+            {
+                "originalKey": "mountain sedges",
+                "original_value": "Sedge",
+                "Wikidata_ID": "Q155843"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Wildlife disturbance",
+                "original_value": "Impact of tourism on wildlife",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Climate change impacts",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            },
+            {
+                "originalKey": "Land ownership and land use factors",
+                "original_value": "Land use",
+                "Wikidata_ID": "Q1165944"
+            },
+            {
+                "originalKey": "Species reintroduction projects",
+                "original_value": "Species reintroduction",
+                "Wikidata_ID": "Q784280"
+            },
+            {
+                "originalKey": "Covid-19",
+                "original_value": "COVID-19 pandemic",
+                "Wikidata_ID": "Q81068910"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "tourism markets",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "online bookability",
+                "original_value": "Online travel agency",
+                "Wikidata_ID": "Q217107"
+            },
+            {
+                "originalKey": "Autumn Watch",
+                "original_value": "Autumnwatch",
+                "Wikidata_ID": "Q7581253"
+            },
+            {
+                "originalKey": "social media experience and photography sharing",
+                "original_value": "Social media",
+                "Wikidata_ID": "Q202833"
+            },
+            {
+                "originalKey": "Grassland",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            },
+            {
+                "originalKey": "forestry",
+                "original_value": "Forestry",
+                "Wikidata_ID": "Q38112"
+            },
+            {
+                "originalKey": "Natural and cultural",
+                "original_value": "Cultural heritage",
+                "Wikidata_ID": "Q210272"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "trail",
+                "original_value": "Trail",
+                "Wikidata_ID": "Q628179"
+            },
+            {
+                "originalKey": "visitor centres",
+                "original_value": "Visitor centre",
+                "Wikidata_ID": "Q18411786"
+            },
+            {
+                "originalKey": "wildlife tourism",
+                "original_value": "Wildlife tourism",
+                "Wikidata_ID": "Q8001469"
+            },
+            {
+                "originalKey": "Merthyr Tydfil",
+                "original_value": "Merthyr Tydfil",
+                "Wikidata_ID": "Q752762"
+            },
+            {
+                "originalKey": "Lochaber",
+                "original_value": "Lochaber",
+                "Wikidata_ID": "Q3181006"
+            },
+            {
+                "originalKey": "Badenoch and Strathspey",
+                "original_value": "Badenoch and Strathspey",
+                "Wikidata_ID": "Q4840777"
+            },
+            {
+                "originalKey": "Sutherland",
+                "original_value": "Sutherland",
+                "Wikidata_ID": "Q1061313"
+            },
+            {
+                "originalKey": "Ross and Cromarty",
+                "original_value": "Ross and Cromarty",
+                "Wikidata_ID": "Q1586842"
+            },
+            {
+                "originalKey": "sporting game",
+                "original_value": "Game shooting",
+                "Wikidata_ID": "Q223930"
+            },
+            {
+                "originalKey": "rewilding",
+                "original_value": "Rewilding",
+                "Wikidata_ID": "Q13878863"
+            },
+            {
+                "originalKey": "climbing/hillwalking",
+                "original_value": "Hillwalking",
+                "Wikidata_ID": "Q11347618"
+            },
+            {
+                "originalKey": "winter sports",
+                "original_value": "Winter sports",
+                "Wikidata_ID": "Q204686"
+            },
+            {
+                "originalKey": "adventure tourism",
+                "original_value": "Adventure tourism",
+                "Wikidata_ID": "Q782762"
+            },
+            {
+                "originalKey": "agritourism",
+                "original_value": "Agritourism",
+                "Wikidata_ID": "Q1956672"
+            }
+        ]
+    }
+]

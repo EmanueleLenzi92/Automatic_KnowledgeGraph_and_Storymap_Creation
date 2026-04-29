@@ -1,0 +1,256 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "SKANDINAVIAN UCO",
+                "original_value": "Scandinavia",
+                "Wikidata_ID": "Q21195"
+            },
+            {
+                "originalKey": "Hemsedal Fishing Association",
+                "original_value": "Hemsedal",
+                "Wikidata_ID": "Q497248"
+            },
+            {
+                "originalKey": "Hemsila",
+                "original_value": "Hemsila",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Grøndøla",
+                "original_value": "Grøndøla",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Bulinåne",
+                "original_value": "Bulinåne",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Mørkedøla",
+                "original_value": "Mørkedøla",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "More Kvam",
+                "original_value": "Kvam",
+                "Wikidata_ID": "Q1208612"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Scandinavean Mountains - Scandes",
+                "original_value": "Scandinavian Mountains",
+                "Wikidata_ID": "Q186547"
+            },
+            {
+                "originalKey": "Hemsedal",
+                "original_value": "Hemsedal",
+                "Wikidata_ID": "Q497248"
+            },
+            {
+                "originalKey": "ski lodges",
+                "original_value": "Ski resort",
+                "Wikidata_ID": "Q130003"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Fly fishing",
+                "original_value": "Fly fishing",
+                "Wikidata_ID": "Q898886"
+            },
+            {
+                "originalKey": "Scandinavia",
+                "original_value": "Scandinavia",
+                "Wikidata_ID": "Q21195"
+            },
+            {
+                "originalKey": "trout",
+                "original_value": "Trout",
+                "Wikidata_ID": "Q2258881"
+            },
+            {
+                "originalKey": "salmonid fishes",
+                "original_value": "Salmonid",
+                "Wikidata_ID": "Q184238"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "fly fishing",
+                "original_value": "Fly fishing",
+                "Wikidata_ID": "Q898886"
+            },
+            {
+                "originalKey": "Hemsedal",
+                "original_value": "Hemsedal",
+                "Wikidata_ID": "Q497248"
+            },
+            {
+                "originalKey": "trouts",
+                "original_value": "Trout",
+                "Wikidata_ID": "Q2258881"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Climate change",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            },
+            {
+                "originalKey": "Water streams",
+                "original_value": "Stream",
+                "Wikidata_ID": "Q47521"
+            },
+            {
+                "originalKey": "micro biota",
+                "original_value": "Microbiota",
+                "Wikidata_ID": "Q104117645"
+            },
+            {
+                "originalKey": "Trouts",
+                "original_value": "Brown trout",
+                "Wikidata_ID": "Q2857311"
+            },
+            {
+                "originalKey": "salmons",
+                "original_value": "Salmon",
+                "Wikidata_ID": "Q2796766"
+            },
+            {
+                "originalKey": "fly fishing",
+                "original_value": "Fly fishing",
+                "Wikidata_ID": "Q898886"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "VC (Value Chain)",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Mountain rivers and lakes",
+                "original_value": "Mountain lake",
+                "Wikidata_ID": "Q413052"
+            },
+            {
+                "originalKey": "Natural, social and cultural",
+                "original_value": "Cultural landscape",
+                "Wikidata_ID": "Q1129474"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Nore og Uvdal",
+                "original_value": "Nore og Uvdal",
+                "Wikidata_ID": "Q48924"
+            }
+        ]
+    }
+]

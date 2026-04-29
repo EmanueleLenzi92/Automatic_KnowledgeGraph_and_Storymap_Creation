@@ -1,0 +1,302 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "ITALY",
+                "original_value": "Italy",
+                "Wikidata_ID": "Q38"
+            },
+            {
+                "originalKey": "UNIMOL",
+                "original_value": "University of Molise",
+                "Wikidata_ID": "Q1093340"
+            },
+            {
+                "originalKey": "UNIPI",
+                "original_value": "University of Pisa",
+                "Wikidata_ID": "Q645663"
+            },
+            {
+                "originalKey": "agriturism",
+                "original_value": "Agriturismo",
+                "Wikidata_ID": "Q1956672"
+            },
+            {
+                "originalKey": "SES",
+                "original_value": "Social and Ecological Systems",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "cornigliese sheeps",
+                "original_value": "Cornigliese sheep",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "felt pad",
+                "original_value": "Felt",
+                "Wikidata_ID": "Q189964"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Northern Apennines - Tuscan-Emilian Apennines",
+                "original_value": "Tuscan-Emilian Apennines",
+                "Wikidata_ID": "Q1285"
+            },
+            {
+                "originalKey": "Tizzano Val Parma",
+                "original_value": "Tizzano Val Parma",
+                "Wikidata_ID": "Q100951"
+            },
+            {
+                "originalKey": "Province of Parma",
+                "original_value": "Province of Parma",
+                "Wikidata_ID": "Q16228"
+            },
+            {
+                "originalKey": "Emilia-Romagna",
+                "original_value": "Emilia-Romagna",
+                "Wikidata_ID": "Q1263"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "organic scheme",
+                "original_value": "Organic farming",
+                "Wikidata_ID": "Q165647"
+            },
+            {
+                "originalKey": "agritourism",
+                "original_value": "Agritourism",
+                "Wikidata_ID": "Q1956672"
+            },
+            {
+                "originalKey": "didactic farm",
+                "original_value": "Farm school",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "agritourism",
+                "original_value": "Agritourism",
+                "Wikidata_ID": "Q1956672"
+            },
+            {
+                "originalKey": "mountain products",
+                "original_value": "Mountain agriculture",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "swimming pools",
+                "original_value": "Swimming pool",
+                "Wikidata_ID": "Q1501"
+            },
+            {
+                "originalKey": "fitness centers",
+                "original_value": "Fitness center",
+                "Wikidata_ID": "Q1065656"
+            },
+            {
+                "originalKey": "riding stables",
+                "original_value": "Riding school",
+                "Wikidata_ID": "Q1621657"
+            },
+            {
+                "originalKey": "tennis courts",
+                "original_value": "Tennis court",
+                "Wikidata_ID": "Q741118"
+            },
+            {
+                "originalKey": "volleyball",
+                "original_value": "Volleyball",
+                "Wikidata_ID": "Q1734"
+            },
+            {
+                "originalKey": "football",
+                "original_value": "Football",
+                "Wikidata_ID": "Q1081491"
+            },
+            {
+                "originalKey": "ice rink",
+                "original_value": "Ice skating rink",
+                "Wikidata_ID": "Q1282870"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "innovations",
+                "original_value": "Innovation",
+                "Wikidata_ID": "Q174165"
+            },
+            {
+                "originalKey": "formation",
+                "original_value": "Education",
+                "Wikidata_ID": "Q8434"
+            },
+            {
+                "originalKey": "information",
+                "original_value": "Information",
+                "Wikidata_ID": "Q11028"
+            },
+            {
+                "originalKey": "rural life",
+                "original_value": "Rural life",
+                "Wikidata_ID": "Q175185"
+            },
+            {
+                "originalKey": "VC",
+                "original_value": "Venture capital",
+                "Wikidata_ID": "Q219409"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Endogenous",
+                "original_value": "Endogenous growth theory",
+                "Wikidata_ID": "Q576355"
+            },
+            {
+                "originalKey": "didactic farm",
+                "original_value": "Farm",
+                "Wikidata_ID": "Q131596"
+            },
+            {
+                "originalKey": "New products",
+                "original_value": "Product innovation",
+                "Wikidata_ID": "Q7247768"
+            },
+            {
+                "originalKey": "Cropland",
+                "original_value": "Cropland",
+                "Wikidata_ID": "Q3395383"
+            },
+            {
+                "originalKey": "Grassland",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            },
+            {
+                "originalKey": "Natural land",
+                "original_value": "Land use",
+                "Wikidata_ID": "Q1165944"
+            },
+            {
+                "originalKey": "Natural assets",
+                "original_value": "Natural capital",
+                "Wikidata_ID": "Q1540268"
+            },
+            {
+                "originalKey": "cultural",
+                "original_value": "Cultural heritage",
+                "Wikidata_ID": "Q210272"
+            }
+        ]
+    }
+]

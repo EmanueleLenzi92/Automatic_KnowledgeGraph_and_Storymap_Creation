@@ -1,0 +1,396 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "SERBIA",
+                "original_value": "Serbia",
+                "Wikidata_ID": "Q403"
+            },
+            {
+                "originalKey": "Livestock husbandry",
+                "original_value": "Livestock farming",
+                "Wikidata_ID": "Q103459"
+            },
+            {
+                "originalKey": "Sjenica lamb",
+                "original_value": "Lamb",
+                "Wikidata_ID": "Q366735"
+            },
+            {
+                "originalKey": "PDO product",
+                "original_value": "Protected designation of origin",
+                "Wikidata_ID": "Q13439060"
+            },
+            {
+                "originalKey": "HACCP",
+                "original_value": "Hazard Analysis and Critical Control Points",
+                "Wikidata_ID": "Q279454"
+            },
+            {
+                "originalKey": "Halal certification",
+                "original_value": "Halal",
+                "Wikidata_ID": "Q177823"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Western Serbia",
+                "original_value": "Western Serbia",
+                "Wikidata_ID": "Q25469402"
+            },
+            {
+                "originalKey": "Dinaric Alps",
+                "original_value": "Dinaric Alps",
+                "Wikidata_ID": "Q189915"
+            },
+            {
+                "originalKey": "Pester Highlands",
+                "original_value": "Pester Highlands",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Sjenica",
+                "original_value": "Sjenica",
+                "Wikidata_ID": "Q994217"
+            },
+            {
+                "originalKey": "Tutin",
+                "original_value": "Tutin",
+                "Wikidata_ID": "Q7856942"
+            },
+            {
+                "originalKey": "Novi Pazar",
+                "original_value": "Novi Pazar",
+                "Wikidata_ID": "Q202453"
+            },
+            {
+                "originalKey": "Zlatibor District",
+                "original_value": "Zlatibor District",
+                "Wikidata_ID": "Q478278"
+            },
+            {
+                "originalKey": "Raska District",
+                "original_value": "Raska District",
+                "Wikidata_ID": "Q1061082"
+            },
+            {
+                "originalKey": "Ramstar site",
+                "original_value": "Ramsar Convention",
+                "Wikidata_ID": "Q170170"
+            },
+            {
+                "originalKey": "Uvac Lake",
+                "original_value": "Uvac Special Nature Reserve",
+                "Wikidata_ID": "Q2936920"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            },
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Special nature reserve area",
+                "original_value": "Nature reserve",
+                "Wikidata_ID": "Q179049"
+            },
+            {
+                "originalKey": "Sjenica lamb meat",
+                "original_value": "Lamb",
+                "Wikidata_ID": "Q366735"
+            },
+            {
+                "originalKey": "sheep Sjenica cheese",
+                "original_value": "Cheese",
+                "Wikidata_ID": "Q10943"
+            },
+            {
+                "originalKey": "PDO",
+                "original_value": "Protected designation of origin",
+                "Wikidata_ID": "Q13439060"
+            },
+            {
+                "originalKey": "organic production",
+                "original_value": "Organic farming",
+                "Wikidata_ID": "Q165647"
+            },
+            {
+                "originalKey": "rural tourism",
+                "original_value": "Rural tourism",
+                "Wikidata_ID": "Q367125"
+            },
+            {
+                "originalKey": "e-commerce",
+                "original_value": "E-commerce",
+                "Wikidata_ID": "Q484847"
+            },
+            {
+                "originalKey": "halal meat",
+                "original_value": "Halal",
+                "Wikidata_ID": "Q177823"
+            },
+            {
+                "originalKey": "Middle East",
+                "original_value": "Middle East",
+                "Wikidata_ID": "Q7204"
+            },
+            {
+                "originalKey": "Turkey",
+                "original_value": "Turkey",
+                "Wikidata_ID": "Q43"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Montenegro",
+                "original_value": "Montenegro",
+                "Wikidata_ID": "Q236"
+            },
+            {
+                "originalKey": "Bosnia and Herzegovina",
+                "original_value": "Bosnia and Herzegovina",
+                "Wikidata_ID": "Q225"
+            },
+            {
+                "originalKey": "Albania",
+                "original_value": "Albania",
+                "Wikidata_ID": "Q222"
+            },
+            {
+                "originalKey": "cheese",
+                "original_value": "Cheese",
+                "Wikidata_ID": "Q10943"
+            },
+            {
+                "originalKey": "dry meat",
+                "original_value": "Dried meat",
+                "Wikidata_ID": "Q1753272"
+            },
+            {
+                "originalKey": "Highland mountains grazing systems",
+                "original_value": "Transhumance",
+                "Wikidata_ID": "Q4657754"
+            },
+            {
+                "originalKey": "small and middle size farms",
+                "original_value": "Family farm",
+                "Wikidata_ID": "Q5433334"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "sheep",
+                "original_value": "Sheep",
+                "Wikidata_ID": "Q7368"
+            },
+            {
+                "originalKey": "Ecosystems",
+                "original_value": "Ecosystem",
+                "Wikidata_ID": "Q37813"
+            },
+            {
+                "originalKey": "climate change",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            },
+            {
+                "originalKey": "Family farming",
+                "original_value": "Family farm",
+                "Wikidata_ID": "Q5433334"
+            },
+            {
+                "originalKey": "pollution",
+                "original_value": "Pollution",
+                "Wikidata_ID": "Q58734"
+            },
+            {
+                "originalKey": "Special nature reserve area",
+                "original_value": "Nature reserve",
+                "Wikidata_ID": "Q179049"
+            },
+            {
+                "originalKey": "grazing system",
+                "original_value": "Grazing",
+                "Wikidata_ID": "Q3239189"
+            },
+            {
+                "originalKey": "Montenegro",
+                "original_value": "Montenegro",
+                "Wikidata_ID": "Q236"
+            },
+            {
+                "originalKey": "Bosnia and Albania",
+                "original_value": "Bosnia and Herzegovina",
+                "Wikidata_ID": "Q225"
+            },
+            {
+                "originalKey": "slaughter houses",
+                "original_value": "Abattoir",
+                "Wikidata_ID": "Q385557"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "organic production",
+                "original_value": "Organic farming",
+                "Wikidata_ID": "Q165647"
+            },
+            {
+                "originalKey": "agroecological production",
+                "original_value": "Agroecology",
+                "Wikidata_ID": "Q396338"
+            },
+            {
+                "originalKey": "GI protection",
+                "original_value": "Geographical indication",
+                "Wikidata_ID": "Q325668"
+            },
+            {
+                "originalKey": "e-commerce",
+                "original_value": "E-commerce",
+                "Wikidata_ID": "Q484847"
+            },
+            {
+                "originalKey": "Grassland",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            },
+            {
+                "originalKey": "Natural land",
+                "original_value": "Land use",
+                "Wikidata_ID": "Q1165944"
+            },
+            {
+                "originalKey": "Wetlands",
+                "original_value": "Wetland",
+                "Wikidata_ID": "Q170321"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "VC",
+                "original_value": "Valleys of the Crna Rijeka",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Montenegro",
+                "original_value": "Montenegro",
+                "Wikidata_ID": "Q236"
+            },
+            {
+                "originalKey": "Serbia",
+                "original_value": "Serbia",
+                "Wikidata_ID": "Q403"
+            },
+            {
+                "originalKey": "Albania",
+                "original_value": "Albania",
+                "Wikidata_ID": "Q222"
+            },
+            {
+                "originalKey": "Dry sheep meat (Sjenica stelja)",
+                "original_value": "Sjenica stelja",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Montenegrin stelja",
+                "original_value": "Sjenica stelja",
+                "Wikidata_ID": null
+            }
+        ]
+    }
+]

@@ -1,0 +1,306 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "GERMANY",
+                "original_value": "Germany",
+                "Wikidata_ID": "Q183"
+            },
+            {
+                "originalKey": "Moselle",
+                "original_value": "Moselle (river)",
+                "Wikidata_ID": "Q1667"
+            },
+            {
+                "originalKey": "Riesling",
+                "original_value": "Riesling",
+                "Wikidata_ID": "Q456471"
+            },
+            {
+                "originalKey": "Germany",
+                "original_value": "Germany",
+                "Wikidata_ID": "Q183"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Rhenish Massif",
+                "original_value": "Rhenish Massif",
+                "Wikidata_ID": "Q313834"
+            },
+            {
+                "originalKey": "Winningen",
+                "original_value": "Winningen",
+                "Wikidata_ID": "Q822358"
+            },
+            {
+                "originalKey": "Moselle",
+                "original_value": "Moselle",
+                "Wikidata_ID": "Q1667"
+            },
+            {
+                "originalKey": "Koblenz",
+                "original_value": "Koblenz",
+                "Wikidata_ID": "Q3104"
+            },
+            {
+                "originalKey": "Rhine",
+                "original_value": "Rhine",
+                "Wikidata_ID": "Q584"
+            },
+            {
+                "originalKey": "Riesling wines",
+                "original_value": "Riesling",
+                "Wikidata_ID": "Q456471"
+            },
+            {
+                "originalKey": "Bordeaux",
+                "original_value": "Bordeaux",
+                "Wikidata_ID": "Q1479"
+            },
+            {
+                "originalKey": "Burgundy",
+                "original_value": "Burgundy",
+                "Wikidata_ID": "Q1173"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Moselle",
+                "original_value": "Moselle (river)",
+                "Wikidata_ID": "Q1667"
+            },
+            {
+                "originalKey": "Apollo butterfly",
+                "original_value": "Parnassius apollo",
+                "Wikidata_ID": "Q41633"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "nature reserve",
+                "original_value": "Nature reserve",
+                "Wikidata_ID": "Q179049"
+            },
+            {
+                "originalKey": "winegrowing municipality",
+                "original_value": "Winegrowing",
+                "Wikidata_ID": "Q253140"
+            },
+            {
+                "originalKey": "most beautiful villages in Germany",
+                "original_value": "List of the most beautiful villages in Germany",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "'Moselfest'",
+                "original_value": "Moselfest",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "wine festival",
+                "original_value": "Wine festival",
+                "Wikidata_ID": "Q462100"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "vineyards",
+                "original_value": "Vineyard",
+                "Wikidata_ID": "Q22715"
+            },
+            {
+                "originalKey": "wineries",
+                "original_value": "Winery",
+                "Wikidata_ID": "Q156362"
+            },
+            {
+                "originalKey": "Organic viticulture",
+                "original_value": "Organic viticulture",
+                "Wikidata_ID": "Q176393"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "winemakers",
+                "original_value": "Winemaker",
+                "Wikidata_ID": "Q897317"
+            },
+            {
+                "originalKey": "New processes",
+                "original_value": "Process innovation",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "New marketing strategies",
+                "original_value": "Marketing strategy",
+                "Wikidata_ID": "Q1363963"
+            },
+            {
+                "originalKey": "Cropland",
+                "original_value": "Cropland",
+                "Wikidata_ID": "Q3395383"
+            },
+            {
+                "originalKey": "Vineyard area",
+                "original_value": "Vineyard",
+                "Wikidata_ID": "Q22715"
+            },
+            {
+                "originalKey": "Natural",
+                "original_value": "Nature",
+                "Wikidata_ID": "Q7860"
+            },
+            {
+                "originalKey": "Cultural",
+                "original_value": "Culture",
+                "Wikidata_ID": "Q11042"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Moselle",
+                "original_value": "Moselle",
+                "Wikidata_ID": "Q1667"
+            },
+            {
+                "originalKey": "Saar",
+                "original_value": "Saar_(river)",
+                "Wikidata_ID": "Q153972"
+            },
+            {
+                "originalKey": "Ruwer",
+                "original_value": "Ruwer",
+                "Wikidata_ID": "Q702418"
+            },
+            {
+                "originalKey": "Calmont",
+                "original_value": "Calmont_(vineyard)",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Bremm",
+                "original_value": "Bremm",
+                "Wikidata_ID": "Q113378"
+            },
+            {
+                "originalKey": "Baden",
+                "original_value": "Baden_(wine_region)",
+                "Wikidata_ID": "Q647902"
+            },
+            {
+                "originalKey": "Rheingau",
+                "original_value": "Rheingau",
+                "Wikidata_ID": "Q212376"
+            },
+            {
+                "originalKey": "Middle Rhine",
+                "original_value": "Middle_Rhine",
+                "Wikidata_ID": "Q571607"
+            }
+        ]
+    }
+]

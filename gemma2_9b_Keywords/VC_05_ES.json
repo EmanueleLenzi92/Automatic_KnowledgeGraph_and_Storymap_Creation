@@ -1,0 +1,291 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "SPAIN",
+                "original_value": "Spain",
+                "Wikidata_ID": "Q29"
+            },
+            {
+                "originalKey": "anise",
+                "original_value": "Anise",
+                "Wikidata_ID": "Q28692"
+            },
+            {
+                "originalKey": "rosolí",
+                "original_value": "Rosoli",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "pacharán",
+                "original_value": "Pacharán",
+                "Wikidata_ID": "Q1500295"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Betic Systems",
+                "original_value": "Betic Cordillera",
+                "Wikidata_ID": "Q831469"
+            },
+            {
+                "originalKey": "Rute",
+                "original_value": "Rute",
+                "Wikidata_ID": "Q592982"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Rute brandy",
+                "original_value": "Rute brandy",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "aniseed brandy",
+                "original_value": "Aniseed brandy",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Cordoba liquors tradition",
+                "original_value": "Liquor",
+                "Wikidata_ID": "Q56139"
+            },
+            {
+                "originalKey": "hydroalcoholic distillation",
+                "original_value": "Distillation",
+                "Wikidata_ID": "Q101017"
+            },
+            {
+                "originalKey": "non-alcoholic liquors",
+                "original_value": "Non-alcoholic beverage",
+                "Wikidata_ID": "Q2647467"
+            },
+            {
+                "originalKey": "tourist and cultural visits to the distilleries",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "thematic museums",
+                "original_value": "Museum",
+                "Wikidata_ID": "Q33506"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "artisan distilleries",
+                "original_value": "Artisan distillery",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Rute",
+                "original_value": "Rute",
+                "Wikidata_ID": "Q592982"
+            },
+            {
+                "originalKey": "Baena",
+                "original_value": "Baena",
+                "Wikidata_ID": "Q799734"
+            },
+            {
+                "originalKey": "province of Córdoba",
+                "original_value": "Province of Córdoba",
+                "Wikidata_ID": "Q345198"
+            },
+            {
+                "originalKey": "green anise seed",
+                "original_value": "Anise",
+                "Wikidata_ID": "Q28692"
+            },
+            {
+                "originalKey": "Pimpinella Anisum",
+                "original_value": "Anise",
+                "Wikidata_ID": "Q28692"
+            },
+            {
+                "originalKey": "province of Malaga",
+                "original_value": "Province of Málaga",
+                "Wikidata_ID": "Q95028"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "aniseed-flavoured spirits",
+                "original_value": "Anisette",
+                "Wikidata_ID": "Q548940"
+            },
+            {
+                "originalKey": "lower alcohol degree beverages",
+                "original_value": "Low-alcohol beer",
+                "Wikidata_ID": "Q524679"
+            },
+            {
+                "originalKey": "seventies' industrial crisis",
+                "original_value": "1970s economic crisis",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "VC",
+                "original_value": "Venture capital",
+                "Wikidata_ID": "Q219409"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Innovation",
+                "original_value": "Innovation",
+                "Wikidata_ID": "Q174165"
+            },
+            {
+                "originalKey": "New products",
+                "original_value": "Product development",
+                "Wikidata_ID": "Q1395034"
+            },
+            {
+                "originalKey": "New marketing strategies",
+                "original_value": "Marketing strategy",
+                "Wikidata_ID": "Q1363963"
+            },
+            {
+                "originalKey": "brandy and spirits' production system",
+                "original_value": "Distillation",
+                "Wikidata_ID": "Q101017"
+            },
+            {
+                "originalKey": "Social and cultural",
+                "original_value": "Culture",
+                "Wikidata_ID": "Q11042"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "aniseed brandy",
+                "original_value": "Anise liqueur",
+                "Wikidata_ID": "Q548940"
+            },
+            {
+                "originalKey": "Andalusia",
+                "original_value": "Andalusia",
+                "Wikidata_ID": "Q5783"
+            },
+            {
+                "originalKey": "Cazalla de la Sierra",
+                "original_value": "Cazalla de la Sierra",
+                "Wikidata_ID": "Q1445283"
+            },
+            {
+                "originalKey": "Sierra Morena",
+                "original_value": "Sierra Morena",
+                "Wikidata_ID": "Q686362"
+            }
+        ]
+    }
+]

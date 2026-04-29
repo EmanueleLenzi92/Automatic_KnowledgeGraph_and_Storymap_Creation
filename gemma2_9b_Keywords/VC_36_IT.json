@@ -1,0 +1,271 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "ITALY UNIMOL and UNIPI",
+                "original_value": "University of Molise",
+                "Wikidata_ID": "Q1093340"
+            },
+            {
+                "originalKey": "Podolica",
+                "original_value": "Podolica",
+                "Wikidata_ID": "Q3393110"
+            },
+            {
+                "originalKey": "'Caciocavallo dei Monti Dauni'",
+                "original_value": "Caciocavallo",
+                "Wikidata_ID": "Q293037"
+            },
+            {
+                "originalKey": "'Traditional Food Italian Product'",
+                "original_value": "Protected Designation of Origin",
+                "Wikidata_ID": "Q13439060"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Southern Appennines",
+                "original_value": "Southern Apennines",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Monteleone di Puglia",
+                "original_value": "Monteleone di Puglia",
+                "Wikidata_ID": "Q51936"
+            },
+            {
+                "originalKey": "Sub-Appenines Dauno",
+                "original_value": "Daunia",
+                "Wikidata_ID": "Q1172997"
+            },
+            {
+                "originalKey": "Puglia",
+                "original_value": "Apulia",
+                "Wikidata_ID": "Q1447"
+            },
+            {
+                "originalKey": "Basilicata",
+                "original_value": "Basilicata",
+                "Wikidata_ID": "Q1452"
+            },
+            {
+                "originalKey": "Campania",
+                "original_value": "Campania",
+                "Wikidata_ID": "Q1438"
+            },
+            {
+                "originalKey": "'Irpinia'",
+                "original_value": "Irpinia",
+                "Wikidata_ID": "Q782189"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Caciocavallo cheese",
+                "original_value": "Caciocavallo",
+                "Wikidata_ID": "Q293037"
+            },
+            {
+                "originalKey": "'Traditional Food Italian Product'",
+                "original_value": "Protected Designation of Origin",
+                "Wikidata_ID": "Q13439060"
+            },
+            {
+                "originalKey": "'Podolica'",
+                "original_value": "Podolica",
+                "Wikidata_ID": "Q3393110"
+            },
+            {
+                "originalKey": "e-commerce",
+                "original_value": "E-commerce",
+                "Wikidata_ID": "Q484847"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Podolica",
+                "original_value": "Podolica",
+                "Wikidata_ID": "Q3393110"
+            },
+            {
+                "originalKey": "Frisona",
+                "original_value": "Frisian cattle",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Pezzata Rossa",
+                "original_value": "Pezzata Rossa",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Caciocavallo cheese",
+                "original_value": "Caciocavallo",
+                "Wikidata_ID": "Q293037"
+            },
+            {
+                "originalKey": "transumanza",
+                "original_value": "Transhumance",
+                "Wikidata_ID": "Q4657754"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "e-commerce",
+                "original_value": "E-commerce",
+                "Wikidata_ID": "Q484847"
+            },
+            {
+                "originalKey": "agritourism",
+                "original_value": "Agritourism",
+                "Wikidata_ID": "Q1956672"
+            },
+            {
+                "originalKey": "Grassland",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            },
+            {
+                "originalKey": "Forestry",
+                "original_value": "Forestry",
+                "Wikidata_ID": "Q38112"
+            },
+            {
+                "originalKey": "Natural land",
+                "original_value": "Land use",
+                "Wikidata_ID": "Q1165944"
+            },
+            {
+                "originalKey": "New marketing strategies",
+                "original_value": "Marketing strategy",
+                "Wikidata_ID": "Q1363963"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Province of Foggia",
+                "original_value": "Province of Foggia",
+                "Wikidata_ID": "Q15129"
+            },
+            {
+                "originalKey": "Gargano",
+                "original_value": "Gargano",
+                "Wikidata_ID": "Q763332"
+            },
+            {
+                "originalKey": "Monti Dauni",
+                "original_value": "Monti Dauni",
+                "Wikidata_ID": "Q681035"
+            }
+        ]
+    }
+]

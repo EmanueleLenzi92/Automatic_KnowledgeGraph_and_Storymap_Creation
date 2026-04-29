@@ -1,0 +1,276 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "SLOVAKIA",
+                "original_value": "Slovakia",
+                "Wikidata_ID": "Q214"
+            },
+            {
+                "originalKey": "mineral water",
+                "original_value": "Mineral water",
+                "Wikidata_ID": "Q178921"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Slovak Carpathians",
+                "original_value": "Slovak_Carpathians",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Liptovská osada",
+                "original_value": "Liptovská_osada",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "National Parc Nízke Tatry",
+                "original_value": "Nízke_Tatry",
+                "Wikidata_ID": "Q558893"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "mineral water",
+                "original_value": "Mineral water",
+                "Wikidata_ID": "Q178921"
+            },
+            {
+                "originalKey": "drinking water",
+                "original_value": "Drinking water",
+                "Wikidata_ID": "Q7892"
+            },
+            {
+                "originalKey": "Czech Republic",
+                "original_value": "Czech Republic",
+                "Wikidata_ID": "Q213"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local water spring",
+                "original_value": "Spring (geology)",
+                "Wikidata_ID": "Q124714"
+            },
+            {
+                "originalKey": "Raspberry",
+                "original_value": "Raspberry",
+                "Wikidata_ID": "Q13179"
+            },
+            {
+                "originalKey": "Blackthorn",
+                "original_value": "Blackthorn",
+                "Wikidata_ID": "Q129018"
+            },
+            {
+                "originalKey": "Red currant",
+                "original_value": "Redcurrant",
+                "Wikidata_ID": "Q146661"
+            },
+            {
+                "originalKey": "Gooseberry",
+                "original_value": "Gooseberry",
+                "Wikidata_ID": "Q17638951"
+            },
+            {
+                "originalKey": "Rosehip",
+                "original_value": "Rose hip",
+                "Wikidata_ID": "Q46740"
+            },
+            {
+                "originalKey": "Elderberry flower",
+                "original_value": "Elderflower",
+                "Wikidata_ID": "Q131448"
+            },
+            {
+                "originalKey": "Dandelion",
+                "original_value": "Dandelion",
+                "Wikidata_ID": "Q30024"
+            },
+            {
+                "originalKey": "Chamomile",
+                "original_value": "Chamomile",
+                "Wikidata_ID": "Q14169150"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "mineral water",
+                "original_value": "Mineral water",
+                "Wikidata_ID": "Q178921"
+            },
+            {
+                "originalKey": "plastic bottles",
+                "original_value": "Plastic bottle",
+                "Wikidata_ID": "Q1757946"
+            },
+            {
+                "originalKey": "climate change",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            },
+            {
+                "originalKey": "drought",
+                "original_value": "Drought",
+                "Wikidata_ID": "Q43059"
+            },
+            {
+                "originalKey": "groundwater",
+                "original_value": "Groundwater",
+                "Wikidata_ID": "Q161598"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "VC (Value Chain)",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Endogenous",
+                "original_value": "Endogenous growth theory",
+                "Wikidata_ID": "Q576355"
+            },
+            {
+                "originalKey": "Forestry",
+                "original_value": "Forestry",
+                "Wikidata_ID": "Q38112"
+            },
+            {
+                "originalKey": "Natural land",
+                "original_value": "Land use",
+                "Wikidata_ID": "Q1165944"
+            },
+            {
+                "originalKey": "Meadows with wild herbs",
+                "original_value": "Meadow",
+                "Wikidata_ID": "Q7777019"
+            },
+            {
+                "originalKey": "Natural and cultural",
+                "original_value": "Cultural heritage",
+                "Wikidata_ID": "Q210272"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Slovakia",
+                "original_value": "Slovakia",
+                "Wikidata_ID": "Q214"
+            },
+            {
+                "originalKey": "mineral springs",
+                "original_value": "Mineral spring",
+                "Wikidata_ID": "Q1365924"
+            },
+            {
+                "originalKey": "NUTS3",
+                "original_value": "Nomenclature of Territorial Units for Statistics",
+                "Wikidata_ID": "Q193083"
+            }
+        ]
+    }
+]

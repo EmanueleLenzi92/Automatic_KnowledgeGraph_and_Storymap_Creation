@@ -1,0 +1,287 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "FRANCE",
+                "original_value": "France",
+                "Wikidata_ID": "Q142"
+            },
+            {
+                "originalKey": "poultry farming",
+                "original_value": "Poultry farming",
+                "Wikidata_ID": "Q861182"
+            },
+            {
+                "originalKey": "organic",
+                "original_value": "Organic farming",
+                "Wikidata_ID": "Q165647"
+            },
+            {
+                "originalKey": "cooperative",
+                "original_value": "Cooperative",
+                "Wikidata_ID": "Q4539"
+            },
+            {
+                "originalKey": "eggs",
+                "original_value": "Egg",
+                "Wikidata_ID": "Q17147"
+            },
+            {
+                "originalKey": "chicken meat",
+                "original_value": "Chicken",
+                "Wikidata_ID": "Q780"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Drome Valley",
+                "original_value": "Drôme",
+                "Wikidata_ID": "Q3364"
+            },
+            {
+                "originalKey": "Drome departement",
+                "original_value": "Drôme",
+                "Wikidata_ID": "Q3364"
+            },
+            {
+                "originalKey": "Pre Alps",
+                "original_value": "Préalpes",
+                "Wikidata_ID": "Q2064507"
+            },
+            {
+                "originalKey": "Vercors Natural Park",
+                "original_value": "Vercors Regional Nature Park",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Provence",
+                "original_value": "Provence",
+                "Wikidata_ID": "Q101081"
+            },
+            {
+                "originalKey": "Rhône",
+                "original_value": "Rhone",
+                "Wikidata_ID": "Q602"
+            },
+            {
+                "originalKey": "Drôme River",
+                "original_value": "Drôme",
+                "Wikidata_ID": "Q3364"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "poultry farming",
+                "original_value": "Poultry farming",
+                "Wikidata_ID": "Q861182"
+            },
+            {
+                "originalKey": "aviculture products",
+                "original_value": "Aviculture",
+                "Wikidata_ID": "Q2481478"
+            },
+            {
+                "originalKey": "laying hens",
+                "original_value": "Laying hen",
+                "Wikidata_ID": "Q861182"
+            },
+            {
+                "originalKey": "cooperative model",
+                "original_value": "Cooperative",
+                "Wikidata_ID": "Q4539"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Organic poultry farming",
+                "original_value": "Organic poultry",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "green manure",
+                "original_value": "Green manure",
+                "Wikidata_ID": "Q954381"
+            },
+            {
+                "originalKey": "local production",
+                "original_value": "Local food",
+                "Wikidata_ID": "Q2674120"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "poultry farming",
+                "original_value": "Poultry farming",
+                "Wikidata_ID": "Q861182"
+            },
+            {
+                "originalKey": "climate change",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            },
+            {
+                "originalKey": "water scarcity",
+                "original_value": "Water scarcity",
+                "Wikidata_ID": "Q5376358"
+            },
+            {
+                "originalKey": "local marketing strategy",
+                "original_value": "Local marketing",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "cooperative actors",
+                "original_value": "Cooperatives",
+                "Wikidata_ID": "Q4539"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Poultry farming",
+                "original_value": "Poultry farming",
+                "Wikidata_ID": "Q861182"
+            },
+            {
+                "originalKey": "cooperative model",
+                "original_value": "Cooperative",
+                "Wikidata_ID": "Q4539"
+            },
+            {
+                "originalKey": "New processes",
+                "original_value": "Process innovation",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "New marketing strategies",
+                "original_value": "Marketing strategy",
+                "Wikidata_ID": "Q1363963"
+            },
+            {
+                "originalKey": "New governance systems",
+                "original_value": "Corporate governance",
+                "Wikidata_ID": "Q380767"
+            },
+            {
+                "originalKey": "Cropland",
+                "original_value": "Cropland",
+                "Wikidata_ID": "Q3395383"
+            },
+            {
+                "originalKey": "Natural assets",
+                "original_value": "Natural capital",
+                "Wikidata_ID": "Q1540268"
+            },
+            {
+                "originalKey": "social assets",
+                "original_value": "Social capital",
+                "Wikidata_ID": "Q214693"
+            }
+        ]
+    }
+]

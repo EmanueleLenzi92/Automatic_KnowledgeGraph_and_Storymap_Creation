@@ -1,0 +1,207 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "SPAIN",
+                "original_value": "Spain",
+                "Wikidata_ID": "Q29"
+            },
+            {
+                "originalKey": "Starlight Foundation",
+                "original_value": "Starlight Foundation",
+                "Wikidata_ID": "Q7602075"
+            },
+            {
+                "originalKey": "UNESCO",
+                "original_value": "United Nations Educational, Scientific and Cultural Organization",
+                "Wikidata_ID": "Q7809"
+            },
+            {
+                "originalKey": "International Astronomical Union",
+                "original_value": "International Astronomical Union",
+                "Wikidata_ID": "Q6867"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Sierra Morena",
+                "original_value": "Sierra Morena",
+                "Wikidata_ID": "Q686362"
+            },
+            {
+                "originalKey": "Montoro",
+                "original_value": "Montoro",
+                "Wikidata_ID": "Q1375851"
+            },
+            {
+                "originalKey": "Iberian Lynx",
+                "original_value": "Iberian lynx",
+                "Wikidata_ID": "Q129727"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "light pollution",
+                "original_value": "Light pollution",
+                "Wikidata_ID": "Q180644"
+            },
+            {
+                "originalKey": "urban sprawl",
+                "original_value": "Urban sprawl",
+                "Wikidata_ID": "Q192042"
+            },
+            {
+                "originalKey": "sustainable tourism",
+                "original_value": "Sustainable tourism",
+                "Wikidata_ID": "Q1344240"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "night sky",
+                "original_value": "Night sky",
+                "Wikidata_ID": "Q1153471"
+            },
+            {
+                "originalKey": "sustainable tourism",
+                "original_value": "Sustainable tourism",
+                "Wikidata_ID": "Q1344240"
+            },
+            {
+                "originalKey": "tourism model",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Starlight Reserves",
+                "original_value": "Dark-sky reserve",
+                "Wikidata_ID": "Q3457162"
+            },
+            {
+                "originalKey": "astronomy",
+                "original_value": "Astronomy",
+                "Wikidata_ID": "Q333"
+            },
+            {
+                "originalKey": "Night sky",
+                "original_value": "Night sky",
+                "Wikidata_ID": "Q1153471"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Sierra Morena",
+                "original_value": "Sierra_Morena",
+                "Wikidata_ID": "Q686362"
+            },
+            {
+                "originalKey": "Pedroches Reserve",
+                "original_value": "Parque_Natural_de_las_Sierra_y_Cañadas_del_Guadalquivir",
+                "Wikidata_ID": null
+            }
+        ]
+    }
+]

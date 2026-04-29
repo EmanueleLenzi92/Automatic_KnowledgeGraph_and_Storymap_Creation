@@ -1,0 +1,272 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "SPAIN",
+                "original_value": "Spain",
+                "Wikidata_ID": "Q29"
+            },
+            {
+                "originalKey": "Sierra Morena Cordobesa",
+                "original_value": "Sierra Morena",
+                "Wikidata_ID": "Q686362"
+            },
+            {
+                "originalKey": "deer",
+                "original_value": "Deer",
+                "Wikidata_ID": "Q23390"
+            },
+            {
+                "originalKey": "Mediterranean forests",
+                "original_value": "Mediterranean forest",
+                "Wikidata_ID": "Q144012"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Sierra Morena",
+                "original_value": "Sierra Morena",
+                "Wikidata_ID": "Q686362"
+            },
+            {
+                "originalKey": "Hornachuelos",
+                "original_value": "Hornachuelos",
+                "Wikidata_ID": "Q1443790"
+            },
+            {
+                "originalKey": "Hornachuelos Natural Park",
+                "original_value": "Hornachuelos Natural Park",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "holm oaks",
+                "original_value": "Holm oak",
+                "Wikidata_ID": "Q104552567"
+            },
+            {
+                "originalKey": "cork oaks",
+                "original_value": "Cork oak",
+                "Wikidata_ID": "Q156137"
+            },
+            {
+                "originalKey": "willows",
+                "original_value": "Willow",
+                "Wikidata_ID": "Q36050"
+            },
+            {
+                "originalKey": "ashes",
+                "original_value": "Ash tree",
+                "Wikidata_ID": "Q128887"
+            },
+            {
+                "originalKey": "alders",
+                "original_value": "Alder",
+                "Wikidata_ID": "Q25239"
+            },
+            {
+                "originalKey": "El Retortillo",
+                "original_value": "Embalse de El Retortillo",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Bembezar",
+                "original_value": "Embalse de Bembezar",
+                "Wikidata_ID": "Q5369433"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "natural assets",
+                "original_value": "Natural resources",
+                "Wikidata_ID": "Q188460"
+            },
+            {
+                "originalKey": "traditional dishes",
+                "original_value": "Cuisine",
+                "Wikidata_ID": "Q1778821"
+            },
+            {
+                "originalKey": "regional heritage",
+                "original_value": "Cultural heritage",
+                "Wikidata_ID": "Q210272"
+            },
+            {
+                "originalKey": "traditional practices",
+                "original_value": "Tradition",
+                "Wikidata_ID": "Q82821"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "hunting sector",
+                "original_value": "Hunting",
+                "Wikidata_ID": "Q36963"
+            },
+            {
+                "originalKey": "industralization",
+                "original_value": "Industrialization",
+                "Wikidata_ID": "Q202398"
+            },
+            {
+                "originalKey": "natural ecosystems",
+                "original_value": "Ecosystem",
+                "Wikidata_ID": "Q37813"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "VC (Value Chain)",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Forestry",
+                "original_value": "Forestry",
+                "Wikidata_ID": "Q38112"
+            },
+            {
+                "originalKey": "Natural land",
+                "original_value": "Land use",
+                "Wikidata_ID": "Q1165944"
+            },
+            {
+                "originalKey": "Natural",
+                "original_value": "Nature",
+                "Wikidata_ID": "Q7860"
+            },
+            {
+                "originalKey": "cultural",
+                "original_value": "Culture",
+                "Wikidata_ID": "Q11042"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Sierra Morena",
+                "original_value": "Sierra Morena",
+                "Wikidata_ID": "Q686362"
+            },
+            {
+                "originalKey": "Huelva",
+                "original_value": "Huelva",
+                "Wikidata_ID": "Q12246"
+            },
+            {
+                "originalKey": "Seville",
+                "original_value": "Seville",
+                "Wikidata_ID": "Q8717"
+            },
+            {
+                "originalKey": "Córdoba",
+                "original_value": "Córdoba",
+                "Wikidata_ID": "Q900722"
+            },
+            {
+                "originalKey": "Jaén",
+                "original_value": "Jaén",
+                "Wikidata_ID": "Q230847"
+            }
+        ]
+    }
+]

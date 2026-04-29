@@ -1,0 +1,242 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "HUNGARY",
+                "original_value": "Hungary",
+                "Wikidata_ID": "Q28"
+            },
+            {
+                "originalKey": "Homemade pasta",
+                "original_value": "Pasta",
+                "Wikidata_ID": "Q178"
+            },
+            {
+                "originalKey": "social enterprise",
+                "original_value": "Social enterprise",
+                "Wikidata_ID": "Q1071015"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Northern Medium Mountains",
+                "original_value": "Northern Hungarian Mountains",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Múcsony",
+                "original_value": "Múcsony",
+                "Wikidata_ID": "Q1089706"
+            },
+            {
+                "originalKey": "Kazincbarcika district",
+                "original_value": "Kazincbarcika District",
+                "Wikidata_ID": "Q1043071"
+            },
+            {
+                "originalKey": "Miskolc",
+                "original_value": "Miskolc",
+                "Wikidata_ID": "Q102397"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "local authority",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "public employment programme",
+                "original_value": "Public employment service",
+                "Wikidata_ID": "Q1690950"
+            },
+            {
+                "originalKey": "social economy",
+                "original_value": "Social economy",
+                "Wikidata_ID": "Q568301"
+            },
+            {
+                "originalKey": "Roma",
+                "original_value": "Roma people",
+                "Wikidata_ID": "Q8060"
+            },
+            {
+                "originalKey": "social enterprise",
+                "original_value": "Social enterprise",
+                "Wikidata_ID": "Q1071015"
+            },
+            {
+                "originalKey": "sustainable production",
+                "original_value": "Sustainable production",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "eggs",
+                "original_value": "Egg",
+                "Wikidata_ID": "Q17147"
+            },
+            {
+                "originalKey": "flour",
+                "original_value": "Flour",
+                "Wikidata_ID": "Q36465"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Climate change",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            },
+            {
+                "originalKey": "viruses",
+                "original_value": "Virus",
+                "Wikidata_ID": "Q808"
+            },
+            {
+                "originalKey": "extreme weather conditions",
+                "original_value": "Extreme weather",
+                "Wikidata_ID": "Q1277161"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "social enterprise",
+                "original_value": "Social enterprise",
+                "Wikidata_ID": "Q1071015"
+            },
+            {
+                "originalKey": "New governance systems",
+                "original_value": "Governance",
+                "Wikidata_ID": "Q1553864"
+            },
+            {
+                "originalKey": "Cropland",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "hen house",
+                "original_value": "Poultry farming",
+                "Wikidata_ID": "Q861182"
+            },
+            {
+                "originalKey": "Natural assets",
+                "original_value": "Natural capital",
+                "Wikidata_ID": "Q1540268"
+            },
+            {
+                "originalKey": "social assets",
+                "original_value": "Social capital",
+                "Wikidata_ID": "Q214693"
+            }
+        ]
+    }
+]

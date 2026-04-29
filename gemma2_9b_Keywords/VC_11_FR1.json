@@ -1,0 +1,272 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "FRANCE",
+                "original_value": "France",
+                "Wikidata_ID": "Q142"
+            },
+            {
+                "originalKey": "Drome",
+                "original_value": "Drôme",
+                "Wikidata_ID": "Q3364"
+            },
+            {
+                "originalKey": "Global Gap",
+                "original_value": "GlobalG.A.P.",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Organic Agriculture",
+                "original_value": "Organic farming",
+                "Wikidata_ID": "Q165647"
+            },
+            {
+                "originalKey": "Drôme Garlic PGI",
+                "original_value": "Protected geographical indication",
+                "Wikidata_ID": "Q363268"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Drome Valley",
+                "original_value": "Drôme",
+                "Wikidata_ID": "Q3364"
+            },
+            {
+                "originalKey": "Drome departement",
+                "original_value": "Drôme",
+                "Wikidata_ID": "Q3364"
+            },
+            {
+                "originalKey": "Pre Alps",
+                "original_value": "Préalpes",
+                "Wikidata_ID": "Q2064507"
+            },
+            {
+                "originalKey": "Vercors Natural Park",
+                "original_value": "Vercors Regional Nature Park",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Provence",
+                "original_value": "Provence",
+                "Wikidata_ID": "Q101081"
+            },
+            {
+                "originalKey": "Rhône",
+                "original_value": "Rhone",
+                "Wikidata_ID": "Q602"
+            },
+            {
+                "originalKey": "Drôme River",
+                "original_value": "Drôme",
+                "Wikidata_ID": "Q3364"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Garlic production",
+                "original_value": "Garlic",
+                "Wikidata_ID": "Q23400"
+            },
+            {
+                "originalKey": "Drôme",
+                "original_value": "Drôme",
+                "Wikidata_ID": "Q3364"
+            },
+            {
+                "originalKey": "IGP Ail Dromois",
+                "original_value": "Protected designation of origin",
+                "Wikidata_ID": "Q13439060"
+            },
+            {
+                "originalKey": "organic agriculture",
+                "original_value": "Organic farming",
+                "Wikidata_ID": "Q165647"
+            },
+            {
+                "originalKey": "GIE (economic interest group)",
+                "original_value": "Group of economic interest",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "garlic culture",
+                "original_value": "Garlic",
+                "Wikidata_ID": "Q23400"
+            },
+            {
+                "originalKey": "rotation in filed crops",
+                "original_value": "Crop rotation",
+                "Wikidata_ID": "Q191258"
+            },
+            {
+                "originalKey": "GIE",
+                "original_value": "Groupement d'intérêt économique",
+                "Wikidata_ID": "Q3118017"
+            },
+            {
+                "originalKey": "IGP",
+                "original_value": "Indication géographique protégée",
+                "Wikidata_ID": "Q363268"
+            },
+            {
+                "originalKey": "Organic Agriculture",
+                "original_value": "Organic farming",
+                "Wikidata_ID": "Q165647"
+            },
+            {
+                "originalKey": "french food heritage",
+                "original_value": "French cuisine",
+                "Wikidata_ID": "Q6661"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Garlic culture",
+                "original_value": "Garlic",
+                "Wikidata_ID": "Q23400"
+            },
+            {
+                "originalKey": "VC",
+                "original_value": "Venture capital",
+                "Wikidata_ID": "Q219409"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "innovation",
+                "original_value": "Innovation",
+                "Wikidata_ID": "Q174165"
+            },
+            {
+                "originalKey": "Cropland",
+                "original_value": "Cropland",
+                "Wikidata_ID": "Q3395383"
+            },
+            {
+                "originalKey": "Natural",
+                "original_value": "Nature",
+                "Wikidata_ID": "Q7860"
+            },
+            {
+                "originalKey": "social",
+                "original_value": "Society",
+                "Wikidata_ID": "Q8425"
+            },
+            {
+                "originalKey": "cultural",
+                "original_value": "Culture",
+                "Wikidata_ID": "Q11042"
+            }
+        ]
+    }
+]

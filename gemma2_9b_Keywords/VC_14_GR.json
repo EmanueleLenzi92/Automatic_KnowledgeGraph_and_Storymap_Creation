@@ -1,0 +1,316 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "GREECE",
+                "original_value": "Greece",
+                "Wikidata_ID": "Q41"
+            },
+            {
+                "originalKey": "Prickly pear",
+                "original_value": "Opuntia",
+                "Wikidata_ID": "Q158991"
+            },
+            {
+                "originalKey": "Crete",
+                "original_value": "Crete",
+                "Wikidata_ID": "Q34374"
+            },
+            {
+                "originalKey": "SES",
+                "original_value": "Social and ecological systems",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Dikti Mountain",
+                "original_value": "Mount Dikte",
+                "Wikidata_ID": "Q1225372"
+            },
+            {
+                "originalKey": "VIANNOS",
+                "original_value": " Viannos",
+                "Wikidata_ID": "Q693813"
+            },
+            {
+                "originalKey": "Pinus brutia",
+                "original_value": "Turkish pine",
+                "Wikidata_ID": "Q628329"
+            },
+            {
+                "originalKey": "Quercus coccifera",
+                "original_value": "Kermes oak",
+                "Wikidata_ID": "Q158178"
+            },
+            {
+                "originalKey": "Cupressus sempervirens",
+                "original_value": "Italian cypress",
+                "Wikidata_ID": "Q147513"
+            },
+            {
+                "originalKey": "Quercus ilex",
+                "original_value": "Holm oak",
+                "Wikidata_ID": "Q104552567"
+            },
+            {
+                "originalKey": "Acer sempervirens",
+                "original_value": "Cretan maple",
+                "Wikidata_ID": "Q1788044"
+            },
+            {
+                "originalKey": "Dittany",
+                "original_value": "Origanum dictamnus",
+                "Wikidata_ID": "Q1227336"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Prickly pears",
+                "original_value": "Prickly pear",
+                "Wikidata_ID": "Q7242704"
+            },
+            {
+                "originalKey": "Dicti landscape",
+                "original_value": "Dikteon Andron",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Minoan Land Cooperative",
+                "original_value": "Minoan civilization",
+                "Wikidata_ID": "Q134178"
+            },
+            {
+                "originalKey": "Opuntia Spirit",
+                "original_value": "Tequila",
+                "Wikidata_ID": "Q122195"
+            },
+            {
+                "originalKey": "Cretan Τequila",
+                "original_value": "Tequila",
+                "Wikidata_ID": "Q122195"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Dicti area",
+                "original_value": "Dikteon Cave",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Crete",
+                "original_value": "Crete",
+                "Wikidata_ID": "Q34374"
+            },
+            {
+                "originalKey": "Prickly pear",
+                "original_value": "Opuntia",
+                "Wikidata_ID": "Q158991"
+            },
+            {
+                "originalKey": "dairy industry",
+                "original_value": "Dairy industry",
+                "Wikidata_ID": "Q637776"
+            },
+            {
+                "originalKey": "agro-industries",
+                "original_value": "Agroindustry",
+                "Wikidata_ID": "Q1148482"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Prickly pear cactus",
+                "original_value": "Opuntia",
+                "Wikidata_ID": "Q158991"
+            },
+            {
+                "originalKey": "pharmaceutical",
+                "original_value": "Pharmaceutical",
+                "Wikidata_ID": "Q12140"
+            },
+            {
+                "originalKey": "nutraceutical",
+                "original_value": "Nutraceuticals",
+                "Wikidata_ID": "Q533025"
+            },
+            {
+                "originalKey": "livestock",
+                "original_value": "Livestock",
+                "Wikidata_ID": "Q103459"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Endogenous",
+                "original_value": "Endogenous growth theory",
+                "Wikidata_ID": "Q576355"
+            },
+            {
+                "originalKey": "prickly pear juices",
+                "original_value": "Prickly pear",
+                "Wikidata_ID": "Q7242704"
+            },
+            {
+                "originalKey": "diabetes",
+                "original_value": "Diabetes",
+                "Wikidata_ID": "Q12206"
+            },
+            {
+                "originalKey": "Natural land",
+                "original_value": "Land use",
+                "Wikidata_ID": "Q1165944"
+            },
+            {
+                "originalKey": "natural fertilizers",
+                "original_value": "Organic fertilizer",
+                "Wikidata_ID": "Q539815"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Prickly pear",
+                "original_value": "Opuntia",
+                "Wikidata_ID": "Q158991"
+            },
+            {
+                "originalKey": "southern Spain",
+                "original_value": "Andalusia",
+                "Wikidata_ID": "Q5783"
+            },
+            {
+                "originalKey": "Mediterranean",
+                "original_value": "Mediterranean Sea",
+                "Wikidata_ID": "Q4918"
+            },
+            {
+                "originalKey": "France",
+                "original_value": "France",
+                "Wikidata_ID": "Q142"
+            },
+            {
+                "originalKey": "Greece",
+                "original_value": "Greece",
+                "Wikidata_ID": "Q41"
+            },
+            {
+                "originalKey": "Italy",
+                "original_value": "Italy",
+                "Wikidata_ID": "Q38"
+            },
+            {
+                "originalKey": "Turkey",
+                "original_value": "Turkey",
+                "Wikidata_ID": "Q43"
+            }
+        ]
+    }
+]

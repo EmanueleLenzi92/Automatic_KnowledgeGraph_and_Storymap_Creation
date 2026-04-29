@@ -1,0 +1,321 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "TURKEY",
+                "original_value": "Turkey",
+                "Wikidata_ID": "Q43"
+            },
+            {
+                "originalKey": "apple farmers",
+                "original_value": "Apple farming",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "supermarket retailers",
+                "original_value": "Supermarket",
+                "Wikidata_ID": "Q180846"
+            },
+            {
+                "originalKey": "diseases and pests",
+                "original_value": "Plant disease",
+                "Wikidata_ID": "Q2662845"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Bey mountains",
+                "original_value": "Bey Mountains",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Elmalı",
+                "original_value": "Elmalı",
+                "Wikidata_ID": "Q1013462"
+            },
+            {
+                "originalKey": "Antalya Province",
+                "original_value": "Antalya Province",
+                "Wikidata_ID": "Q40249"
+            },
+            {
+                "originalKey": "Mediterranean region of Turkey",
+                "original_value": "Mediterranean Region, Turkey",
+                "Wikidata_ID": "Q155552"
+            },
+            {
+                "originalKey": "Korkuteli",
+                "original_value": "Korkuteli",
+                "Wikidata_ID": "Q1004462"
+            },
+            {
+                "originalKey": "Antalya",
+                "original_value": "Antalya",
+                "Wikidata_ID": "Q6487"
+            },
+            {
+                "originalKey": "Beydağları range",
+                "original_value": "Bey Mountains",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "western Taurus Mountains",
+                "original_value": "Taurus Mountains",
+                "Wikidata_ID": "Q172556"
+            },
+            {
+                "originalKey": "Lake Avlan",
+                "original_value": "Lake Avlan",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "cedar forest",
+                "original_value": "Cedar forest",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Turkey",
+                "original_value": "Turkey",
+                "Wikidata_ID": "Q43"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "apple",
+                "original_value": "Apple",
+                "Wikidata_ID": "Q89"
+            },
+            {
+                "originalKey": "Bey mountains",
+                "original_value": "Bey Mountains",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Turkish Statistical Institute (TurkStat)",
+                "original_value": "Turkish Statistical Institute",
+                "Wikidata_ID": "Q1375058"
+            },
+            {
+                "originalKey": "Starking",
+                "original_value": "Starking apple",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Golden",
+                "original_value": "Golden Delicious",
+                "Wikidata_ID": "Q201996"
+            },
+            {
+                "originalKey": "Gala",
+                "original_value": "Gala apple",
+                "Wikidata_ID": "Q494259"
+            },
+            {
+                "originalKey": "Granny Smith",
+                "original_value": "Granny Smith apple",
+                "Wikidata_ID": "Q506040"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Apple",
+                "original_value": "Apple",
+                "Wikidata_ID": "Q89"
+            },
+            {
+                "originalKey": "Elmalı",
+                "original_value": "Elmalı",
+                "Wikidata_ID": "Q1013462"
+            },
+            {
+                "originalKey": "orchards",
+                "original_value": "Orchard",
+                "Wikidata_ID": "Q236371"
+            },
+            {
+                "originalKey": "cultural heritage",
+                "original_value": "Cultural heritage",
+                "Wikidata_ID": "Q210272"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "apple production",
+                "original_value": "Apple production",
+                "Wikidata_ID": "Q89"
+            },
+            {
+                "originalKey": "diseases",
+                "original_value": "Plant disease",
+                "Wikidata_ID": "Q2662845"
+            },
+            {
+                "originalKey": "climate change",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            },
+            {
+                "originalKey": "drought",
+                "original_value": "Drought",
+                "Wikidata_ID": "Q43059"
+            },
+            {
+                "originalKey": "family labour",
+                "original_value": "Family farm",
+                "Wikidata_ID": "Q5433334"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "VC (Value Chain)",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Cropland",
+                "original_value": "Cropland",
+                "Wikidata_ID": "Q3395383"
+            },
+            {
+                "originalKey": "Natural",
+                "original_value": "Natural capital",
+                "Wikidata_ID": "Q1540268"
+            },
+            {
+                "originalKey": "social and cultural",
+                "original_value": "Social capital",
+                "Wikidata_ID": "Q214693"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Apple",
+                "original_value": "Apple Inc.",
+                "Wikidata_ID": "Q312"
+            },
+            {
+                "originalKey": "value chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Switzerland",
+                "original_value": "Switzerland",
+                "Wikidata_ID": "Q39"
+            },
+            {
+                "originalKey": "Turkey",
+                "original_value": "Turkey",
+                "Wikidata_ID": "Q43"
+            },
+            {
+                "originalKey": "apple varieties",
+                "original_value": "Apple cultivars",
+                "Wikidata_ID": "Q493703"
+            }
+        ]
+    }
+]

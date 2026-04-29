@@ -1,0 +1,371 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "SLOVAKIA",
+                "original_value": "Slovakia",
+                "Wikidata_ID": "Q214"
+            },
+            {
+                "originalKey": "VC (Value Chain)",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "livestock pasture",
+                "original_value": "Pasture",
+                "Wikidata_ID": "Q30121"
+            },
+            {
+                "originalKey": "milk processing",
+                "original_value": "Dairy processing",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "farmers and shepherds",
+                "original_value": "Shepherd",
+                "Wikidata_ID": "Q81710"
+            },
+            {
+                "originalKey": "milk processors",
+                "original_value": "Dairy processor",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "traders",
+                "original_value": "Trader",
+                "Wikidata_ID": "Q3536375"
+            },
+            {
+                "originalKey": "SES",
+                "original_value": "Social and economic system",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "tourism",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Slovak Carpathians",
+                "original_value": "Slovak_Carpathians",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Važec",
+                "original_value": "Važec",
+                "Wikidata_ID": "Q1091398"
+            },
+            {
+                "originalKey": "Vysoké Tatry",
+                "original_value": "High_Tatras",
+                "Wikidata_ID": "Q690323"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Liptov",
+                "original_value": "Liptov",
+                "Wikidata_ID": "Q1521564"
+            },
+            {
+                "originalKey": "Orava",
+                "original_value": "Orava",
+                "Wikidata_ID": "Q297418"
+            },
+            {
+                "originalKey": "Spiš",
+                "original_value": "Spiš",
+                "Wikidata_ID": "Q205530"
+            },
+            {
+                "originalKey": "Gemer",
+                "original_value": "Gemer",
+                "Wikidata_ID": "Q1031515"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Grassland",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            },
+            {
+                "originalKey": "livestock",
+                "original_value": "Livestock",
+                "Wikidata_ID": "Q103459"
+            },
+            {
+                "originalKey": "milk production",
+                "original_value": "Dairy farming",
+                "Wikidata_ID": "Q14096331"
+            },
+            {
+                "originalKey": "pasture",
+                "original_value": "Pasture",
+                "Wikidata_ID": "Q30121"
+            },
+            {
+                "originalKey": "mountains",
+                "original_value": "Mountains",
+                "Wikidata_ID": "Q8502"
+            },
+            {
+                "originalKey": "cultural landscape",
+                "original_value": "Cultural landscape",
+                "Wikidata_ID": "Q1129474"
+            },
+            {
+                "originalKey": "Slovakia",
+                "original_value": "Slovakia",
+                "Wikidata_ID": "Q214"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Climate change",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            },
+            {
+                "originalKey": "milk quality",
+                "original_value": "Milk",
+                "Wikidata_ID": "Q8495"
+            },
+            {
+                "originalKey": "mountain milk",
+                "original_value": "Mountain goat",
+                "Wikidata_ID": "Q242602"
+            },
+            {
+                "originalKey": "VC",
+                "original_value": "Venture capital",
+                "Wikidata_ID": "Q219409"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "VC",
+                "original_value": "Venture_capital",
+                "Wikidata_ID": "Q219409"
+            },
+            {
+                "originalKey": "Grassland",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            },
+            {
+                "originalKey": "Natural and cultural",
+                "original_value": "Cultural_heritage",
+                "Wikidata_ID": "Q210272"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Stara Lubovna",
+                "original_value": "Stará Ľubovňa",
+                "Wikidata_ID": "Q605521"
+            },
+            {
+                "originalKey": "Spišská Nová Ves",
+                "original_value": "Spišská Nová Ves",
+                "Wikidata_ID": "Q462840"
+            },
+            {
+                "originalKey": "Poprad",
+                "original_value": "Poprad",
+                "Wikidata_ID": "Q26393"
+            },
+            {
+                "originalKey": "Levoča",
+                "original_value": "Levoča",
+                "Wikidata_ID": "Q242478"
+            },
+            {
+                "originalKey": "Kežmarok",
+                "original_value": "Kežmarok",
+                "Wikidata_ID": "Q327977"
+            },
+            {
+                "originalKey": "Gelnica",
+                "original_value": "Gelnica",
+                "Wikidata_ID": "Q842028"
+            },
+            {
+                "originalKey": "Ružomberok",
+                "original_value": "Ružomberok",
+                "Wikidata_ID": "Q27541"
+            },
+            {
+                "originalKey": "Liptovský Mikuláš",
+                "original_value": "Liptovský Mikuláš",
+                "Wikidata_ID": "Q272040"
+            },
+            {
+                "originalKey": "Dolný Kubín",
+                "original_value": "Dolný Kubín",
+                "Wikidata_ID": "Q589309"
+            },
+            {
+                "originalKey": "Námestovo",
+                "original_value": "Námestovo",
+                "Wikidata_ID": "Q377650"
+            },
+            {
+                "originalKey": "Tvrdošín",
+                "original_value": "Tvrdošín",
+                "Wikidata_ID": "Q509715"
+            },
+            {
+                "originalKey": "Valaská Dubová",
+                "original_value": "Valaská Dubová",
+                "Wikidata_ID": "Q1068562"
+            },
+            {
+                "originalKey": "Silica",
+                "original_value": "Silica",
+                "Wikidata_ID": "Q116269"
+            },
+            {
+                "originalKey": "Silická Brezová",
+                "original_value": "Silická Brezová",
+                "Wikidata_ID": "Q546033"
+            },
+            {
+                "originalKey": "Bôrka",
+                "original_value": "Bôrka",
+                "Wikidata_ID": "Q790478"
+            },
+            {
+                "originalKey": "Lúčka",
+                "original_value": "Lúčka",
+                "Wikidata_ID": "Q221309"
+            },
+            {
+                "originalKey": "Čierna Lehota",
+                "original_value": "Čierna Lehota",
+                "Wikidata_ID": "Q341427"
+            },
+            {
+                "originalKey": "Rejdová",
+                "original_value": "Rejdová",
+                "Wikidata_ID": "Q384670"
+            },
+            {
+                "originalKey": "Muránska Zdychava",
+                "original_value": "Muránska Zdychava",
+                "Wikidata_ID": "Q936115"
+            },
+            {
+                "originalKey": "Muránska Huta",
+                "original_value": "Muránska Huta",
+                "Wikidata_ID": "Q279046"
+            }
+        ]
+    }
+]

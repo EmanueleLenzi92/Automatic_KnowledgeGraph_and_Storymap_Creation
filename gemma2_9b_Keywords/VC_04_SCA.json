@@ -1,0 +1,277 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "SKANDINAVIAN UCO",
+                "original_value": "Scandinavia",
+                "Wikidata_ID": "Q21195"
+            },
+            {
+                "originalKey": "Norway",
+                "original_value": "Norway",
+                "Wikidata_ID": "Q20"
+            },
+            {
+                "originalKey": "Oppdal",
+                "original_value": "Oppdal",
+                "Wikidata_ID": "Q131756830"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Scandinavean Mountains",
+                "original_value": "Scandinavian Mountains",
+                "Wikidata_ID": "Q186547"
+            },
+            {
+                "originalKey": "Oppdal",
+                "original_value": "Oppdal",
+                "Wikidata_ID": "Q131756830"
+            },
+            {
+                "originalKey": "birch",
+                "original_value": "Birch",
+                "Wikidata_ID": "Q25243"
+            },
+            {
+                "originalKey": "cattles",
+                "original_value": "Cattle",
+                "Wikidata_ID": "Q830"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Norwegian food culture",
+                "original_value": "Cuisine of Norway",
+                "Wikidata_ID": "Q1196234"
+            },
+            {
+                "originalKey": "cured meat",
+                "original_value": "Cured meat",
+                "Wikidata_ID": "Q1503716"
+            },
+            {
+                "originalKey": "e-commerce",
+                "original_value": "E-commerce",
+                "Wikidata_ID": "Q484847"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "animals",
+                "original_value": "Animal",
+                "Wikidata_ID": "Q729"
+            },
+            {
+                "originalKey": "mountain wind",
+                "original_value": "Wind",
+                "Wikidata_ID": "Q8094"
+            },
+            {
+                "originalKey": "cured meat",
+                "original_value": "Cured meat",
+                "Wikidata_ID": "Q1503716"
+            },
+            {
+                "originalKey": "traditional meal",
+                "original_value": "Traditional food",
+                "Wikidata_ID": "Q19708506"
+            },
+            {
+                "originalKey": "food heritage",
+                "original_value": "Food culture",
+                "Wikidata_ID": "Q1361145"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Market competition",
+                "original_value": "Competition (economics)",
+                "Wikidata_ID": "Q319676"
+            },
+            {
+                "originalKey": "industrial meat corporations",
+                "original_value": "Meat industry",
+                "Wikidata_ID": "Q11828861"
+            },
+            {
+                "originalKey": "farms",
+                "original_value": "Farm",
+                "Wikidata_ID": "Q131596"
+            },
+            {
+                "originalKey": "local supply of meat",
+                "original_value": "Food supply chain",
+                "Wikidata_ID": "Q1824206"
+            },
+            {
+                "originalKey": "VC",
+                "original_value": "Venture capital",
+                "Wikidata_ID": "Q219409"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "e-commerce marketing",
+                "original_value": "E-commerce",
+                "Wikidata_ID": "Q484847"
+            },
+            {
+                "originalKey": "regional brands",
+                "original_value": "Brand",
+                "Wikidata_ID": "Q431289"
+            },
+            {
+                "originalKey": "Oppdal Smak av Fjeld",
+                "original_value": "Oppdal",
+                "Wikidata_ID": "Q131756830"
+            },
+            {
+                "originalKey": "regional labels",
+                "original_value": "Label (product)",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "producers' associations",
+                "original_value": "Producer cooperative",
+                "Wikidata_ID": "Q1939471"
+            },
+            {
+                "originalKey": "New marketing strategies",
+                "original_value": "Marketing strategy",
+                "Wikidata_ID": "Q1363963"
+            },
+            {
+                "originalKey": "Cropland",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "Grassland",
+                "original_value": "Pasture",
+                "Wikidata_ID": "Q30121"
+            },
+            {
+                "originalKey": "Mountain wind",
+                "original_value": "Wind power",
+                "Wikidata_ID": "Q43302"
+            },
+            {
+                "originalKey": "Natural",
+                "original_value": "Nature",
+                "Wikidata_ID": "Q7860"
+            },
+            {
+                "originalKey": "social",
+                "original_value": "Society",
+                "Wikidata_ID": "Q8425"
+            },
+            {
+                "originalKey": "cultural",
+                "original_value": "Culture",
+                "Wikidata_ID": "Q11042"
+            }
+        ]
+    }
+]

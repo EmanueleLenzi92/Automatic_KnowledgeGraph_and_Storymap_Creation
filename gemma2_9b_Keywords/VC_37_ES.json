@@ -1,0 +1,311 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "SPAIN ADEGUA",
+                "original_value": "Spain",
+                "Wikidata_ID": "Q29"
+            },
+            {
+                "originalKey": "gofio",
+                "original_value": "Gofio",
+                "Wikidata_ID": "Q1412378"
+            },
+            {
+                "originalKey": "Gran Canaria",
+                "original_value": "Gran Canaria",
+                "Wikidata_ID": "Q178925"
+            },
+            {
+                "originalKey": "Tenerife",
+                "original_value": "Tenerife",
+                "Wikidata_ID": "Q40846"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Gran Canaria Island",
+                "original_value": "Gran Canaria",
+                "Wikidata_ID": "Q178925"
+            },
+            {
+                "originalKey": "Telde",
+                "original_value": "Telde",
+                "Wikidata_ID": "Q55845"
+            },
+            {
+                "originalKey": "Canary Islands",
+                "original_value": "Canary Islands",
+                "Wikidata_ID": "Q5813"
+            },
+            {
+                "originalKey": "gofio",
+                "original_value": "Gofio",
+                "Wikidata_ID": "Q1412378"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Canary Islands",
+                "original_value": "Canary Islands",
+                "Wikidata_ID": "Q5813"
+            },
+            {
+                "originalKey": "Berber",
+                "original_value": "Berbers",
+                "Wikidata_ID": "Q45315"
+            },
+            {
+                "originalKey": "wheat",
+                "original_value": "Wheat",
+                "Wikidata_ID": "Q15645384"
+            },
+            {
+                "originalKey": "lentils",
+                "original_value": "Lentil",
+                "Wikidata_ID": "Q131226"
+            },
+            {
+                "originalKey": "barley",
+                "original_value": "Barley",
+                "Wikidata_ID": "Q11577"
+            },
+            {
+                "originalKey": "corn",
+                "original_value": "Corn",
+                "Wikidata_ID": "Q11575"
+            },
+            {
+                "originalKey": "millet",
+                "original_value": "Millet",
+                "Wikidata_ID": "Q259438"
+            },
+            {
+                "originalKey": "America",
+                "original_value": "Americas",
+                "Wikidata_ID": "Q828"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Canary Islands",
+                "original_value": "Canary Islands",
+                "Wikidata_ID": "Q5813"
+            },
+            {
+                "originalKey": "Argentina",
+                "original_value": "Argentina",
+                "Wikidata_ID": "Q414"
+            },
+            {
+                "originalKey": "La Palma",
+                "original_value": "La Palma",
+                "Wikidata_ID": "Q201689"
+            },
+            {
+                "originalKey": "Telde",
+                "original_value": "Telde",
+                "Wikidata_ID": "Q55845"
+            },
+            {
+                "originalKey": "Gran Canaria",
+                "original_value": "Gran Canaria",
+                "Wikidata_ID": "Q178925"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "gofio flour",
+                "original_value": "Gofio",
+                "Wikidata_ID": "Q1412378"
+            },
+            {
+                "originalKey": "biofuels",
+                "original_value": "Biofuel",
+                "Wikidata_ID": "Q128991"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "gofio",
+                "original_value": "Gofio",
+                "Wikidata_ID": "Q1412378"
+            },
+            {
+                "originalKey": "spelt",
+                "original_value": "Spelt",
+                "Wikidata_ID": "Q158767"
+            },
+            {
+                "originalKey": "organic production",
+                "original_value": "Organic farming",
+                "Wikidata_ID": "Q165647"
+            },
+            {
+                "originalKey": "Cropland",
+                "original_value": "Cropland",
+                "Wikidata_ID": "Q3395383"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Canary Islands",
+                "original_value": "Canary Islands",
+                "Wikidata_ID": "Q5813"
+            },
+            {
+                "originalKey": "Venezuela",
+                "original_value": "Venezuela",
+                "Wikidata_ID": "Q717"
+            },
+            {
+                "originalKey": "Uruguay",
+                "original_value": "Uruguay",
+                "Wikidata_ID": "Q77"
+            },
+            {
+                "originalKey": "Sahara",
+                "original_value": "Sahara Desert",
+                "Wikidata_ID": "Q6583"
+            },
+            {
+                "originalKey": "Cape Verde",
+                "original_value": "Cape Verde",
+                "Wikidata_ID": "Q1011"
+            },
+            {
+                "originalKey": "Cuba",
+                "original_value": "Cuba",
+                "Wikidata_ID": "Q241"
+            },
+            {
+                "originalKey": "United States",
+                "original_value": "United States",
+                "Wikidata_ID": "Q30"
+            },
+            {
+                "originalKey": "Nicaragua",
+                "original_value": "Nicaragua",
+                "Wikidata_ID": "Q811"
+            },
+            {
+                "originalKey": "Puerto Rico",
+                "original_value": "Puerto Rico",
+                "Wikidata_ID": "Q1183"
+            },
+            {
+                "originalKey": "Dominican Republic",
+                "original_value": "Dominican Republic",
+                "Wikidata_ID": "Q786"
+            }
+        ]
+    }
+]

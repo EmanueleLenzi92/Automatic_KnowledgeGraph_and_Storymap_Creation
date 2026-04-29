@@ -1,0 +1,296 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "GREECE",
+                "original_value": "Greece",
+                "Wikidata_ID": "Q41"
+            },
+            {
+                "originalKey": "Epirus",
+                "original_value": "Epirus",
+                "Wikidata_ID": "Q565751"
+            },
+            {
+                "originalKey": "Feta",
+                "original_value": "Feta cheese",
+                "Wikidata_ID": "Q182760"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Xerovouni/ PINDOS MOUNBTAIN RANGE",
+                "original_value": "Pindus Mountains",
+                "Wikidata_ID": "Q201582"
+            },
+            {
+                "originalKey": "Ammotopos",
+                "original_value": "Ammotopos",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Epirus",
+                "original_value": "Epirus",
+                "Wikidata_ID": "Q565751"
+            },
+            {
+                "originalKey": "Tzoumerka (Athmanika)",
+                "original_value": "Mount Tzoumerka",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Xerovouni",
+                "original_value": "Mount Xerovouni",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Ori Valtou",
+                "original_value": "Mount Ori Valtou",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Vikos-Aoos and Pindus National Parks",
+                "original_value": "Vikos-Aoos National Park",
+                "Wikidata_ID": "Q376436"
+            },
+            {
+                "originalKey": "Ioannina Prefecture",
+                "original_value": "Prefecture of Ioannina",
+                "Wikidata_ID": "Q212921"
+            },
+            {
+                "originalKey": "feta",
+                "original_value": "Feta",
+                "Wikidata_ID": "Q182760"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Epirus Feta",
+                "original_value": "Epirus feta",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "PDO product",
+                "original_value": "Protected designation of origin",
+                "Wikidata_ID": "Q13439060"
+            },
+            {
+                "originalKey": "Ammotopos",
+                "original_value": "Ammotopos",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Greece",
+                "original_value": "Greece",
+                "Wikidata_ID": "Q41"
+            },
+            {
+                "originalKey": "Epirus",
+                "original_value": "Epirus",
+                "Wikidata_ID": "Q565751"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "goat milk production",
+                "original_value": "Goat milk",
+                "Wikidata_ID": "Q1418287"
+            },
+            {
+                "originalKey": "Epirus",
+                "original_value": "Epirus",
+                "Wikidata_ID": "Q565751"
+            },
+            {
+                "originalKey": "Greece",
+                "original_value": "Greece",
+                "Wikidata_ID": "Q41"
+            },
+            {
+                "originalKey": "EU",
+                "original_value": "European Union",
+                "Wikidata_ID": "Q458"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Epirus Feta",
+                "original_value": "Feta cheese",
+                "Wikidata_ID": "Q182760"
+            },
+            {
+                "originalKey": "Ammotopos",
+                "original_value": "Ammotopos",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "communal pastures",
+                "original_value": "Pasture",
+                "Wikidata_ID": "Q30121"
+            },
+            {
+                "originalKey": "low input farming systems",
+                "original_value": "Sustainable agriculture",
+                "Wikidata_ID": "Q2751054"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Innovation",
+                "original_value": "Innovation",
+                "Wikidata_ID": "Q174165"
+            },
+            {
+                "originalKey": "Grassland",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            },
+            {
+                "originalKey": "Forestry",
+                "original_value": "Forestry",
+                "Wikidata_ID": "Q38112"
+            },
+            {
+                "originalKey": "Natural land",
+                "original_value": "Land use",
+                "Wikidata_ID": "Q1165944"
+            },
+            {
+                "originalKey": "Social and cultural",
+                "original_value": "Social capital",
+                "Wikidata_ID": "Q214693"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "PDO cheese",
+                "original_value": "Protected designation of origin",
+                "Wikidata_ID": "Q13439060"
+            },
+            {
+                "originalKey": "Epirus",
+                "original_value": "Epirus",
+                "Wikidata_ID": "Q565751"
+            },
+            {
+                "originalKey": "feta",
+                "original_value": "Feta",
+                "Wikidata_ID": "Q182760"
+            },
+            {
+                "originalKey": "Greece",
+                "original_value": "Greece",
+                "Wikidata_ID": "Q41"
+            }
+        ]
+    }
+]

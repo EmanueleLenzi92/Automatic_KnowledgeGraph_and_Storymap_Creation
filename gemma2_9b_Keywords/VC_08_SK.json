@@ -1,0 +1,266 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "SLOVAKIA",
+                "original_value": "Slovakia",
+                "Wikidata_ID": "Q214"
+            },
+            {
+                "originalKey": "crop production",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "products processing",
+                "original_value": "Food processing",
+                "Wikidata_ID": "Q627371"
+            },
+            {
+                "originalKey": "SES",
+                "original_value": "Social and economic status",
+                "Wikidata_ID": "Q1515895"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Slovak Carpathians",
+                "original_value": "Slovak_Carpathians",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Hozelec",
+                "original_value": "Hozelec",
+                "Wikidata_ID": "Q1025230"
+            },
+            {
+                "originalKey": "High Tatras",
+                "original_value": "High_Tatras",
+                "Wikidata_ID": "Q690323"
+            },
+            {
+                "originalKey": "Poprad",
+                "original_value": "Poprad",
+                "Wikidata_ID": "Q26393"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "small-scale farming",
+                "original_value": "Small-scale farming",
+                "Wikidata_ID": "Q2827199"
+            },
+            {
+                "originalKey": "cold-pressed oils",
+                "original_value": "Cold-pressed oil",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Silybum marianum",
+                "original_value": "Milk thistle",
+                "Wikidata_ID": "Q193798"
+            },
+            {
+                "originalKey": "Rapeseed oil",
+                "original_value": "Canola oil",
+                "Wikidata_ID": "Q697248"
+            },
+            {
+                "originalKey": "Hemp oil",
+                "original_value": "Hemp seed oil",
+                "Wikidata_ID": "Q1575477"
+            },
+            {
+                "originalKey": "Flax",
+                "original_value": "Linseed",
+                "Wikidata_ID": "Q45108"
+            },
+            {
+                "originalKey": "Poppy seeds",
+                "original_value": "Poppy seed",
+                "Wikidata_ID": "Q2007388"
+            },
+            {
+                "originalKey": "EU-certified organic hemp",
+                "original_value": "Organic hemp",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "e-shop",
+                "original_value": "E-commerce",
+                "Wikidata_ID": "Q484847"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "cropland",
+                "original_value": "Cropland",
+                "Wikidata_ID": "Q3395383"
+            },
+            {
+                "originalKey": "production",
+                "original_value": "Production",
+                "Wikidata_ID": "Q663143"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "niche products",
+                "original_value": "Niche market",
+                "Wikidata_ID": "Q1758705"
+            },
+            {
+                "originalKey": "small-scale production",
+                "original_value": "Small business",
+                "Wikidata_ID": "Q1109680"
+            },
+            {
+                "originalKey": "economic stability",
+                "original_value": "Economic stability",
+                "Wikidata_ID": "Q2995667"
+            },
+            {
+                "originalKey": "VC",
+                "original_value": "Venture capital",
+                "Wikidata_ID": "Q219409"
+            },
+            {
+                "originalKey": "Innovative",
+                "original_value": "Innovation",
+                "Wikidata_ID": "Q174165"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "New products",
+                "original_value": "Product development",
+                "Wikidata_ID": "Q1395034"
+            },
+            {
+                "originalKey": "Cropland",
+                "original_value": "Cropland",
+                "Wikidata_ID": "Q3395383"
+            },
+            {
+                "originalKey": "Natural",
+                "original_value": "Natural resources",
+                "Wikidata_ID": "Q188460"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "LAU2",
+                "original_value": "List of aircraft codes (LA)",
+                "Wikidata_ID": null
+            }
+        ]
+    }
+]

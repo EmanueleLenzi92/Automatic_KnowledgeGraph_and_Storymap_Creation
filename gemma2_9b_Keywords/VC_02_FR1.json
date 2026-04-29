@@ -1,0 +1,307 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "FRANCE",
+                "original_value": "France",
+                "Wikidata_ID": "Q142"
+            },
+            {
+                "originalKey": "Drôme valley",
+                "original_value": "Drome",
+                "Wikidata_ID": "Q3364"
+            },
+            {
+                "originalKey": "Agneau de sisteron",
+                "original_value": "Sisteron",
+                "Wikidata_ID": "Q271085"
+            },
+            {
+                "originalKey": "EU",
+                "original_value": "European Union",
+                "Wikidata_ID": "Q458"
+            },
+            {
+                "originalKey": "wolf",
+                "original_value": "Wolf",
+                "Wikidata_ID": "Q18498"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Drome Valley",
+                "original_value": "Drôme",
+                "Wikidata_ID": "Q3364"
+            },
+            {
+                "originalKey": "Drome departement",
+                "original_value": "Drôme",
+                "Wikidata_ID": "Q3364"
+            },
+            {
+                "originalKey": "Pre Alps",
+                "original_value": "Préalpes",
+                "Wikidata_ID": "Q2064507"
+            },
+            {
+                "originalKey": "Vercors Natural Park",
+                "original_value": "Vercors Regional Nature Park",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Provence",
+                "original_value": "Provence",
+                "Wikidata_ID": "Q101081"
+            },
+            {
+                "originalKey": "Rhône",
+                "original_value": "Rhone",
+                "Wikidata_ID": "Q602"
+            },
+            {
+                "originalKey": "Drôme River",
+                "original_value": "Drôme",
+                "Wikidata_ID": "Q3364"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local slaughtering",
+                "original_value": "Slaughterhouse",
+                "Wikidata_ID": "Q385557"
+            },
+            {
+                "originalKey": "direct sales",
+                "original_value": "Direct marketing",
+                "Wikidata_ID": "Q677073"
+            },
+            {
+                "originalKey": "'Agneau de sisteron'",
+                "original_value": "Sisteron lamb",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "climate change",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            },
+            {
+                "originalKey": "silvopastoralism",
+                "original_value": "Silvopasture",
+                "Wikidata_ID": "Q7517181"
+            },
+            {
+                "originalKey": "organic sheep meet",
+                "original_value": "Organic farming",
+                "Wikidata_ID": "Q165647"
+            },
+            {
+                "originalKey": "'Plan Pastoral Territorial'",
+                "original_value": "Pastoralism",
+                "Wikidata_ID": "Q9056738"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "sylvopastoralism",
+                "original_value": "Sylvopasture",
+                "Wikidata_ID": "Q7517181"
+            },
+            {
+                "originalKey": "ecopasturing",
+                "original_value": "Ecograzing",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "local added value",
+                "original_value": "Local economic development",
+                "Wikidata_ID": "Q6664344"
+            },
+            {
+                "originalKey": "local employment",
+                "original_value": "Employment",
+                "Wikidata_ID": "Q656365"
+            },
+            {
+                "originalKey": "local food heritage",
+                "original_value": "Food culture",
+                "Wikidata_ID": "Q1361145"
+            },
+            {
+                "originalKey": "traditional jobs and know how",
+                "original_value": "Traditional knowledge",
+                "Wikidata_ID": "Q1428168"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Drôme valley",
+                "original_value": "Drome",
+                "Wikidata_ID": "Q3364"
+            },
+            {
+                "originalKey": "wolf",
+                "original_value": "Wolf",
+                "Wikidata_ID": "Q18498"
+            },
+            {
+                "originalKey": "EU",
+                "original_value": "European Union",
+                "Wikidata_ID": "Q458"
+            },
+            {
+                "originalKey": "VC",
+                "original_value": "Venture capital",
+                "Wikidata_ID": "Q219409"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Local slaughtering",
+                "original_value": "Slaughterhouse",
+                "Wikidata_ID": "Q385557"
+            },
+            {
+                "originalKey": "Agneau de sisteron",
+                "original_value": "Sisteron lamb",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "silvopastoralism",
+                "original_value": "Silvopasture",
+                "Wikidata_ID": "Q7517181"
+            },
+            {
+                "originalKey": "Grassland",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            },
+            {
+                "originalKey": "Natural land",
+                "original_value": "Land cover",
+                "Wikidata_ID": "Q3001793"
+            },
+            {
+                "originalKey": "Natural assets",
+                "original_value": "Natural capital",
+                "Wikidata_ID": "Q1540268"
+            },
+            {
+                "originalKey": "social assets",
+                "original_value": "Social capital",
+                "Wikidata_ID": "Q214693"
+            },
+            {
+                "originalKey": "cultural assets",
+                "original_value": "Cultural capital",
+                "Wikidata_ID": "Q918002"
+            }
+        ]
+    }
+]

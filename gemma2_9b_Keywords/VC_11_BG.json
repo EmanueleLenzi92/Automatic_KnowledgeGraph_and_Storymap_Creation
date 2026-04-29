@@ -1,0 +1,272 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "BULGARIA",
+                "original_value": "Bulgaria",
+                "Wikidata_ID": "Q219"
+            },
+            {
+                "originalKey": "Borovets",
+                "original_value": "Borovets",
+                "Wikidata_ID": "Q894120"
+            },
+            {
+                "originalKey": "Rila Mountains",
+                "original_value": "Rila Mountains",
+                "Wikidata_ID": "Q191795"
+            },
+            {
+                "originalKey": "World Cup Alpine Skiing",
+                "original_value": "FIS Alpine Ski World Cup",
+                "Wikidata_ID": "Q982"
+            },
+            {
+                "originalKey": "Federation Internationale de Ski (FIS)",
+                "original_value": "International Ski Federation",
+                "Wikidata_ID": "Q212928"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Rila Mountains",
+                "original_value": "Rila Mountains",
+                "Wikidata_ID": "Q191795"
+            },
+            {
+                "originalKey": "Samokov Municipality",
+                "original_value": "Samokov",
+                "Wikidata_ID": "Q388070"
+            },
+            {
+                "originalKey": "Sofia Province",
+                "original_value": "Sofia Province",
+                "Wikidata_ID": "Q202904"
+            },
+            {
+                "originalKey": "Western Stara Planina",
+                "original_value": "Stara Planina",
+                "Wikidata_ID": "Q170427"
+            },
+            {
+                "originalKey": "Sredna Gora",
+                "original_value": "Sredna Gora",
+                "Wikidata_ID": "Q525263"
+            },
+            {
+                "originalKey": "Plana",
+                "original_value": "Plana (mountain)",
+                "Wikidata_ID": "Q2199504"
+            },
+            {
+                "originalKey": "Vitosha mountains",
+                "original_value": "Vitosha Mountain",
+                "Wikidata_ID": "Q378943"
+            },
+            {
+                "originalKey": "Bulgaria",
+                "original_value": "Bulgaria",
+                "Wikidata_ID": "Q219"
+            },
+            {
+                "originalKey": "Balkan Peninsula",
+                "original_value": "Balkan Peninsula",
+                "Wikidata_ID": "Q23522"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Borovets",
+                "original_value": "Borovets",
+                "Wikidata_ID": "Q894120"
+            },
+            {
+                "originalKey": "Sofia Province",
+                "original_value": "Sofia Province",
+                "Wikidata_ID": "Q202904"
+            },
+            {
+                "originalKey": "Bulgaria",
+                "original_value": "Bulgaria",
+                "Wikidata_ID": "Q219"
+            },
+            {
+                "originalKey": "World Cup",
+                "original_value": "FIS Alpine Ski World Cup",
+                "Wikidata_ID": "Q982"
+            },
+            {
+                "originalKey": "cross-country skiing",
+                "original_value": "Cross-country skiing",
+                "Wikidata_ID": "Q18544844"
+            },
+            {
+                "originalKey": "biathlon",
+                "original_value": "Biathlon",
+                "Wikidata_ID": "Q166788"
+            },
+            {
+                "originalKey": "Balkan Holidays",
+                "original_value": "Balkan Holidays",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Rila mountains",
+                "original_value": "Rila Mountains",
+                "Wikidata_ID": "Q191795"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "ski resorts",
+                "original_value": "Ski resort",
+                "Wikidata_ID": "Q130003"
+            },
+            {
+                "originalKey": "climate change",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            },
+            {
+                "originalKey": "bed and breakfast",
+                "original_value": "Bed and breakfast",
+                "Wikidata_ID": "Q367914"
+            },
+            {
+                "originalKey": "hotels",
+                "original_value": "Hotel",
+                "Wikidata_ID": "Q27686"
+            },
+            {
+                "originalKey": "spas",
+                "original_value": "Spa",
+                "Wikidata_ID": "Q1341387"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "VC",
+                "original_value": "Venture_capital",
+                "Wikidata_ID": "Q219409"
+            },
+            {
+                "originalKey": "Grassland",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            },
+            {
+                "originalKey": "Forestry",
+                "original_value": "Forestry",
+                "Wikidata_ID": "Q38112"
+            },
+            {
+                "originalKey": "Natural",
+                "original_value": "Nature",
+                "Wikidata_ID": "Q7860"
+            }
+        ]
+    }
+]

@@ -1,0 +1,262 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "SPAIN",
+                "original_value": "Spain",
+                "Wikidata_ID": "Q29"
+            },
+            {
+                "originalKey": "Sierra Morena",
+                "original_value": "Sierra Morena",
+                "Wikidata_ID": "Q686362"
+            },
+            {
+                "originalKey": "Andalusian government",
+                "original_value": "Government of Andalusia",
+                "Wikidata_ID": "Q2743342"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Sierra Morena",
+                "original_value": "Sierra Morena",
+                "Wikidata_ID": "Q686362"
+            },
+            {
+                "originalKey": "Aracena",
+                "original_value": "Aracena",
+                "Wikidata_ID": "Q624511"
+            },
+            {
+                "originalKey": "Natural Park of Aracena and Picos de Aroche",
+                "original_value": "Natural Park of Aracena and Picos de Aroche",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Iberian ham",
+                "original_value": "Jamón ibérico",
+                "Wikidata_ID": "Q4774679"
+            },
+            {
+                "originalKey": "Museo del Jamón",
+                "original_value": "Museo del Jamón",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Ruta de Jabugo",
+                "original_value": "Ruta del jamón ibérico",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Iberian ham",
+                "original_value": "Jamón ibérico",
+                "Wikidata_ID": "Q4774679"
+            },
+            {
+                "originalKey": "bird-watching",
+                "original_value": "Birdwatching",
+                "Wikidata_ID": "Q685629"
+            },
+            {
+                "originalKey": "sustainable rural tourism",
+                "original_value": "Sustainable tourism",
+                "Wikidata_ID": "Q1344240"
+            },
+            {
+                "originalKey": "E-commerce",
+                "original_value": "E-commerce",
+                "Wikidata_ID": "Q484847"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourism",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "sustainable tourism",
+                "original_value": "Sustainable tourism",
+                "Wikidata_ID": "Q1344240"
+            },
+            {
+                "originalKey": "seasonality of emplyment",
+                "original_value": "Seasonality (economics)",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Los Pedroches",
+                "original_value": "Los Pedroches",
+                "Wikidata_ID": "Q1117207"
+            },
+            {
+                "originalKey": "Jabugo Iberian ham",
+                "original_value": "Jamón ibérico de Jabugo",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Orniturismo",
+                "original_value": "Birdwatching",
+                "Wikidata_ID": "Q685629"
+            },
+            {
+                "originalKey": "European Regional Development Fund",
+                "original_value": "European Regional Development Fund",
+                "Wikidata_ID": "Q1361297"
+            },
+            {
+                "originalKey": "Cropland",
+                "original_value": "Cropland",
+                "Wikidata_ID": "Q3395383"
+            },
+            {
+                "originalKey": "Grassland",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            },
+            {
+                "originalKey": "Forestry",
+                "original_value": "Forestry",
+                "Wikidata_ID": "Q38112"
+            },
+            {
+                "originalKey": "Natural land",
+                "original_value": "Natural land",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Urban areas",
+                "original_value": "Urban area",
+                "Wikidata_ID": "Q702492"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Sierra de Aracena and Picos de Aroche Natural Park",
+                "original_value": "Sierra de Aracena y Picos de Aroche Natural Park",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Sierra Norte Sevillana",
+                "original_value": "Sierra Norte de Sevilla",
+                "Wikidata_ID": "Q15847542"
+            },
+            {
+                "originalKey": "Sierra Morena Cordobesa",
+                "original_value": "Sierra Morena",
+                "Wikidata_ID": "Q686362"
+            },
+            {
+                "originalKey": "Andújar Natural Park",
+                "original_value": "Andújar Natural Park",
+                "Wikidata_ID": null
+            }
+        ]
+    }
+]

@@ -1,0 +1,296 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "SCOTLAND HUTTON",
+                "original_value": "Scotland",
+                "Wikidata_ID": "Q22"
+            },
+            {
+                "originalKey": "Gwent Valley",
+                "original_value": "Blaenau Gwent",
+                "Wikidata_ID": "Q596885"
+            },
+            {
+                "originalKey": "Welsh",
+                "original_value": "Welsh language",
+                "Wikidata_ID": "Q9309"
+            },
+            {
+                "originalKey": "Beeswax",
+                "original_value": "Beeswax",
+                "Wikidata_ID": "Q143739"
+            },
+            {
+                "originalKey": "Sirhowy Valley Honeybee",
+                "original_value": "Sirhowy Valley",
+                "Wikidata_ID": "Q7530204"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "West Wales",
+                "original_value": "West Wales",
+                "Wikidata_ID": "Q3094812"
+            },
+            {
+                "originalKey": "Blaenau Gwent",
+                "original_value": "Blaenau Gwent",
+                "Wikidata_ID": "Q596885"
+            },
+            {
+                "originalKey": "South Wales",
+                "original_value": "South Wales",
+                "Wikidata_ID": "Q1286223"
+            },
+            {
+                "originalKey": "Brecon Beacons National park",
+                "original_value": "Brecon Beacons National Park",
+                "Wikidata_ID": "Q15052206"
+            },
+            {
+                "originalKey": "Ebbw Vale",
+                "original_value": "Ebbw Vale",
+                "Wikidata_ID": "Q2297559"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "honey",
+                "original_value": "Honey",
+                "Wikidata_ID": "Q10987"
+            },
+            {
+                "originalKey": "beeswax",
+                "original_value": "Beeswax",
+                "Wikidata_ID": "Q143739"
+            },
+            {
+                "originalKey": "Southern Wales",
+                "original_value": "South Wales",
+                "Wikidata_ID": "Q1286223"
+            },
+            {
+                "originalKey": "single-use plastics",
+                "original_value": "Single-use plastic",
+                "Wikidata_ID": "Q1194058"
+            },
+            {
+                "originalKey": "foodwaste",
+                "original_value": "Food waste",
+                "Wikidata_ID": "Q18919"
+            },
+            {
+                "originalKey": "beeswax candles",
+                "original_value": "Candle",
+                "Wikidata_ID": "Q12888135"
+            },
+            {
+                "originalKey": "food wraps",
+                "original_value": "Food wrap",
+                "Wikidata_ID": "Q356700"
+            },
+            {
+                "originalKey": "skincare",
+                "original_value": "Skin care",
+                "Wikidata_ID": "Q1294114"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "beeswax",
+                "original_value": "Beeswax",
+                "Wikidata_ID": "Q143739"
+            },
+            {
+                "originalKey": "honey",
+                "original_value": "Honey",
+                "Wikidata_ID": "Q10987"
+            },
+            {
+                "originalKey": "beekeeping",
+                "original_value": "Beekeeping",
+                "Wikidata_ID": "Q176353"
+            },
+            {
+                "originalKey": "Welsh honey/ beeswax products",
+                "original_value": "Honey",
+                "Wikidata_ID": "Q10987"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "bees",
+                "original_value": "Bee",
+                "Wikidata_ID": "Q7391"
+            },
+            {
+                "originalKey": "beeswax",
+                "original_value": "Beeswax",
+                "Wikidata_ID": "Q143739"
+            },
+            {
+                "originalKey": "honey",
+                "original_value": "Honey",
+                "Wikidata_ID": "Q10987"
+            },
+            {
+                "originalKey": "BREXIT",
+                "original_value": "Brexit",
+                "Wikidata_ID": "Q7888194"
+            },
+            {
+                "originalKey": "COVID",
+                "original_value": "COVID-19 pandemic",
+                "Wikidata_ID": "Q81068910"
+            },
+            {
+                "originalKey": "climate change",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "candles",
+                "original_value": "Candle",
+                "Wikidata_ID": "Q12888135"
+            },
+            {
+                "originalKey": "skincare",
+                "original_value": "Skincare",
+                "Wikidata_ID": "Q1294114"
+            },
+            {
+                "originalKey": "food wraps",
+                "original_value": "Food wrap",
+                "Wikidata_ID": "Q356700"
+            },
+            {
+                "originalKey": "Natural land",
+                "original_value": "Land use",
+                "Wikidata_ID": "Q1165944"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "beeswax",
+                "original_value": "Beeswax",
+                "Wikidata_ID": "Q143739"
+            },
+            {
+                "originalKey": "honey",
+                "original_value": "Honey",
+                "Wikidata_ID": "Q10987"
+            }
+        ]
+    }
+]

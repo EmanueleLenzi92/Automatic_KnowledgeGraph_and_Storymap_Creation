@@ -1,0 +1,301 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "SPAIN ADEGUA",
+                "original_value": "Spain",
+                "Wikidata_ID": "Q29"
+            },
+            {
+                "originalKey": "Botillo del Bierzo",
+                "original_value": "Botillo del Bierzo",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Castilla y León",
+                "original_value": "Castile and León",
+                "Wikidata_ID": "Q5739"
+            },
+            {
+                "originalKey": "Madrid",
+                "original_value": "Madrid",
+                "Wikidata_ID": "Q2807"
+            },
+            {
+                "originalKey": "Galicia",
+                "original_value": "Galicia",
+                "Wikidata_ID": "Q29381506"
+            },
+            {
+                "originalKey": "Catalonia",
+                "original_value": "Catalonia",
+                "Wikidata_ID": "Q5705"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Leon Mountains",
+                "original_value": "León Mountains",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Ponferrada",
+                "original_value": "Ponferrada",
+                "Wikidata_ID": "Q12164"
+            },
+            {
+                "originalKey": "El Bierzo",
+                "original_value": "El Bierzo",
+                "Wikidata_ID": "Q780060"
+            },
+            {
+                "originalKey": "province of León",
+                "original_value": "Province of León",
+                "Wikidata_ID": "Q71140"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "LAU",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "km2",
+                "original_value": "Square kilometer",
+                "Wikidata_ID": "Q712226"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "botillo",
+                "original_value": "Botillo",
+                "Wikidata_ID": "Q3326450"
+            },
+            {
+                "originalKey": "chorizo",
+                "original_value": "Chorizo",
+                "Wikidata_ID": "Q23374"
+            },
+            {
+                "originalKey": "El Bierzo",
+                "original_value": "Bierzo",
+                "Wikidata_ID": "Q780060"
+            },
+            {
+                "originalKey": "Protected Geographical Indication Botillo del Bierzo",
+                "original_value": "Protected designation of origin",
+                "Wikidata_ID": "Q13439060"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "ribs",
+                "original_value": "Ribs",
+                "Wikidata_ID": "Q2576226"
+            },
+            {
+                "originalKey": "pig's tail",
+                "original_value": "Pig's tail",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "tongue",
+                "original_value": "Tongue",
+                "Wikidata_ID": "Q9614"
+            },
+            {
+                "originalKey": "cheek",
+                "original_value": "Cheek (anatomy)",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "shoulder",
+                "original_value": "Shoulder",
+                "Wikidata_ID": "Q16363"
+            },
+            {
+                "originalKey": "backbone",
+                "original_value": "Backbone",
+                "Wikidata_ID": "Q482853"
+            },
+            {
+                "originalKey": "paprika",
+                "original_value": "Paprika",
+                "Wikidata_ID": "Q3127593"
+            },
+            {
+                "originalKey": "garlic",
+                "original_value": "Garlic",
+                "Wikidata_ID": "Q23400"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "El Bierzo",
+                "original_value": "Bierzo",
+                "Wikidata_ID": "Q780060"
+            },
+            {
+                "originalKey": "PGI",
+                "original_value": "Protected geographical indication",
+                "Wikidata_ID": "Q363268"
+            },
+            {
+                "originalKey": "VC",
+                "original_value": "Venture capital",
+                "Wikidata_ID": "Q219409"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "regulation and certification mechanisms",
+                "original_value": "Certification",
+                "Wikidata_ID": "Q374814"
+            },
+            {
+                "originalKey": "online marketing",
+                "original_value": "Online marketing",
+                "Wikidata_ID": "Q624902"
+            },
+            {
+                "originalKey": "New marketing strategies",
+                "original_value": "Marketing strategy",
+                "Wikidata_ID": "Q1363963"
+            },
+            {
+                "originalKey": "Cultural",
+                "original_value": "Culture",
+                "Wikidata_ID": "Q11042"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "European regions",
+                "original_value": "Europe",
+                "Wikidata_ID": "Q46"
+            },
+            {
+                "originalKey": "pig",
+                "original_value": "Pig",
+                "Wikidata_ID": "Q787"
+            },
+            {
+                "originalKey": "territorial identity",
+                "original_value": "Regionalism",
+                "Wikidata_ID": "Q811302"
+            },
+            {
+                "originalKey": "local brands",
+                "original_value": "Brand",
+                "Wikidata_ID": "Q431289"
+            },
+            {
+                "originalKey": "certifications",
+                "original_value": "Certification",
+                "Wikidata_ID": "Q374814"
+            },
+            {
+                "originalKey": "local ecosystem",
+                "original_value": "Ecosystem",
+                "Wikidata_ID": "Q37813"
+            }
+        ]
+    }
+]

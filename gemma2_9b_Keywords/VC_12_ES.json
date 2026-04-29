@@ -1,0 +1,286 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "SPAIN",
+                "original_value": "Spain",
+                "Wikidata_ID": "Q29"
+            },
+            {
+                "originalKey": "Ribeira Sacra",
+                "original_value": "Ribeira Sacra",
+                "Wikidata_ID": "Q624736"
+            },
+            {
+                "originalKey": "PDO",
+                "original_value": "Protected designation of origin",
+                "Wikidata_ID": "Q13439060"
+            },
+            {
+                "originalKey": "PGI",
+                "original_value": "Protected geographical indication",
+                "Wikidata_ID": "Q363268"
+            },
+            {
+                "originalKey": "Castaña de Galicia",
+                "original_value": "Castaña de Galicia",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Galicia",
+                "original_value": "Galicia",
+                "Wikidata_ID": "Q29381506"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Galician Massif",
+                "original_value": "Galician Massif",
+                "Wikidata_ID": "Q3327031"
+            },
+            {
+                "originalKey": "A Pobra de Trives",
+                "original_value": "A Pobra de Trives",
+                "Wikidata_ID": "Q1453218"
+            },
+            {
+                "originalKey": "oak",
+                "original_value": "Oak",
+                "Wikidata_ID": "Q12004"
+            },
+            {
+                "originalKey": "chestnuts",
+                "original_value": "Chestnut",
+                "Wikidata_ID": "Q129324"
+            },
+            {
+                "originalKey": "gorse",
+                "original_value": "Gorse",
+                "Wikidata_ID": "Q393278"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "Province",
+                "original_value": "Province",
+                "Wikidata_ID": "Q34876"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "chestnuts",
+                "original_value": "Chestnut",
+                "Wikidata_ID": "Q129324"
+            },
+            {
+                "originalKey": "wines",
+                "original_value": "Wine",
+                "Wikidata_ID": "Q282"
+            },
+            {
+                "originalKey": "Ribeira Sacra",
+                "original_value": "Ribeira Sacra",
+                "Wikidata_ID": "Q624736"
+            },
+            {
+                "originalKey": "Quiroga-Bibei",
+                "original_value": "Quiroga-Bibei",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "demographic aging",
+                "original_value": "Demographic transition",
+                "Wikidata_ID": "Q381763"
+            },
+            {
+                "originalKey": "demographic decline",
+                "original_value": "Population decline",
+                "Wikidata_ID": "Q284137"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Ribeira Sacra",
+                "original_value": "Ribeira Sacra",
+                "Wikidata_ID": "Q624736"
+            },
+            {
+                "originalKey": "spanish wines",
+                "original_value": "Wine of Spain",
+                "Wikidata_ID": "Q1432594"
+            },
+            {
+                "originalKey": "chestnut",
+                "original_value": "Chestnut",
+                "Wikidata_ID": "Q129324"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "chestnut",
+                "original_value": "Chestnut",
+                "Wikidata_ID": "Q129324"
+            },
+            {
+                "originalKey": "vineyards",
+                "original_value": "Vineyard",
+                "Wikidata_ID": "Q22715"
+            },
+            {
+                "originalKey": "enology",
+                "original_value": "Enology",
+                "Wikidata_ID": "Q297672"
+            },
+            {
+                "originalKey": "wine",
+                "original_value": "Wine",
+                "Wikidata_ID": "Q282"
+            },
+            {
+                "originalKey": "liquor",
+                "original_value": "Liquor",
+                "Wikidata_ID": "Q56139"
+            },
+            {
+                "originalKey": "Dryocosmus kuriphilus",
+                "original_value": "Dryocosmus kuriphilus",
+                "Wikidata_ID": "Q851760"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "VC",
+                "original_value": "Venture_capital",
+                "Wikidata_ID": "Q219409"
+            },
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value_chain",
+                "Wikidata_ID": "Q646107"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Spanish north",
+                "original_value": "North of Spain",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "north-west",
+                "original_value": "Northwest of Spain",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Italy",
+                "original_value": "Italy",
+                "Wikidata_ID": "Q38"
+            },
+            {
+                "originalKey": "France",
+                "original_value": "France",
+                "Wikidata_ID": "Q142"
+            }
+        ]
+    }
+]

@@ -1,0 +1,236 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "Hardanger cider",
+                "original_value": "Hardanger apple",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Wine Monopoly",
+                "original_value": "Vinmonopolet",
+                "Wikidata_ID": "Q1740534"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Scandinavean Mountains - Scandes",
+                "original_value": "Scandinavian Mountains",
+                "Wikidata_ID": "Q186547"
+            },
+            {
+                "originalKey": "Ullensvang",
+                "original_value": "Ullensvang",
+                "Wikidata_ID": "Q484077"
+            },
+            {
+                "originalKey": "Hardanger vally",
+                "original_value": "Hardangerfjord",
+                "Wikidata_ID": "Q841491"
+            },
+            {
+                "originalKey": "Hardanger fiord",
+                "original_value": "Hardangerfjord",
+                "Wikidata_ID": "Q841491"
+            },
+            {
+                "originalKey": "Folgefonna glaciers",
+                "original_value": "Folgefonn",
+                "Wikidata_ID": "Q281428"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Geographical Indication",
+                "original_value": "Geographical indication",
+                "Wikidata_ID": "Q325668"
+            },
+            {
+                "originalKey": "apple production",
+                "original_value": "Apple production",
+                "Wikidata_ID": "Q89"
+            },
+            {
+                "originalKey": "cider brewers",
+                "original_value": "Cider maker",
+                "Wikidata_ID": "Q167296"
+            },
+            {
+                "originalKey": "PGI",
+                "original_value": "Protected geographical indication",
+                "Wikidata_ID": "Q363268"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Hardanger fiord",
+                "original_value": "Hardangerfjord",
+                "Wikidata_ID": "Q841491"
+            },
+            {
+                "originalKey": "Gulf Stream",
+                "original_value": "Gulf Stream",
+                "Wikidata_ID": "Q130905"
+            },
+            {
+                "originalKey": "cider production",
+                "original_value": "Cider",
+                "Wikidata_ID": "Q167296"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Hardanger fjord",
+                "original_value": "Hardangerfjord",
+                "Wikidata_ID": "Q841491"
+            },
+            {
+                "originalKey": "climate change",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            },
+            {
+                "originalKey": "VC",
+                "original_value": "Venture capital",
+                "Wikidata_ID": "Q219409"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "PGI",
+                "original_value": "Protected geographical indication",
+                "Wikidata_ID": "Q363268"
+            },
+            {
+                "originalKey": "cider",
+                "original_value": "Cider",
+                "Wikidata_ID": "Q167296"
+            },
+            {
+                "originalKey": "Cropland",
+                "original_value": "Cropland",
+                "Wikidata_ID": "Q3395383"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "VC",
+                "original_value": "Valley (geography)",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Hardanger fiord",
+                "original_value": "Hardangerfjord",
+                "Wikidata_ID": "Q841491"
+            }
+        ]
+    }
+]

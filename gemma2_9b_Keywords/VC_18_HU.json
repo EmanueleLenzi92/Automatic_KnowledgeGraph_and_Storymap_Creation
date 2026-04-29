@@ -1,0 +1,222 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "HUNGARY",
+                "original_value": "Hungary",
+                "Wikidata_ID": "Q28"
+            },
+            {
+                "originalKey": "Börzsöny",
+                "original_value": "Börzsöny Mountains",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "permaculture",
+                "original_value": "Permaculture",
+                "Wikidata_ID": "Q4572"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Börzsöny Mountain",
+                "original_value": "Börzsöny Mountains",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Kóspallag",
+                "original_value": "Kóspallag",
+                "Wikidata_ID": "Q1185508"
+            },
+            {
+                "originalKey": "Pest county",
+                "original_value": "Pest County",
+                "Wikidata_ID": "Q188612"
+            },
+            {
+                "originalKey": "Vác",
+                "original_value": "Vác",
+                "Wikidata_ID": "Q207408"
+            },
+            {
+                "originalKey": "Danube-Ipoly National Park",
+                "original_value": "Danube–Ipoly National Park",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "ecological vegetable garden",
+                "original_value": "Edible landscaping",
+                "Wikidata_ID": "Q17014372"
+            },
+            {
+                "originalKey": "mountains of Börzsöny",
+                "original_value": "Börzsöny Mountains",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "permaculture",
+                "original_value": "Permaculture",
+                "Wikidata_ID": "Q4572"
+            },
+            {
+                "originalKey": "box scheme",
+                "original_value": "Community-supported agriculture",
+                "Wikidata_ID": "Q427249"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "VC",
+                "original_value": "Venture capital",
+                "Wikidata_ID": "Q219409"
+            },
+            {
+                "originalKey": "local municipality",
+                "original_value": "Municipality",
+                "Wikidata_ID": "Q15284"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "climate change",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            },
+            {
+                "originalKey": "draughts",
+                "original_value": "Drought",
+                "Wikidata_ID": "Q43059"
+            },
+            {
+                "originalKey": "extreme weather events",
+                "original_value": "Extreme weather",
+                "Wikidata_ID": "Q1277161"
+            },
+            {
+                "originalKey": "local employment programme",
+                "original_value": "Employment program",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "permaculture",
+                "original_value": "Permaculture",
+                "Wikidata_ID": "Q4572"
+            },
+            {
+                "originalKey": "Cropland",
+                "original_value": "Cropland",
+                "Wikidata_ID": "Q3395383"
+            }
+        ]
+    }
+]

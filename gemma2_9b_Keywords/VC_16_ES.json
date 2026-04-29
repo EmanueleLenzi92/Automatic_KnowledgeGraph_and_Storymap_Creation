@@ -1,0 +1,296 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "SPAIN",
+                "original_value": "Spain",
+                "Wikidata_ID": "Q29"
+            },
+            {
+                "originalKey": "Lanjarón",
+                "original_value": "Lanjarón",
+                "Wikidata_ID": "Q582995"
+            },
+            {
+                "originalKey": "Font Vella",
+                "original_value": "Font Vella",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Danone",
+                "original_value": "Danone",
+                "Wikidata_ID": "Q329426"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Betic Systems",
+                "original_value": "Betic Cordillera",
+                "Wikidata_ID": "Q831469"
+            },
+            {
+                "originalKey": "Lanjarón",
+                "original_value": "Lanjarón",
+                "Wikidata_ID": "Q582995"
+            },
+            {
+                "originalKey": "Sierra Nevada National and Natural Park",
+                "original_value": "Sierra Nevada National Park",
+                "Wikidata_ID": "Q7511525"
+            },
+            {
+                "originalKey": "UNESCO",
+                "original_value": "United Nations Educational, Scientific and Cultural Organization",
+                "Wikidata_ID": "Q7809"
+            },
+            {
+                "originalKey": "Biosphere Reserve",
+                "original_value": "Biosphere reserve",
+                "Wikidata_ID": "Q179049"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Lanjarón",
+                "original_value": "Lanjarón",
+                "Wikidata_ID": "Q582995"
+            },
+            {
+                "originalKey": "Aguas Danone, SA",
+                "original_value": "Danone",
+                "Wikidata_ID": "Q329426"
+            },
+            {
+                "originalKey": "Sierra Nevada massif",
+                "original_value": "Sierra Nevada",
+                "Wikidata_ID": "Q26777"
+            },
+            {
+                "originalKey": "Granada",
+                "original_value": "Granada",
+                "Wikidata_ID": "Q8810"
+            },
+            {
+                "originalKey": "circular economy",
+                "original_value": "Circular economy",
+                "Wikidata_ID": "Q497743"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Mineral waters",
+                "original_value": "Mineral water",
+                "Wikidata_ID": "Q178921"
+            },
+            {
+                "originalKey": "aquifer recharge zone",
+                "original_value": "Aquifer recharge",
+                "Wikidata_ID": "Q2670986"
+            },
+            {
+                "originalKey": "National Park",
+                "original_value": "National park",
+                "Wikidata_ID": "Q46169"
+            },
+            {
+                "originalKey": "Sierra Nevada",
+                "original_value": "Sierra Nevada",
+                "Wikidata_ID": "Q26777"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Lanjarón",
+                "original_value": "Lanjarón",
+                "Wikidata_ID": "Q582995"
+            },
+            {
+                "originalKey": "VC",
+                "original_value": "Venture_capital",
+                "Wikidata_ID": "Q219409"
+            },
+            {
+                "originalKey": "sustainable materials",
+                "original_value": "Sustainable_materials",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Endogenous and Exogenous",
+                "original_value": "Endogenous growth theory",
+                "Wikidata_ID": "Q576355"
+            },
+            {
+                "originalKey": "Natural spring water",
+                "original_value": "Spring water",
+                "Wikidata_ID": "Q124714"
+            },
+            {
+                "originalKey": "New products",
+                "original_value": "Product innovation",
+                "Wikidata_ID": "Q7247768"
+            },
+            {
+                "originalKey": "New processes",
+                "original_value": "Process innovation",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "New marketing strategies",
+                "original_value": "Marketing strategy",
+                "Wikidata_ID": "Q1363963"
+            },
+            {
+                "originalKey": "New governance systems",
+                "original_value": "Corporate governance",
+                "Wikidata_ID": "Q380767"
+            },
+            {
+                "originalKey": "Natural, social and cultural",
+                "original_value": "Cultural capital",
+                "Wikidata_ID": "Q918002"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "mineral waters",
+                "original_value": "Mineral water",
+                "Wikidata_ID": "Q178921"
+            },
+            {
+                "originalKey": "Castilla y León",
+                "original_value": "Castilla and León",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Canary Islands",
+                "original_value": "Canary Islands",
+                "Wikidata_ID": "Q5813"
+            },
+            {
+                "originalKey": "Aragón",
+                "original_value": "Aragon",
+                "Wikidata_ID": "Q4040"
+            },
+            {
+                "originalKey": "Catalonia",
+                "original_value": "Catalonia",
+                "Wikidata_ID": "Q5705"
+            },
+            {
+                "originalKey": "European Union",
+                "original_value": "European Union",
+                "Wikidata_ID": "Q458"
+            }
+        ]
+    }
+]

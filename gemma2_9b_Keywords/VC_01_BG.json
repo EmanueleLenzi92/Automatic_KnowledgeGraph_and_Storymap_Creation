@@ -1,0 +1,376 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "BULGARIA",
+                "original_value": "Bulgaria",
+                "Wikidata_ID": "Q219"
+            },
+            {
+                "originalKey": "Central Balkan National Park",
+                "original_value": "Central Balkan National Park",
+                "Wikidata_ID": "Q1887045"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Central Stara Planina",
+                "original_value": "Stara Planina",
+                "Wikidata_ID": "Q170427"
+            },
+            {
+                "originalKey": "Gabrovo Municipality",
+                "original_value": "Gabrovo",
+                "Wikidata_ID": "Q180131"
+            },
+            {
+                "originalKey": "Gabrovo Province",
+                "original_value": "Gabrovo Province",
+                "Wikidata_ID": "Q1007272"
+            },
+            {
+                "originalKey": "Central Stara Planina mountain range",
+                "original_value": "Stara Planina",
+                "Wikidata_ID": "Q170427"
+            },
+            {
+                "originalKey": "ancient beech",
+                "original_value": "Beech",
+                "Wikidata_ID": "Q25403"
+            },
+            {
+                "originalKey": "spruce",
+                "original_value": "Spruce",
+                "Wikidata_ID": "Q26782"
+            },
+            {
+                "originalKey": "fir",
+                "original_value": "Fir",
+                "Wikidata_ID": "Q25350"
+            },
+            {
+                "originalKey": "oak",
+                "original_value": "Oak",
+                "Wikidata_ID": "Q12004"
+            },
+            {
+                "originalKey": "hornbeam",
+                "original_value": "Hornbeam",
+                "Wikidata_ID": "Q158513"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Wild-growing medicinal plants",
+                "original_value": "Medicinal plant",
+                "Wikidata_ID": "Q188840"
+            },
+            {
+                "originalKey": "Bulgaria",
+                "original_value": "Bulgaria",
+                "Wikidata_ID": "Q219"
+            },
+            {
+                "originalKey": "Central Balkan National Park",
+                "original_value": "Central Balkan National Park",
+                "Wikidata_ID": "Q1887045"
+            },
+            {
+                "originalKey": "Gabrovo Municipality",
+                "original_value": "Gabrovo Municipality",
+                "Wikidata_ID": "Q2652942"
+            },
+            {
+                "originalKey": "Gabrovo Province",
+                "original_value": "Gabrovo Province",
+                "Wikidata_ID": "Q1007272"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "medicinal plants",
+                "original_value": "Medicinal plant",
+                "Wikidata_ID": "Q188840"
+            },
+            {
+                "originalKey": "Central Balkan National Park",
+                "original_value": "Central Balkan National Park",
+                "Wikidata_ID": "Q1887045"
+            },
+            {
+                "originalKey": "thyme",
+                "original_value": "Thyme",
+                "Wikidata_ID": "Q3215980"
+            },
+            {
+                "originalKey": "St. John's wort",
+                "original_value": "Hypericum perforatum",
+                "Wikidata_ID": "Q158289"
+            },
+            {
+                "originalKey": "raspberry",
+                "original_value": "Raspberry",
+                "Wikidata_ID": "Q13179"
+            },
+            {
+                "originalKey": "wild strawberry",
+                "original_value": "Wild strawberry",
+                "Wikidata_ID": "Q1564532"
+            },
+            {
+                "originalKey": "eyebright",
+                "original_value": "Eyebright",
+                "Wikidata_ID": "Q158977"
+            },
+            {
+                "originalKey": "common speedwell",
+                "original_value": "Veronica chamaedrys",
+                "Wikidata_ID": "Q157343"
+            },
+            {
+                "originalKey": "cowslip",
+                "original_value": "Cowslip",
+                "Wikidata_ID": "Q5179826"
+            },
+            {
+                "originalKey": "mouse-ear hawkweed",
+                "original_value": "Hieracium pilosella",
+                "Wikidata_ID": "Q15593797"
+            },
+            {
+                "originalKey": "Hazelbush",
+                "original_value": "Corylus avellana",
+                "Wikidata_ID": "Q124969"
+            },
+            {
+                "originalKey": "ramsons",
+                "original_value": "Allium ursinum",
+                "Wikidata_ID": "Q130882"
+            },
+            {
+                "originalKey": "common geranium",
+                "original_value": "Geranium",
+                "Wikidata_ID": "Q157211"
+            },
+            {
+                "originalKey": "woodruff-asperule",
+                "original_value": "Asperula odorata",
+                "Wikidata_ID": "Q161090"
+            },
+            {
+                "originalKey": "Mullein",
+                "original_value": "Verbascum thapsus",
+                "Wikidata_ID": "Q160095"
+            },
+            {
+                "originalKey": "broad- and narrow-leaf plantain",
+                "original_value": "Plantago major",
+                "Wikidata_ID": "Q157154"
+            },
+            {
+                "originalKey": "nettle",
+                "original_value": "Urtica dioica",
+                "Wikidata_ID": "Q155909"
+            },
+            {
+                "originalKey": "milfoil",
+                "original_value": "Achillea millefolium",
+                "Wikidata_ID": "Q25408"
+            },
+            {
+                "originalKey": "common tansy",
+                "original_value": "Tanacetum vulgare",
+                "Wikidata_ID": "Q27079"
+            },
+            {
+                "originalKey": "common wormwood",
+                "original_value": "Artemisia absinthium",
+                "Wikidata_ID": "Q25686"
+            },
+            {
+                "originalKey": "Siberian juniper",
+                "original_value": "Juniperus sibirica",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "black and cranberry",
+                "original_value": "Cranberry",
+                "Wikidata_ID": "Q13181"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "wild collected foods",
+                "original_value": "Wild food",
+                "Wikidata_ID": "Q891382"
+            },
+            {
+                "originalKey": "herbs",
+                "original_value": "Herb",
+                "Wikidata_ID": "Q207123"
+            },
+            {
+                "originalKey": "berries",
+                "original_value": "Berry",
+                "Wikidata_ID": "Q16128920"
+            },
+            {
+                "originalKey": "mushrooms",
+                "original_value": "Mushroom",
+                "Wikidata_ID": "Q83093"
+            },
+            {
+                "originalKey": "contamination",
+                "original_value": "Contamination",
+                "Wikidata_ID": "Q60528603"
+            },
+            {
+                "originalKey": "sustainable harvesting",
+                "original_value": "Sustainable harvesting",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "overexploitation",
+                "original_value": "Overexploitation",
+                "Wikidata_ID": "Q3050262"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "VC (Value Chain)",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Grassland",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            },
+            {
+                "originalKey": "Natural land",
+                "original_value": "Natural environment",
+                "Wikidata_ID": "Q43619"
+            },
+            {
+                "originalKey": "Natural",
+                "original_value": "Nature",
+                "Wikidata_ID": "Q7860"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Mountain Product",
+                "original_value": "Protected designation of origin",
+                "Wikidata_ID": "Q13439060"
+            },
+            {
+                "originalKey": "optional quality term (OQT)",
+                "original_value": "Geographical indication",
+                "Wikidata_ID": "Q325668"
+            }
+        ]
+    }
+]

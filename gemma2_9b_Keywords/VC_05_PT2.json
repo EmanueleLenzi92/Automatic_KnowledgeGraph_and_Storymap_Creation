@@ -1,0 +1,351 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "PORTUGAL ESTRELA",
+                "original_value": "Portugal",
+                "Wikidata_ID": "Q45"
+            },
+            {
+                "originalKey": "Serrana goat breeds",
+                "original_value": "Goat",
+                "Wikidata_ID": "Q2934"
+            },
+            {
+                "originalKey": "Charnequeira goat breeds",
+                "original_value": "Goat",
+                "Wikidata_ID": "Q2934"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Cordilheira Central",
+                "original_value": "Cordilheira_Central",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Seia",
+                "original_value": "Seia",
+                "Wikidata_ID": "Q76017"
+            },
+            {
+                "originalKey": "Serra da Estrela",
+                "original_value": "Serra_da_Estrela",
+                "Wikidata_ID": "Q738004"
+            },
+            {
+                "originalKey": "Covilhã",
+                "original_value": "Covilhã",
+                "Wikidata_ID": "Q849026"
+            },
+            {
+                "originalKey": "Manteigas",
+                "original_value": "Manteigas",
+                "Wikidata_ID": "Q986093"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Goatling meat",
+                "original_value": "Lamb",
+                "Wikidata_ID": "Q366735"
+            },
+            {
+                "originalKey": "Serrana goat breed",
+                "original_value": "Serrana goat",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Charnequeira goat breed",
+                "original_value": "Charnequeira goat",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "PGI certification",
+                "original_value": "Protected Geographical Indication",
+                "Wikidata_ID": "Q363268"
+            },
+            {
+                "originalKey": "MRL",
+                "original_value": "Microrregion",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Serrana goat breed",
+                "original_value": "Serrana goat",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "dairy aptitude",
+                "original_value": "Dairy goat",
+                "Wikidata_ID": "Q2934"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "shepherds",
+                "original_value": "Shepherd",
+                "Wikidata_ID": "Q81710"
+            },
+            {
+                "originalKey": "VC",
+                "original_value": "Venture capital",
+                "Wikidata_ID": "Q219409"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "VC",
+                "original_value": "Venture capital",
+                "Wikidata_ID": "Q219409"
+            },
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Grassland",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            },
+            {
+                "originalKey": "Natural",
+                "original_value": "Nature",
+                "Wikidata_ID": "Q7860"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Beira Goatling PGI",
+                "original_value": "Beira Goatling",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Meda",
+                "original_value": "Meda, Portugal",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Figueira de Castelo Rodrigo",
+                "original_value": "Figueira de Castelo Rodrigo",
+                "Wikidata_ID": "Q644782"
+            },
+            {
+                "originalKey": "Pinhel",
+                "original_value": "Pinhel",
+                "Wikidata_ID": "Q917335"
+            },
+            {
+                "originalKey": "Guarda",
+                "original_value": "Guarda, Portugal",
+                "Wikidata_ID": "Q750594"
+            },
+            {
+                "originalKey": "Fornos de Algodres",
+                "original_value": "Fornos de Algodres",
+                "Wikidata_ID": "Q641715"
+            },
+            {
+                "originalKey": "Trancoso",
+                "original_value": "Trancoso, Portugal",
+                "Wikidata_ID": "Q686868"
+            },
+            {
+                "originalKey": "Celorico da Beira",
+                "original_value": "Celorico da Beira",
+                "Wikidata_ID": "Q523596"
+            },
+            {
+                "originalKey": "Seia",
+                "original_value": "Seia",
+                "Wikidata_ID": "Q76017"
+            },
+            {
+                "originalKey": "Gouveia",
+                "original_value": "Gouveia",
+                "Wikidata_ID": "Q416250"
+            },
+            {
+                "originalKey": "Manteigas",
+                "original_value": "Manteigas",
+                "Wikidata_ID": "Q986093"
+            },
+            {
+                "originalKey": "Covilhã",
+                "original_value": "Covilhã",
+                "Wikidata_ID": "Q849026"
+            },
+            {
+                "originalKey": "Almeida",
+                "original_value": "Almeida, Portugal",
+                "Wikidata_ID": "Q617889"
+            },
+            {
+                "originalKey": "Sabugal",
+                "original_value": "Sabugal",
+                "Wikidata_ID": "Q992645"
+            },
+            {
+                "originalKey": "Belmonte",
+                "original_value": "Belmonte, Portugal",
+                "Wikidata_ID": "Q816115"
+            },
+            {
+                "originalKey": "Fundão",
+                "original_value": "Fundão",
+                "Wikidata_ID": "Q218263"
+            },
+            {
+                "originalKey": "Penamacor",
+                "original_value": "Penamacor",
+                "Wikidata_ID": "Q995183"
+            },
+            {
+                "originalKey": "Idanha-a-Nova",
+                "original_value": "Idanha-a-Nova",
+                "Wikidata_ID": "Q999446"
+            },
+            {
+                "originalKey": "Castelo Branco",
+                "original_value": "Castelo Branco, Portugal",
+                "Wikidata_ID": "Q373720"
+            },
+            {
+                "originalKey": "Vila Velha de Ródão",
+                "original_value": "Vila Velha de Ródão",
+                "Wikidata_ID": "Q995188"
+            },
+            {
+                "originalKey": "Proenca-a-Nova",
+                "original_value": "Proença-a-Nova",
+                "Wikidata_ID": "Q1003172"
+            },
+            {
+                "originalKey": "Oleiros",
+                "original_value": "Oleiros, Portugal",
+                "Wikidata_ID": "Q1012719"
+            },
+            {
+                "originalKey": "Sertã",
+                "original_value": "Sertã",
+                "Wikidata_ID": "Q193402"
+            },
+            {
+                "originalKey": "Vila de Rei",
+                "original_value": "Vila de Rei",
+                "Wikidata_ID": "Q1003126"
+            },
+            {
+                "originalKey": "Mação",
+                "original_value": "Mação, Portugal",
+                "Wikidata_ID": null
+            }
+        ]
+    }
+]

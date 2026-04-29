@@ -1,0 +1,237 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "ITALY UNIMOL",
+                "original_value": "University of Molise",
+                "Wikidata_ID": "Q1093340"
+            },
+            {
+                "originalKey": "UNIPI",
+                "original_value": "University of Pisa",
+                "Wikidata_ID": "Q645663"
+            },
+            {
+                "originalKey": "Sardinia",
+                "original_value": "Sardinia",
+                "Wikidata_ID": "Q1462"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Altopiano di Buddusò",
+                "original_value": "Altopiano di Buddusò",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Buddusò",
+                "original_value": "Buddusò",
+                "Wikidata_ID": "Q340675"
+            },
+            {
+                "originalKey": "Sassari",
+                "original_value": "Sassari",
+                "Wikidata_ID": "Q13629"
+            },
+            {
+                "originalKey": "Sardinia",
+                "original_value": "Sardinia",
+                "Wikidata_ID": "Q1462"
+            },
+            {
+                "originalKey": "Nuoro",
+                "original_value": "Nuoro",
+                "Wikidata_ID": "Q13649"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "potatos",
+                "original_value": "Potato",
+                "Wikidata_ID": "Q10998"
+            },
+            {
+                "originalKey": "Sardinian mountains",
+                "original_value": "Sardinia",
+                "Wikidata_ID": "Q1462"
+            },
+            {
+                "originalKey": "Reg.(UE) n.1151/2012",
+                "original_value": "Protected Designation of Origin",
+                "Wikidata_ID": "Q13439060"
+            },
+            {
+                "originalKey": "Reg.(UE) n.665/2014",
+                "original_value": "Protected Geographical Indication",
+                "Wikidata_ID": "Q363268"
+            },
+            {
+                "originalKey": "Mountain Product",
+                "original_value": "Mountain product",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Sardinian tradition",
+                "original_value": "Sardinia",
+                "Wikidata_ID": "Q1462"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "MP Sardinia",
+                "original_value": "Missing Wikipedia Title",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Sardinia",
+                "original_value": "Sardinia",
+                "Wikidata_ID": "Q1462"
+            },
+            {
+                "originalKey": "granite",
+                "original_value": "Granite",
+                "Wikidata_ID": "Q41177"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "potato",
+                "original_value": "Potato",
+                "Wikidata_ID": "Q10998"
+            },
+            {
+                "originalKey": "Sardinia",
+                "original_value": "Sardinia",
+                "Wikidata_ID": "Q1462"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "potato",
+                "original_value": "Potato",
+                "Wikidata_ID": "Q10998"
+            },
+            {
+                "originalKey": "chocolate praline",
+                "original_value": "Chocolate praline",
+                "Wikidata_ID": "Q2290274"
+            },
+            {
+                "originalKey": "purple potato",
+                "original_value": "Purple potato",
+                "Wikidata_ID": "Q10998"
+            },
+            {
+                "originalKey": "yellow potato",
+                "original_value": "Potato",
+                "Wikidata_ID": "Q10998"
+            },
+            {
+                "originalKey": "cocoa",
+                "original_value": "Cocoa",
+                "Wikidata_ID": "Q409924"
+            },
+            {
+                "originalKey": "butter",
+                "original_value": "Butter",
+                "Wikidata_ID": "Q34172"
+            },
+            {
+                "originalKey": "sugar",
+                "original_value": "Sugar",
+                "Wikidata_ID": "Q11002"
+            }
+        ]
+    }
+]

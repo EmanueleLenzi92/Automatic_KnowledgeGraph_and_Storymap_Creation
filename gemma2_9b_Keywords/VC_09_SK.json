@@ -1,0 +1,266 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "SLOVAKIA",
+                "original_value": "Slovakia",
+                "Wikidata_ID": "Q214"
+            },
+            {
+                "originalKey": "horse breeding",
+                "original_value": "Horse breeding",
+                "Wikidata_ID": "Q1265288"
+            },
+            {
+                "originalKey": "horse feed production",
+                "original_value": "Animal feed",
+                "Wikidata_ID": "Q2836947"
+            },
+            {
+                "originalKey": "horse training",
+                "original_value": "Horse training",
+                "Wikidata_ID": "Q848937"
+            },
+            {
+                "originalKey": "agrotourism",
+                "original_value": "Agritourism",
+                "Wikidata_ID": "Q1956672"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Slovak Carpathians",
+                "original_value": "Slovak_Carpathians",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Polichno",
+                "original_value": "Polichno",
+                "Wikidata_ID": "Q1045737"
+            },
+            {
+                "originalKey": "Lučenec",
+                "original_value": "Lučenec",
+                "Wikidata_ID": "Q728965"
+            },
+            {
+                "originalKey": "Marble",
+                "original_value": "Marble",
+                "Wikidata_ID": "Q40861"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Horse breeding",
+                "original_value": "Horse breeding",
+                "Wikidata_ID": "Q1265288"
+            },
+            {
+                "originalKey": "pasture land",
+                "original_value": "Pasture",
+                "Wikidata_ID": "Q30121"
+            },
+            {
+                "originalKey": "horse walks",
+                "original_value": "Riding",
+                "Wikidata_ID": "Q365114"
+            },
+            {
+                "originalKey": "carriage",
+                "original_value": "Carriage",
+                "Wikidata_ID": "Q235356"
+            },
+            {
+                "originalKey": "sleigh rides",
+                "original_value": "Sleigh ride",
+                "Wikidata_ID": "Q138238568"
+            },
+            {
+                "originalKey": "horse driving courses",
+                "original_value": "Driving (equestrian)",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "endangered species of horse breeds",
+                "original_value": "List of endangered horse breeds",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "horse races",
+                "original_value": "Horse racing",
+                "Wikidata_ID": "Q187916"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "pasture",
+                "original_value": "Pasture",
+                "Wikidata_ID": "Q30121"
+            },
+            {
+                "originalKey": "meadow",
+                "original_value": "Meadow",
+                "Wikidata_ID": "Q7777019"
+            },
+            {
+                "originalKey": "horse breeding",
+                "original_value": "Horse breeding",
+                "Wikidata_ID": "Q1265288"
+            },
+            {
+                "originalKey": "horse riding",
+                "original_value": "Equestrianism",
+                "Wikidata_ID": "Q179226"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "imported horses",
+                "original_value": "Horse breeding",
+                "Wikidata_ID": "Q1265288"
+            },
+            {
+                "originalKey": null,
+                "original_value": "Horsemanship",
+                "Wikidata_ID": "Q179226"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Horse breeding",
+                "original_value": "Horse breeding",
+                "Wikidata_ID": "Q1265288"
+            },
+            {
+                "originalKey": "New products",
+                "original_value": "Product development",
+                "Wikidata_ID": "Q1395034"
+            },
+            {
+                "originalKey": "Grassland",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            },
+            {
+                "originalKey": "Forestry",
+                "original_value": "Forestry",
+                "Wikidata_ID": "Q38112"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "LAU",
+                "original_value": "Louisiana State University",
+                "Wikidata_ID": "Q1521725"
+            }
+        ]
+    }
+]

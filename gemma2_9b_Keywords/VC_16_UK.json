@@ -1,0 +1,251 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "SCOTLAND HUTTON",
+                "original_value": "Scotland",
+                "Wikidata_ID": "Q22"
+            },
+            {
+                "originalKey": "Harris tweed",
+                "original_value": "Harris Tweed",
+                "Wikidata_ID": "Q1306943"
+            },
+            {
+                "originalKey": "Western Isles",
+                "original_value": "Outer Hebrides",
+                "Wikidata_ID": "Q80967"
+            },
+            {
+                "originalKey": "UK mainland",
+                "original_value": "United Kingdom",
+                "Wikidata_ID": "Q145"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Highlands and Islands",
+                "original_value": "Highlands and Islands",
+                "Wikidata_ID": "Q729025"
+            },
+            {
+                "originalKey": "Na h-Eileanan Siar",
+                "original_value": "Na h-Eileanan Siar",
+                "Wikidata_ID": "Q80967"
+            },
+            {
+                "originalKey": "Western Isles",
+                "original_value": "Outer Hebrides",
+                "Wikidata_ID": "Q80967"
+            },
+            {
+                "originalKey": "Stornoway",
+                "original_value": "Stornoway",
+                "Wikidata_ID": "Q165845"
+            },
+            {
+                "originalKey": "Gaelic language",
+                "original_value": "Scottish Gaelic",
+                "Wikidata_ID": "Q9314"
+            },
+            {
+                "originalKey": "crofting",
+                "original_value": "Crofting",
+                "Wikidata_ID": "Q15094780"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Harris tweed",
+                "original_value": "Harris Tweed",
+                "Wikidata_ID": "Q1306943"
+            },
+            {
+                "originalKey": "Western Isles",
+                "original_value": "Outer Hebrides",
+                "Wikidata_ID": "Q80967"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Harris tweed",
+                "original_value": "Harris Tweed",
+                "Wikidata_ID": "Q1306943"
+            },
+            {
+                "originalKey": "Western Isles",
+                "original_value": "Outer Hebrides",
+                "Wikidata_ID": "Q80967"
+            },
+            {
+                "originalKey": "tweed production",
+                "original_value": "Textile industry",
+                "Wikidata_ID": "Q607081"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Harris Tweed",
+                "original_value": "Harris tweed",
+                "Wikidata_ID": "Q1306943"
+            },
+            {
+                "originalKey": "Brexit",
+                "original_value": "Brexit",
+                "Wikidata_ID": "Q7888194"
+            },
+            {
+                "originalKey": "COVID",
+                "original_value": "COVID-19 pandemic",
+                "Wikidata_ID": "Q81068910"
+            },
+            {
+                "originalKey": "Western Isles",
+                "original_value": "Outer Hebrides",
+                "Wikidata_ID": "Q80967"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "VC",
+                "original_value": "Venture capital",
+                "Wikidata_ID": "Q219409"
+            },
+            {
+                "originalKey": "tweed",
+                "original_value": "Tweed (fabric)",
+                "Wikidata_ID": "Q40601"
+            },
+            {
+                "originalKey": "Natural land",
+                "original_value": "Land use",
+                "Wikidata_ID": "Q1165944"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Harris tweed",
+                "original_value": "Harris Tweed",
+                "Wikidata_ID": "Q1306943"
+            },
+            {
+                "originalKey": "tartan",
+                "original_value": "Tartan",
+                "Wikidata_ID": "Q216797"
+            },
+            {
+                "originalKey": "Shetland",
+                "original_value": "Shetland",
+                "Wikidata_ID": "Q47134"
+            },
+            {
+                "originalKey": "PDO",
+                "original_value": "Protected designation of origin",
+                "Wikidata_ID": "Q13439060"
+            }
+        ]
+    }
+]

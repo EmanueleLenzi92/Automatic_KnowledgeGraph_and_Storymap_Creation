@@ -1,0 +1,246 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "SPAIN ADEGUA",
+                "original_value": "Spain",
+                "Wikidata_ID": "Q29"
+            },
+            {
+                "originalKey": "Pura Raza Español (PRE)",
+                "original_value": "Pure Spanish Horse",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Olympics",
+                "original_value": "Summer Olympics",
+                "Wikidata_ID": "Q159821"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Betic System",
+                "original_value": "Betic Cordillera",
+                "Wikidata_ID": "Q831469"
+            },
+            {
+                "originalKey": "Cabra",
+                "original_value": "Cabra, Córdoba",
+                "Wikidata_ID": "Q927931"
+            },
+            {
+                "originalKey": "UNESCO World Natural Park",
+                "original_value": "UNESCO World Heritage Site",
+                "Wikidata_ID": "Q9259"
+            },
+            {
+                "originalKey": "Geopark",
+                "original_value": "Geopark",
+                "Wikidata_ID": "Q1324355"
+            },
+            {
+                "originalKey": "karst geomorphology",
+                "original_value": "Karst",
+                "Wikidata_ID": "Q16817"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Sierra de Cabra",
+                "original_value": "Sierra_de_Cabra",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Purebred Spanish Horse",
+                "original_value": "Pura_Raza_Española",
+                "Wikidata_ID": "Q489798"
+            },
+            {
+                "originalKey": "Pura Raza Español (PRE)",
+                "original_value": "Pura_Raza_Española",
+                "Wikidata_ID": "Q489798"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Horses",
+                "original_value": "Horse",
+                "Wikidata_ID": "Q726"
+            },
+            {
+                "originalKey": "cattle farms",
+                "original_value": "Cattle farm",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Spanish Purebred horses",
+                "original_value": "Spanish Purebred Horse",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "VC",
+                "original_value": "Venture capital",
+                "Wikidata_ID": "Q219409"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Endogenous",
+                "original_value": "Endogenous growth theory",
+                "Wikidata_ID": "Q576355"
+            },
+            {
+                "originalKey": "black Andalusian cows",
+                "original_value": "Andalusian cattle",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Grassland",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Spanish mountains",
+                "original_value": "Spanish Mountains",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Galicia",
+                "original_value": "Galicia",
+                "Wikidata_ID": "Q29381506"
+            },
+            {
+                "originalKey": "wild horses",
+                "original_value": "Wild horse",
+                "Wikidata_ID": "Q27742"
+            },
+            {
+                "originalKey": "Europe",
+                "original_value": "Europe",
+                "Wikidata_ID": "Q46"
+            },
+            {
+                "originalKey": "Portugal",
+                "original_value": "Portugal",
+                "Wikidata_ID": "Q45"
+            },
+            {
+                "originalKey": "Garrano horse",
+                "original_value": "Garrano",
+                "Wikidata_ID": "Q257478"
+            }
+        ]
+    }
+]

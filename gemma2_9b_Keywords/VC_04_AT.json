@@ -1,0 +1,326 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "AUSTRIA",
+                "original_value": "Austria",
+                "Wikidata_ID": "Q40"
+            },
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "fish farmers",
+                "original_value": "Aquaculture",
+                "Wikidata_ID": "Q188989"
+            },
+            {
+                "originalKey": "gastronomy",
+                "original_value": "Gastronomy",
+                "Wikidata_ID": "Q171141"
+            },
+            {
+                "originalKey": "retailers",
+                "original_value": "Retail",
+                "Wikidata_ID": "Q126793"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "RR 11",
+                "original_value": "Rennweg (Austria)",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Austrian Alps",
+                "original_value": "Austrian Alps",
+                "Wikidata_ID": "Q190348"
+            },
+            {
+                "originalKey": "Weiz",
+                "original_value": "Weiz",
+                "Wikidata_ID": "Q875641"
+            },
+            {
+                "originalKey": "Almenland",
+                "original_value": "Almenland",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "limestone",
+                "original_value": "Limestone",
+                "Wikidata_ID": "Q23757"
+            },
+            {
+                "originalKey": "phyllite",
+                "original_value": "Phyllite",
+                "Wikidata_ID": "Q731880"
+            },
+            {
+                "originalKey": "slate",
+                "original_value": "Slate",
+                "Wikidata_ID": "Q207079"
+            },
+            {
+                "originalKey": "greywacke",
+                "original_value": "Greywacke",
+                "Wikidata_ID": "Q917545"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Almenland Fish",
+                "original_value": "Almenland",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "trout and char",
+                "original_value": "Trout",
+                "Wikidata_ID": "Q2258881"
+            },
+            {
+                "originalKey": "MSC certified",
+                "original_value": "Marine Stewardship Council",
+                "Wikidata_ID": "Q1891246"
+            },
+            {
+                "originalKey": "GMO-free",
+                "original_value": "Genetically modified organism",
+                "Wikidata_ID": "Q182726"
+            },
+            {
+                "originalKey": "Almenland Nature Park",
+                "original_value": "Almenland",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Almenland",
+                "original_value": "Almenland",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "region of culinary delight",
+                "original_value": "Gastronomy",
+                "Wikidata_ID": "Q171141"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "fish",
+                "original_value": "Fish",
+                "Wikidata_ID": "Q152"
+            },
+            {
+                "originalKey": "global warming",
+                "original_value": "Global warming",
+                "Wikidata_ID": "Q125928"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "fish farming",
+                "original_value": "Aquaculture",
+                "Wikidata_ID": "Q188989"
+            },
+            {
+                "originalKey": "New products",
+                "original_value": "Product innovation",
+                "Wikidata_ID": "Q7247768"
+            },
+            {
+                "originalKey": "New marketing strategies",
+                "original_value": "Marketing strategy",
+                "Wikidata_ID": "Q1363963"
+            },
+            {
+                "originalKey": "fish farming",
+                "original_value": "Aquaculture",
+                "Wikidata_ID": "Q188989"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Almenland Fish",
+                "original_value": "Almenland",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Genussregion",
+                "original_value": "Genussregion",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Kärntna Låxn",
+                "original_value": "Lake trout",
+                "Wikidata_ID": "Q469946"
+            },
+            {
+                "originalKey": "Ausseerland Seesaiblinge",
+                "original_value": "Arctic char",
+                "Wikidata_ID": "Q421047"
+            },
+            {
+                "originalKey": "Mattigtal Forelle",
+                "original_value": "Trout",
+                "Wikidata_ID": "Q2258881"
+            },
+            {
+                "originalKey": "Salzkammergut Reinanken",
+                "original_value": "Coregonus",
+                "Wikidata_ID": "Q311392"
+            },
+            {
+                "originalKey": "Ybbstal Forelle",
+                "original_value": "Trout",
+                "Wikidata_ID": "Q2258881"
+            },
+            {
+                "originalKey": "Neusiedlersee Fisch",
+                "original_value": "Lake Neusiedl",
+                "Wikidata_ID": "Q6396"
+            },
+            {
+                "originalKey": "Steirisches Teichland - Karpfen",
+                "original_value": "Common carp",
+                "Wikidata_ID": "Q81110"
+            },
+            {
+                "originalKey": "Waldviertler Karpfen",
+                "original_value": "Common carp",
+                "Wikidata_ID": "Q81110"
+            },
+            {
+                "originalKey": "trout",
+                "original_value": "Trout",
+                "Wikidata_ID": "Q2258881"
+            },
+            {
+                "originalKey": "common carp",
+                "original_value": "Common carp",
+                "Wikidata_ID": "Q81110"
+            },
+            {
+                "originalKey": "coregonus (salmon)",
+                "original_value": "Coregonus",
+                "Wikidata_ID": "Q311392"
+            },
+            {
+                "originalKey": "artic char",
+                "original_value": "Arctic char",
+                "Wikidata_ID": "Q421047"
+            }
+        ]
+    }
+]

@@ -1,0 +1,276 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "SLOVENIA VINIDEA",
+                "original_value": "Slovenia",
+                "Wikidata_ID": "Q215"
+            },
+            {
+                "originalKey": "orange wine",
+                "original_value": "Orange wine",
+                "Wikidata_ID": "Q30587928"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Karst Plateau",
+                "original_value": "Karst Plateau",
+                "Wikidata_ID": "Q625139"
+            },
+            {
+                "originalKey": "Ajdovščina",
+                "original_value": "Ajdovščina",
+                "Wikidata_ID": "Q15854"
+            },
+            {
+                "originalKey": "Triglav",
+                "original_value": "Triglav",
+                "Wikidata_ID": "Q1024"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "Province",
+                "original_value": "Province",
+                "Wikidata_ID": "Q34876"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Karst",
+                "original_value": "Karst",
+                "Wikidata_ID": "Q16817"
+            },
+            {
+                "originalKey": "orange wines",
+                "original_value": "Orange wine",
+                "Wikidata_ID": "Q30587928"
+            },
+            {
+                "originalKey": "organic and biodynamic viticulture",
+                "original_value": "Organic viticulture",
+                "Wikidata_ID": "Q176393"
+            },
+            {
+                "originalKey": "climate change",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "organic viticulture",
+                "original_value": "Organic viticulture",
+                "Wikidata_ID": "Q176393"
+            },
+            {
+                "originalKey": "orange wines",
+                "original_value": "Orange wine",
+                "Wikidata_ID": "Q30587928"
+            },
+            {
+                "originalKey": "autochthonous varieties",
+                "original_value": "Indigenous grape variety",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "competition of other economic sectors",
+                "original_value": "Competition (economics)",
+                "Wikidata_ID": "Q319676"
+            },
+            {
+                "originalKey": "economic sustainability in the long run",
+                "original_value": "Sustainability",
+                "Wikidata_ID": "Q219416"
+            },
+            {
+                "originalKey": "climate change",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            },
+            {
+                "originalKey": "agricultural practices",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "Viticulture",
+                "original_value": "Viticulture",
+                "Wikidata_ID": "Q253140"
+            },
+            {
+                "originalKey": "Socialist period",
+                "original_value": "Socialism",
+                "Wikidata_ID": "Q7272"
+            },
+            {
+                "originalKey": "Organic viticulture",
+                "original_value": "Organic viticulture",
+                "Wikidata_ID": "Q176393"
+            },
+            {
+                "originalKey": "Biodynamics",
+                "original_value": "Biodynamic agriculture",
+                "Wikidata_ID": "Q847611"
+            },
+            {
+                "originalKey": "autochthonous grape varieties",
+                "original_value": "Indigenous grape variety",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "orange wines",
+                "original_value": "Orange wine",
+                "Wikidata_ID": "Q30587928"
+            },
+            {
+                "originalKey": "Cropland",
+                "original_value": "Cropland",
+                "Wikidata_ID": "Q3395383"
+            },
+            {
+                "originalKey": "Natural assets",
+                "original_value": "Natural capital",
+                "Wikidata_ID": "Q1540268"
+            },
+            {
+                "originalKey": "cultural assets",
+                "original_value": "Cultural heritage",
+                "Wikidata_ID": "Q210272"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "small country",
+                "original_value": "Microstate",
+                "Wikidata_ID": "Q244381"
+            },
+            {
+                "originalKey": "special valley",
+                "original_value": "Valley",
+                "Wikidata_ID": "Q39816"
+            },
+            {
+                "originalKey": "special type of wine",
+                "original_value": "Wine",
+                "Wikidata_ID": "Q282"
+            },
+            {
+                "originalKey": "small quantity",
+                "original_value": "Boutique winery",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "international market",
+                "original_value": "Export",
+                "Wikidata_ID": "Q182722"
+            }
+        ]
+    }
+]

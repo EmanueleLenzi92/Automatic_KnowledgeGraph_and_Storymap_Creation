@@ -1,0 +1,212 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "SPAIN",
+                "original_value": "Spain",
+                "Wikidata_ID": "Q29"
+            },
+            {
+                "originalKey": "VC (Value Chain)",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "traditional bakeries",
+                "original_value": "Bakery",
+                "Wikidata_ID": "Q274393"
+            },
+            {
+                "originalKey": "sour dough",
+                "original_value": "Sourdough bread",
+                "Wikidata_ID": "Q3360560"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Pyreenes",
+                "original_value": "Pyrenees",
+                "Wikidata_ID": "Q12431"
+            },
+            {
+                "originalKey": "Ansó",
+                "original_value": "Ansó",
+                "Wikidata_ID": "Q570484"
+            },
+            {
+                "originalKey": "Veral river",
+                "original_value": "Veral River",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "artisanal methods",
+                "original_value": "Artisanry",
+                "Wikidata_ID": "Q877729"
+            },
+            {
+                "originalKey": "cultural heritage",
+                "original_value": "Cultural heritage",
+                "Wikidata_ID": "Q210272"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "rural depopulation",
+                "original_value": "Rural depopulation",
+                "Wikidata_ID": "Q2608153"
+            },
+            {
+                "originalKey": "supermarkets",
+                "original_value": "Supermarket",
+                "Wikidata_ID": "Q180846"
+            },
+            {
+                "originalKey": "food stores",
+                "original_value": "Grocery store",
+                "Wikidata_ID": "Q1295201"
+            },
+            {
+                "originalKey": "VC",
+                "original_value": "Venture capital",
+                "Wikidata_ID": "Q219409"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "VC",
+                "original_value": "Venture capital",
+                "Wikidata_ID": "Q219409"
+            },
+            {
+                "originalKey": "Cultural",
+                "original_value": "Culture",
+                "Wikidata_ID": "Q11042"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Ansó",
+                "original_value": "Anso",
+                "Wikidata_ID": "Q570484"
+            },
+            {
+                "originalKey": "Bailo",
+                "original_value": "Bailo",
+                "Wikidata_ID": "Q47501638"
+            },
+            {
+                "originalKey": "Canal de Berdún",
+                "original_value": "Canal_de_Berdún",
+                "Wikidata_ID": "Q987419"
+            },
+            {
+                "originalKey": "Santa Cilia",
+                "original_value": "Santa_Cilia",
+                "Wikidata_ID": "Q984482"
+            }
+        ]
+    }
+]

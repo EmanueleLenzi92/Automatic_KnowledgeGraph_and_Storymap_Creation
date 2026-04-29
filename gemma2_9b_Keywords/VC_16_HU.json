@@ -1,0 +1,307 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "HUNGARY",
+                "original_value": "Hungary",
+                "Wikidata_ID": "Q28"
+            },
+            {
+                "originalKey": "Chardonnay",
+                "original_value": "Chardonnay",
+                "Wikidata_ID": "Q213332"
+            },
+            {
+                "originalKey": "Rajnai Riesling",
+                "original_value": "Rajnai Riesling",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Sauvignon Blanc",
+                "original_value": "Sauvignon blanc",
+                "Wikidata_ID": "Q44542"
+            },
+            {
+                "originalKey": "Pinot Noir",
+                "original_value": "Pinot noir",
+                "Wikidata_ID": "Q223701"
+            },
+            {
+                "originalKey": "organic root vegetables",
+                "original_value": "Root vegetable",
+                "Wikidata_ID": "Q20136"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Northern Medium Mountains",
+                "original_value": "Northern Hungarian Mountains",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Vadna",
+                "original_value": "Vadna",
+                "Wikidata_ID": "Q941915"
+            },
+            {
+                "originalKey": "Borsod-Abaúj-Zemplén county",
+                "original_value": "Borsod-Abaúj-Zemplén County",
+                "Wikidata_ID": "Q188895"
+            },
+            {
+                "originalKey": "Kazincbarcika district",
+                "original_value": "Kazincbarcika District",
+                "Wikidata_ID": "Q1043071"
+            },
+            {
+                "originalKey": "Miskolc",
+                "original_value": "Miskolc",
+                "Wikidata_ID": "Q102397"
+            },
+            {
+                "originalKey": "Sajó Valley micro-region",
+                "original_value": "Sajó Valley",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "organic winery",
+                "original_value": "Organic wine",
+                "Wikidata_ID": "Q176393"
+            },
+            {
+                "originalKey": "vegetable and fruit garden",
+                "original_value": "Kitchen garden",
+                "Wikidata_ID": "Q624114"
+            },
+            {
+                "originalKey": "social media",
+                "original_value": "Social media",
+                "Wikidata_ID": "Q202833"
+            },
+            {
+                "originalKey": "webshop",
+                "original_value": "Online store",
+                "Wikidata_ID": "Q484847"
+            },
+            {
+                "originalKey": "short food chains",
+                "original_value": "Short supply chain",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "hotels and restaurants",
+                "original_value": "Hotel",
+                "Wikidata_ID": "Q27686"
+            },
+            {
+                "originalKey": "distribution system",
+                "original_value": "Distribution channel",
+                "Wikidata_ID": "Q867147"
+            },
+            {
+                "originalKey": "quality wines",
+                "original_value": "Wine",
+                "Wikidata_ID": "Q282"
+            },
+            {
+                "originalKey": "competitions",
+                "original_value": "Competition (business)",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "vineyards",
+                "original_value": "Vineyard",
+                "Wikidata_ID": "Q22715"
+            },
+            {
+                "originalKey": "orchards",
+                "original_value": "Orchard",
+                "Wikidata_ID": "Q236371"
+            },
+            {
+                "originalKey": "vegetable gardens",
+                "original_value": "Kitchen garden",
+                "Wikidata_ID": "Q624114"
+            },
+            {
+                "originalKey": "wine tastings",
+                "original_value": "Wine tasting",
+                "Wikidata_ID": "Q2166448"
+            },
+            {
+                "originalKey": "organic principles",
+                "original_value": "Organic farming",
+                "Wikidata_ID": "Q165647"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Climate change",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            },
+            {
+                "originalKey": "Covid",
+                "original_value": "COVID-19 pandemic",
+                "Wikidata_ID": "Q81068910"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "organic root vegetables",
+                "original_value": "Organic farming",
+                "Wikidata_ID": "Q165647"
+            },
+            {
+                "originalKey": "organic wine",
+                "original_value": "Organic wine",
+                "Wikidata_ID": "Q176393"
+            },
+            {
+                "originalKey": "chemical engineer",
+                "original_value": "Chemical engineering",
+                "Wikidata_ID": "Q83588"
+            },
+            {
+                "originalKey": "EU rural development project",
+                "original_value": "Common Agricultural Policy",
+                "Wikidata_ID": "Q220687"
+            },
+            {
+                "originalKey": "New processes",
+                "original_value": "Process innovation",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "New marketing strategies",
+                "original_value": "Marketing strategy",
+                "Wikidata_ID": "Q1363963"
+            },
+            {
+                "originalKey": "Cropland",
+                "original_value": "Cropland",
+                "Wikidata_ID": "Q3395383"
+            },
+            {
+                "originalKey": "Natural",
+                "original_value": "Nature",
+                "Wikidata_ID": "Q7860"
+            },
+            {
+                "originalKey": "social",
+                "original_value": "Society",
+                "Wikidata_ID": "Q8425"
+            }
+        ]
+    }
+]

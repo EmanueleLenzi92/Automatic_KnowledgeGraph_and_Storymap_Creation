@@ -1,0 +1,227 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "SPAIN",
+                "original_value": "Spain",
+                "Wikidata_ID": "Q29"
+            },
+            {
+                "originalKey": "VC (Value Chain)",
+                "original_value": "Supply chain",
+                "Wikidata_ID": "Q1824206"
+            },
+            {
+                "originalKey": "goat breed",
+                "original_value": "Goat breeds",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "100% Raza Autóctona (Autochthonous breed)",
+                "original_value": "Protected designation of origin",
+                "Wikidata_ID": "Q13439060"
+            },
+            {
+                "originalKey": "Spanish Ministry of Agriculture, Fisheries and Food",
+                "original_value": "Ministry of Agriculture, Fisheries and Food (Spain)",
+                "Wikidata_ID": "Q3032313"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Sierra Morena",
+                "original_value": "Sierra_Morena",
+                "Wikidata_ID": "Q686362"
+            },
+            {
+                "originalKey": "Cazalla de la Sierra",
+                "original_value": "Cazalla_de_la_Sierra",
+                "Wikidata_ID": "Q1445283"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "LAU",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "goat cheese",
+                "original_value": "Goat cheese",
+                "Wikidata_ID": "Q198815"
+            },
+            {
+                "originalKey": "Florida Andaluza",
+                "original_value": "Florida (Andalusian goat)",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "waste management",
+                "original_value": "Waste management",
+                "Wikidata_ID": "Q180388"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "goat breed",
+                "original_value": "Goat breeds",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "cheese",
+                "original_value": "Cheese",
+                "Wikidata_ID": "Q10943"
+            },
+            {
+                "originalKey": "VC",
+                "original_value": "Venture capital",
+                "Wikidata_ID": "Q219409"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "solar energy",
+                "original_value": "Solar energy",
+                "Wikidata_ID": "Q40015"
+            },
+            {
+                "originalKey": "bioremediation",
+                "original_value": "Bioremediation",
+                "Wikidata_ID": "Q816441"
+            },
+            {
+                "originalKey": "Grassland",
+                "original_value": "Grassland",
+                "Wikidata_ID": "Q1006733"
+            },
+            {
+                "originalKey": "Animal skin / leather",
+                "original_value": "Leather",
+                "Wikidata_ID": "Q286"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "goat cheese",
+                "original_value": "Goat cheese",
+                "Wikidata_ID": "Q198815"
+            },
+            {
+                "originalKey": "Sierra Morena",
+                "original_value": "Sierra Morena",
+                "Wikidata_ID": "Q686362"
+            },
+            {
+                "originalKey": "Guarromán",
+                "original_value": "Guarromán",
+                "Wikidata_ID": "Q1313369"
+            },
+            {
+                "originalKey": "Malagueña breed",
+                "original_value": "Malagueña goat",
+                "Wikidata_ID": null
+            }
+        ]
+    }
+]

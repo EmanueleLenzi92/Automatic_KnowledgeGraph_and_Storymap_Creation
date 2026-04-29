@@ -1,0 +1,296 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "GREECE",
+                "original_value": "Greece",
+                "Wikidata_ID": "Q41"
+            },
+            {
+                "originalKey": "Psiloritis Mountains",
+                "original_value": "Psiloritis",
+                "Wikidata_ID": "Q83659"
+            },
+            {
+                "originalKey": "Psiloritis UNESCO Global Geopark",
+                "original_value": "Psiloritis_Geopark",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Psiloritis Mountain",
+                "original_value": "Psiloritis",
+                "Wikidata_ID": "Q83659"
+            },
+            {
+                "originalKey": "Kalogerou Amari",
+                "original_value": "Amari Valley",
+                "Wikidata_ID": "Q4740244"
+            },
+            {
+                "originalKey": "Psiloritis (Ida) mountain",
+                "original_value": "Psiloritis",
+                "Wikidata_ID": "Q83659"
+            },
+            {
+                "originalKey": "Unesco Global Geopark",
+                "original_value": "Global Geopark",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Graviera",
+                "original_value": "Graviera",
+                "Wikidata_ID": "Q94017"
+            },
+            {
+                "originalKey": "Crete",
+                "original_value": "Crete",
+                "Wikidata_ID": "Q34374"
+            },
+            {
+                "originalKey": "Psiloritis Mountain",
+                "original_value": "Mount Psiloretis",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Amari",
+                "original_value": "Amari, Crete",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "sheep",
+                "original_value": "Sheep",
+                "Wikidata_ID": "Q7368"
+            },
+            {
+                "originalKey": "goats",
+                "original_value": "Goat",
+                "Wikidata_ID": "Q2934"
+            },
+            {
+                "originalKey": "cheesemaking",
+                "original_value": "Cheesemaking",
+                "Wikidata_ID": "Q1281188"
+            },
+            {
+                "originalKey": "Minoan Civilization",
+                "original_value": "Minoan civilization",
+                "Wikidata_ID": "Q134178"
+            },
+            {
+                "originalKey": "Amari",
+                "original_value": "Amari, Crete",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Crete",
+                "original_value": "Crete",
+                "Wikidata_ID": "Q34374"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Amari",
+                "original_value": "Amari, Crete",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Kedros",
+                "original_value": "Mount Kedros",
+                "Wikidata_ID": "Q3559973"
+            },
+            {
+                "originalKey": "Psiloritis",
+                "original_value": "Mount Psiloritis",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "graviera",
+                "original_value": "Graviera",
+                "Wikidata_ID": "Q94017"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "graviera",
+                "original_value": "Graviera",
+                "Wikidata_ID": "Q94017"
+            },
+            {
+                "originalKey": "social media",
+                "original_value": "Social media",
+                "Wikidata_ID": "Q202833"
+            },
+            {
+                "originalKey": "whey",
+                "original_value": "Whey",
+                "Wikidata_ID": "Q185009"
+            },
+            {
+                "originalKey": "Region of Crete",
+                "original_value": "Crete",
+                "Wikidata_ID": "Q34374"
+            },
+            {
+                "originalKey": "New products",
+                "original_value": "Product development",
+                "Wikidata_ID": "Q1395034"
+            },
+            {
+                "originalKey": "New processes",
+                "original_value": "Process innovation",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "New marketing strategies",
+                "original_value": "Marketing strategy",
+                "Wikidata_ID": "Q1363963"
+            },
+            {
+                "originalKey": "Natural land",
+                "original_value": "Land use",
+                "Wikidata_ID": "Q1165944"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Graviera cheese",
+                "original_value": "Graviera",
+                "Wikidata_ID": "Q94017"
+            },
+            {
+                "originalKey": "Greece",
+                "original_value": "Greece",
+                "Wikidata_ID": "Q41"
+            },
+            {
+                "originalKey": "EU katalog",
+                "original_value": "European Union",
+                "Wikidata_ID": "Q458"
+            },
+            {
+                "originalKey": "Agrafa/Epirus",
+                "original_value": "Agrafa",
+                "Wikidata_ID": "Q1230182"
+            },
+            {
+                "originalKey": "Naxos",
+                "original_value": "Naxos",
+                "Wikidata_ID": "Q188527"
+            }
+        ]
+    }
+]

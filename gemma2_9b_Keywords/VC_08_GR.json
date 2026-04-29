@@ -1,0 +1,306 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "GREECE",
+                "original_value": "Greece",
+                "Wikidata_ID": "Q41"
+            },
+            {
+                "originalKey": "Rethymno prefecture",
+                "original_value": "Rethymno Prefecture",
+                "Wikidata_ID": "Q17317934"
+            },
+            {
+                "originalKey": "carob",
+                "original_value": "Carob",
+                "Wikidata_ID": "Q68763"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "VRISSINAS",
+                "original_value": "Vrissinas",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "SELLI ΡΕΤΗΥΜΝΟ",
+                "original_value": "Selli",
+                "Wikidata_ID": "Q3547873"
+            },
+            {
+                "originalKey": "Crete",
+                "original_value": "Crete",
+                "Wikidata_ID": "Q34374"
+            },
+            {
+                "originalKey": "Minoan Peak sanctuary",
+                "original_value": "Minoan religion",
+                "Wikidata_ID": "Q1356287"
+            },
+            {
+                "originalKey": "Rethymno",
+                "original_value": "Rethymno",
+                "Wikidata_ID": "Q200908"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Carob",
+                "original_value": "Ceratonia siliqua",
+                "Wikidata_ID": "Q68763"
+            },
+            {
+                "originalKey": "Cretan landscape",
+                "original_value": "Crete",
+                "Wikidata_ID": "Q34374"
+            },
+            {
+                "originalKey": "Mediterranean climate",
+                "original_value": "Mediterranean climate",
+                "Wikidata_ID": "Q13996"
+            },
+            {
+                "originalKey": "carob syrup",
+                "original_value": "Carob syrup",
+                "Wikidata_ID": "Q68763"
+            },
+            {
+                "originalKey": "flour",
+                "original_value": "Flour",
+                "Wikidata_ID": "Q36465"
+            },
+            {
+                "originalKey": "syrop",
+                "original_value": "Syrup",
+                "Wikidata_ID": "Q6584340"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "carob tree",
+                "original_value": "Carob",
+                "Wikidata_ID": "Q68763"
+            },
+            {
+                "originalKey": "agroforestry system",
+                "original_value": "Agroforestry",
+                "Wikidata_ID": "Q397350"
+            },
+            {
+                "originalKey": "Mediterranean climate",
+                "original_value": "Mediterranean climate",
+                "Wikidata_ID": "Q13996"
+            },
+            {
+                "originalKey": "droughts",
+                "original_value": "Drought",
+                "Wikidata_ID": "Q43059"
+            },
+            {
+                "originalKey": "wildfires",
+                "original_value": "Wildfire",
+                "Wikidata_ID": "Q169950"
+            },
+            {
+                "originalKey": "nitrogen",
+                "original_value": "Nitrogen",
+                "Wikidata_ID": "Q627"
+            },
+            {
+                "originalKey": "CO2",
+                "original_value": "Carbon dioxide",
+                "Wikidata_ID": "Q1997"
+            },
+            {
+                "originalKey": "Cretan gastronomy",
+                "original_value": "Cretan cuisine",
+                "Wikidata_ID": "Q3561179"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "carob",
+                "original_value": "Carob",
+                "Wikidata_ID": "Q68763"
+            },
+            {
+                "originalKey": "climate change",
+                "original_value": "Climate_change",
+                "Wikidata_ID": "Q125928"
+            },
+            {
+                "originalKey": "Mediterranean countries",
+                "original_value": "Mediterranean_countries",
+                "Wikidata_ID": "Q4918"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "carob",
+                "original_value": "Carob",
+                "Wikidata_ID": "Q68763"
+            },
+            {
+                "originalKey": "organic cultivation",
+                "original_value": "Organic farming",
+                "Wikidata_ID": "Q165647"
+            },
+            {
+                "originalKey": "coffee substitute",
+                "original_value": "Coffee substitute",
+                "Wikidata_ID": "Q1147571"
+            },
+            {
+                "originalKey": "Forestry",
+                "original_value": "Forestry",
+                "Wikidata_ID": "Q38112"
+            },
+            {
+                "originalKey": "Natural land",
+                "original_value": "Land use",
+                "Wikidata_ID": "Q1165944"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Crete",
+                "original_value": "Crete",
+                "Wikidata_ID": "Q34374"
+            },
+            {
+                "originalKey": "Rethymno",
+                "original_value": "Rethymno",
+                "Wikidata_ID": "Q200908"
+            },
+            {
+                "originalKey": "Spain",
+                "original_value": "Spain",
+                "Wikidata_ID": "Q29"
+            },
+            {
+                "originalKey": "Portugal",
+                "original_value": "Portugal",
+                "Wikidata_ID": "Q45"
+            },
+            {
+                "originalKey": "Italy",
+                "original_value": "Italy",
+                "Wikidata_ID": "Q38"
+            },
+            {
+                "originalKey": "Turkey",
+                "original_value": "Turkey",
+                "Wikidata_ID": "Q43"
+            }
+        ]
+    }
+]

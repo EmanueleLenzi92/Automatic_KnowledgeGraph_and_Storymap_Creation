@@ -1,0 +1,406 @@
+[
+    {
+        "entities": [
+            {
+                "originalKey": "FRANCE",
+                "original_value": "France",
+                "Wikidata_ID": "Q142"
+            },
+            {
+                "originalKey": "Drôme",
+                "original_value": "Drôme",
+                "Wikidata_ID": "Q3364"
+            },
+            {
+                "originalKey": "wheat",
+                "original_value": "Wheat",
+                "Wikidata_ID": "Q15645384"
+            },
+            {
+                "originalKey": "corn",
+                "original_value": "Corn",
+                "Wikidata_ID": "Q11575"
+            },
+            {
+                "originalKey": "garlic",
+                "original_value": "Garlic",
+                "Wikidata_ID": "Q23400"
+            },
+            {
+                "originalKey": "sunflower",
+                "original_value": "Sunflower",
+                "Wikidata_ID": "Q171497"
+            },
+            {
+                "originalKey": "chickpeas",
+                "original_value": "Chickpea",
+                "Wikidata_ID": "Q81375"
+            },
+            {
+                "originalKey": "climate change",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Drome Valley",
+                "original_value": "Drôme",
+                "Wikidata_ID": "Q3364"
+            },
+            {
+                "originalKey": "Drome departement",
+                "original_value": "Drôme",
+                "Wikidata_ID": "Q3364"
+            },
+            {
+                "originalKey": "Pre Alps",
+                "original_value": "Préalpes",
+                "Wikidata_ID": "Q2064507"
+            },
+            {
+                "originalKey": "Vercors Natural Park",
+                "original_value": "Vercors Regional Nature Park",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Provence",
+                "original_value": "Provence",
+                "Wikidata_ID": "Q101081"
+            },
+            {
+                "originalKey": "Rhône",
+                "original_value": "Rhone",
+                "Wikidata_ID": "Q602"
+            },
+            {
+                "originalKey": "Drôme River",
+                "original_value": "Drôme",
+                "Wikidata_ID": "Q3364"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local Administrative Unit",
+                "original_value": "Local administrative unit",
+                "Wikidata_ID": "Q193083"
+            },
+            {
+                "originalKey": "population density",
+                "original_value": "Population density",
+                "Wikidata_ID": "Q22856"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "per capita income",
+                "original_value": "Per capita income",
+                "Wikidata_ID": "Q45918"
+            },
+            {
+                "originalKey": "Gross Value Added (GVA)",
+                "original_value": "Gross value added",
+                "Wikidata_ID": "Q994873"
+            },
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "tourist accommodations",
+                "original_value": "Tourism",
+                "Wikidata_ID": "Q49389"
+            },
+            {
+                "originalKey": "LAU (Local Administrative Unit)",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "Region",
+                "original_value": "Region",
+                "Wikidata_ID": "Q82794"
+            },
+            {
+                "originalKey": "agricultural holdings",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            },
+            {
+                "originalKey": "protected areas",
+                "original_value": "Protected area",
+                "Wikidata_ID": "Q473972"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "primary sector",
+                "original_value": "Primary sector",
+                "Wikidata_ID": "Q55640"
+            },
+            {
+                "originalKey": "secondary sector",
+                "original_value": "Secondary sector",
+                "Wikidata_ID": "Q55639"
+            },
+            {
+                "originalKey": "tertiary sector",
+                "original_value": "Tertiary sector",
+                "Wikidata_ID": "Q55638"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Conventional agriculture",
+                "original_value": "Conventional agriculture",
+                "Wikidata_ID": "Q1148482"
+            },
+            {
+                "originalKey": "wheat",
+                "original_value": "Wheat",
+                "Wikidata_ID": "Q15645384"
+            },
+            {
+                "originalKey": "corn",
+                "original_value": "Corn",
+                "Wikidata_ID": "Q11575"
+            },
+            {
+                "originalKey": "garlic",
+                "original_value": "Garlic",
+                "Wikidata_ID": "Q23400"
+            },
+            {
+                "originalKey": "sunflower",
+                "original_value": "Sunflower",
+                "Wikidata_ID": "Q171497"
+            },
+            {
+                "originalKey": "chickpeas",
+                "original_value": "Chickpea",
+                "Wikidata_ID": "Q81375"
+            },
+            {
+                "originalKey": "lentil",
+                "original_value": "Lentil",
+                "Wikidata_ID": "Q131226"
+            },
+            {
+                "originalKey": "crop rotation",
+                "original_value": "Crop rotation",
+                "Wikidata_ID": "Q191258"
+            },
+            {
+                "originalKey": "organic matter",
+                "original_value": "Organic matter",
+                "Wikidata_ID": "Q1783121"
+            },
+            {
+                "originalKey": "green fertilizers",
+                "original_value": "Green manure",
+                "Wikidata_ID": "Q954381"
+            },
+            {
+                "originalKey": "irrigation",
+                "original_value": "Irrigation",
+                "Wikidata_ID": "Q11453"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Local employment",
+                "original_value": "Employment",
+                "Wikidata_ID": "Q656365"
+            },
+            {
+                "originalKey": "production of local value",
+                "original_value": "Local economy",
+                "Wikidata_ID": "Q159810"
+            },
+            {
+                "originalKey": "territorial food demand",
+                "original_value": "Food security",
+                "Wikidata_ID": "Q1229911"
+            },
+            {
+                "originalKey": "adaptation strategie",
+                "original_value": "Climate change adaptation",
+                "Wikidata_ID": "Q260607"
+            },
+            {
+                "originalKey": "cooperation",
+                "original_value": "Cooperation",
+                "Wikidata_ID": "Q380962"
+            },
+            {
+                "originalKey": "community interactions around water use",
+                "original_value": "Water management",
+                "Wikidata_ID": "Q1049799"
+            },
+            {
+                "originalKey": "local authorities",
+                "original_value": "Local government",
+                "Wikidata_ID": "Q6501447"
+            },
+            {
+                "originalKey": "local water management associations",
+                "original_value": "Water user association",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "environment protection associations",
+                "original_value": "Environmental organization",
+                "Wikidata_ID": "Q2670725"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "water scarcity",
+                "original_value": "Water scarcity",
+                "Wikidata_ID": "Q5376358"
+            },
+            {
+                "originalKey": "drought",
+                "original_value": "Drought",
+                "Wikidata_ID": "Q43059"
+            },
+            {
+                "originalKey": "climate change",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            },
+            {
+                "originalKey": "Diversification strategies",
+                "original_value": "Agricultural diversification",
+                "Wikidata_ID": "Q4693955"
+            },
+            {
+                "originalKey": "Rationalization of irrigation",
+                "original_value": "Irrigation efficiency",
+                "Wikidata_ID": null
+            },
+            {
+                "originalKey": "Crop rotation strategies",
+                "original_value": "Crop rotation",
+                "Wikidata_ID": "Q191258"
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Value Chain",
+                "original_value": "Value chain",
+                "Wikidata_ID": "Q646107"
+            },
+            {
+                "originalKey": "climate change",
+                "original_value": "Climate change",
+                "Wikidata_ID": "Q125928"
+            },
+            {
+                "originalKey": "water scarcity",
+                "original_value": "Water scarcity",
+                "Wikidata_ID": "Q5376358"
+            },
+            {
+                "originalKey": "chickpeas",
+                "original_value": "Chickpea",
+                "Wikidata_ID": "Q81375"
+            },
+            {
+                "originalKey": "lentil",
+                "original_value": "Lentil",
+                "Wikidata_ID": "Q131226"
+            },
+            {
+                "originalKey": "crops rotation",
+                "original_value": "Crop rotation",
+                "Wikidata_ID": "Q191258"
+            },
+            {
+                "originalKey": "organic matter",
+                "original_value": "Organic matter",
+                "Wikidata_ID": "Q1783121"
+            },
+            {
+                "originalKey": "green fertilizers",
+                "original_value": "Green manure",
+                "Wikidata_ID": "Q954381"
+            },
+            {
+                "originalKey": "carbon stockage",
+                "original_value": "Carbon sequestration",
+                "Wikidata_ID": "Q15305550"
+            },
+            {
+                "originalKey": "Cropland",
+                "original_value": "Cropland",
+                "Wikidata_ID": "Q3395383"
+            },
+            {
+                "originalKey": "Natural land",
+                "original_value": "Natural land",
+                "Wikidata_ID": null
+            }
+        ]
+    },
+    {
+        "entities": [
+            {
+                "originalKey": "Drome Valley",
+                "original_value": "Drôme",
+                "Wikidata_ID": "Q3364"
+            },
+            {
+                "originalKey": null,
+                "original_value": "Irrigation",
+                "Wikidata_ID": "Q11453"
+            },
+            {
+                "originalKey": "river",
+                "original_value": "River",
+                "Wikidata_ID": "Q4022"
+            },
+            {
+                "originalKey": "shared use and protection of the river",
+                "original_value": "Water management",
+                "Wikidata_ID": "Q1049799"
+            },
+            {
+                "originalKey": "conventional irrigated culture actors",
+                "original_value": "Agriculture",
+                "Wikidata_ID": "Q11451"
+            }
+        ]
+    }
+]
